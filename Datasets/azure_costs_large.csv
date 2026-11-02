@@ -1,0 +1,5481 @@
+date,service_name,cost
+2022-01-01,Virtual Machines,249
+2022-01-01,Blob Storage,426
+2022-01-01,SQL Database,362
+2022-01-01,Functions,96
+2022-01-01,Monitor,340
+2022-01-02,Virtual Machines,307
+2022-01-02,Blob Storage,365
+2022-01-02,SQL Database,366
+2022-01-02,Functions,494
+2022-01-02,Monitor,527
+2022-01-03,Virtual Machines,143
+2022-01-03,Blob Storage,253
+2022-01-03,SQL Database,154
+2022-01-03,Functions,308
+2022-01-03,Monitor,522
+2022-01-04,Virtual Machines,297
+2022-01-04,Blob Storage,419
+2022-01-04,SQL Database,390
+2022-01-04,Functions,1365
+2022-01-04,Monitor,181
+2022-01-05,Virtual Machines,216
+2022-01-05,Blob Storage,330
+2022-01-05,SQL Database,367
+2022-01-05,Functions,448
+2022-01-05,Monitor,416
+2022-01-06,Virtual Machines,1157
+2022-01-06,Blob Storage,440
+2022-01-06,SQL Database,155
+2022-01-06,Functions,271
+2022-01-06,Monitor,302
+2022-01-07,Virtual Machines,121
+2022-01-07,Blob Storage,305
+2022-01-07,SQL Database,145
+2022-01-07,Functions,377
+2022-01-07,Monitor,491
+2022-01-08,Virtual Machines,242
+2022-01-08,Blob Storage,170
+2022-01-08,SQL Database,406
+2022-01-08,Functions,206
+2022-01-08,Monitor,107
+2022-01-09,Virtual Machines,224
+2022-01-09,Blob Storage,148
+2022-01-09,SQL Database,79
+2022-01-09,Functions,228
+2022-01-09,Monitor,464
+2022-01-10,Virtual Machines,1281
+2022-01-10,Blob Storage,199
+2022-01-10,SQL Database,843
+2022-01-10,Functions,378
+2022-01-10,Monitor,242
+2022-01-11,Virtual Machines,419
+2022-01-11,Blob Storage,222
+2022-01-11,SQL Database,429
+2022-01-11,Functions,303
+2022-01-11,Monitor,560
+2022-01-12,Virtual Machines,404
+2022-01-12,Blob Storage,222
+2022-01-12,SQL Database,450
+2022-01-12,Functions,340
+2022-01-12,Monitor,345
+2022-01-13,Virtual Machines,150
+2022-01-13,Blob Storage,293
+2022-01-13,SQL Database,62
+2022-01-13,Functions,337
+2022-01-13,Monitor,260
+2022-01-14,Virtual Machines,349
+2022-01-14,Blob Storage,366
+2022-01-14,SQL Database,368
+2022-01-14,Functions,213
+2022-01-14,Monitor,326
+2022-01-15,Virtual Machines,284
+2022-01-15,Blob Storage,187
+2022-01-15,SQL Database,169
+2022-01-15,Functions,441
+2022-01-15,Monitor,265
+2022-01-16,Virtual Machines,224
+2022-01-16,Blob Storage,511
+2022-01-16,SQL Database,203
+2022-01-16,Functions,458
+2022-01-16,Monitor,151
+2022-01-17,Virtual Machines,384
+2022-01-17,Blob Storage,151
+2022-01-17,SQL Database,580
+2022-01-17,Functions,130
+2022-01-17,Monitor,457
+2022-01-18,Virtual Machines,481
+2022-01-18,Blob Storage,200
+2022-01-18,SQL Database,290
+2022-01-18,Functions,234
+2022-01-18,Monitor,199
+2022-01-19,Virtual Machines,477
+2022-01-19,Blob Storage,440
+2022-01-19,SQL Database,241
+2022-01-19,Functions,231
+2022-01-19,Monitor,227
+2022-01-20,Virtual Machines,507
+2022-01-20,Blob Storage,446
+2022-01-20,SQL Database,173
+2022-01-20,Functions,383
+2022-01-20,Monitor,512
+2022-01-21,Virtual Machines,254
+2022-01-21,Blob Storage,438
+2022-01-21,SQL Database,311
+2022-01-21,Functions,474
+2022-01-21,Monitor,527
+2022-01-22,Virtual Machines,128
+2022-01-22,Blob Storage,325
+2022-01-22,SQL Database,533
+2022-01-22,Functions,367
+2022-01-22,Monitor,242
+2022-01-23,Virtual Machines,501
+2022-01-23,Blob Storage,298
+2022-01-23,SQL Database,523
+2022-01-23,Functions,1370
+2022-01-23,Monitor,532
+2022-01-24,Virtual Machines,129
+2022-01-24,Blob Storage,281
+2022-01-24,SQL Database,252
+2022-01-24,Functions,269
+2022-01-24,Monitor,226
+2022-01-25,Virtual Machines,313
+2022-01-25,Blob Storage,354
+2022-01-25,SQL Database,55
+2022-01-25,Functions,280
+2022-01-25,Monitor,83
+2022-01-26,Virtual Machines,326
+2022-01-26,Blob Storage,158
+2022-01-26,SQL Database,172
+2022-01-26,Functions,147
+2022-01-26,Monitor,250
+2022-01-27,Virtual Machines,341
+2022-01-27,Blob Storage,537
+2022-01-27,SQL Database,452
+2022-01-27,Functions,464
+2022-01-27,Monitor,393
+2022-01-28,Virtual Machines,434
+2022-01-28,Blob Storage,241
+2022-01-28,SQL Database,395
+2022-01-28,Functions,405
+2022-01-28,Monitor,456
+2022-01-29,Virtual Machines,207
+2022-01-29,Blob Storage,210
+2022-01-29,SQL Database,279
+2022-01-29,Functions,385
+2022-01-29,Monitor,325
+2022-01-30,Virtual Machines,407
+2022-01-30,Blob Storage,148
+2022-01-30,SQL Database,494
+2022-01-30,Functions,534
+2022-01-30,Monitor,342
+2022-01-31,Virtual Machines,438
+2022-01-31,Blob Storage,390
+2022-01-31,SQL Database,451
+2022-01-31,Functions,188
+2022-01-31,Monitor,290
+2022-02-01,Virtual Machines,492
+2022-02-01,Blob Storage,419
+2022-02-01,SQL Database,351
+2022-02-01,Functions,453
+2022-02-01,Monitor,226
+2022-02-02,Virtual Machines,340
+2022-02-02,Blob Storage,144
+2022-02-02,SQL Database,1760
+2022-02-02,Functions,312
+2022-02-02,Monitor,270
+2022-02-03,Virtual Machines,198
+2022-02-03,Blob Storage,324
+2022-02-03,SQL Database,67
+2022-02-03,Functions,152
+2022-02-03,Monitor,366
+2022-02-04,Virtual Machines,219
+2022-02-04,Blob Storage,308
+2022-02-04,SQL Database,145
+2022-02-04,Functions,492
+2022-02-04,Monitor,346
+2022-02-05,Virtual Machines,84
+2022-02-05,Blob Storage,458
+2022-02-05,SQL Database,505
+2022-02-05,Functions,141
+2022-02-05,Monitor,206
+2022-02-06,Virtual Machines,392
+2022-02-06,Blob Storage,423
+2022-02-06,SQL Database,259
+2022-02-06,Functions,436
+2022-02-06,Monitor,214
+2022-02-07,Virtual Machines,471
+2022-02-07,Blob Storage,80
+2022-02-07,SQL Database,406
+2022-02-07,Functions,280
+2022-02-07,Monitor,410
+2022-02-08,Virtual Machines,192
+2022-02-08,Blob Storage,557
+2022-02-08,SQL Database,289
+2022-02-08,Functions,146
+2022-02-08,Monitor,178
+2022-02-09,Virtual Machines,1150
+2022-02-09,Blob Storage,206
+2022-02-09,SQL Database,351
+2022-02-09,Functions,507
+2022-02-09,Monitor,78
+2022-02-10,Virtual Machines,161
+2022-02-10,Blob Storage,1746
+2022-02-10,SQL Database,522
+2022-02-10,Functions,117
+2022-02-10,Monitor,1609
+2022-02-11,Virtual Machines,351
+2022-02-11,Blob Storage,256
+2022-02-11,SQL Database,499
+2022-02-11,Functions,413
+2022-02-11,Monitor,401
+2022-02-12,Virtual Machines,369
+2022-02-12,Blob Storage,185
+2022-02-12,SQL Database,344
+2022-02-12,Functions,424
+2022-02-12,Monitor,461
+2022-02-13,Virtual Machines,519
+2022-02-13,Blob Storage,461
+2022-02-13,SQL Database,165
+2022-02-13,Functions,309
+2022-02-13,Monitor,81
+2022-02-14,Virtual Machines,145
+2022-02-14,Blob Storage,97
+2022-02-14,SQL Database,296
+2022-02-14,Functions,194
+2022-02-14,Monitor,199
+2022-02-15,Virtual Machines,321
+2022-02-15,Blob Storage,264
+2022-02-15,SQL Database,416
+2022-02-15,Functions,337
+2022-02-15,Monitor,278
+2022-02-16,Virtual Machines,202
+2022-02-16,Blob Storage,549
+2022-02-16,SQL Database,463
+2022-02-16,Functions,193
+2022-02-16,Monitor,591
+2022-02-17,Virtual Machines,108
+2022-02-17,Blob Storage,407
+2022-02-17,SQL Database,86
+2022-02-17,Functions,520
+2022-02-17,Monitor,546
+2022-02-18,Virtual Machines,282
+2022-02-18,Blob Storage,343
+2022-02-18,SQL Database,425
+2022-02-18,Functions,235
+2022-02-18,Monitor,398
+2022-02-19,Virtual Machines,307
+2022-02-19,Blob Storage,476
+2022-02-19,SQL Database,435
+2022-02-19,Functions,199
+2022-02-19,Monitor,161
+2022-02-20,Virtual Machines,276
+2022-02-20,Blob Storage,333
+2022-02-20,SQL Database,318
+2022-02-20,Functions,125
+2022-02-20,Monitor,439
+2022-02-21,Virtual Machines,339
+2022-02-21,Blob Storage,182
+2022-02-21,SQL Database,516
+2022-02-21,Functions,308
+2022-02-21,Monitor,372
+2022-02-22,Virtual Machines,554
+2022-02-22,Blob Storage,523
+2022-02-22,SQL Database,153
+2022-02-22,Functions,515
+2022-02-22,Monitor,1968
+2022-02-23,Virtual Machines,429
+2022-02-23,Blob Storage,386
+2022-02-23,SQL Database,496
+2022-02-23,Functions,488
+2022-02-23,Monitor,412
+2022-02-24,Virtual Machines,536
+2022-02-24,Blob Storage,336
+2022-02-24,SQL Database,204
+2022-02-24,Functions,221
+2022-02-24,Monitor,416
+2022-02-25,Virtual Machines,192
+2022-02-25,Blob Storage,254
+2022-02-25,SQL Database,292
+2022-02-25,Functions,532
+2022-02-25,Monitor,1124
+2022-02-26,Virtual Machines,485
+2022-02-26,Blob Storage,485
+2022-02-26,SQL Database,445
+2022-02-26,Functions,372
+2022-02-26,Monitor,427
+2022-02-27,Virtual Machines,272
+2022-02-27,Blob Storage,316
+2022-02-27,SQL Database,216
+2022-02-27,Functions,258
+2022-02-27,Monitor,259
+2022-02-28,Virtual Machines,97
+2022-02-28,Blob Storage,393
+2022-02-28,SQL Database,476
+2022-02-28,Functions,510
+2022-02-28,Monitor,448
+2022-03-01,Virtual Machines,320
+2022-03-01,Blob Storage,224
+2022-03-01,SQL Database,351
+2022-03-01,Functions,480
+2022-03-01,Monitor,1655
+2022-03-02,Virtual Machines,304
+2022-03-02,Blob Storage,429
+2022-03-02,SQL Database,440
+2022-03-02,Functions,254
+2022-03-02,Monitor,415
+2022-03-03,Virtual Machines,369
+2022-03-03,Blob Storage,1374
+2022-03-03,SQL Database,461
+2022-03-03,Functions,254
+2022-03-03,Monitor,481
+2022-03-04,Virtual Machines,433
+2022-03-04,Blob Storage,296
+2022-03-04,SQL Database,1683
+2022-03-04,Functions,472
+2022-03-04,Monitor,356
+2022-03-05,Virtual Machines,219
+2022-03-05,Blob Storage,381
+2022-03-05,SQL Database,83
+2022-03-05,Functions,170
+2022-03-05,Monitor,264
+2022-03-06,Virtual Machines,1000
+2022-03-06,Blob Storage,260
+2022-03-06,SQL Database,291
+2022-03-06,Functions,537
+2022-03-06,Monitor,537
+2022-03-07,Virtual Machines,406
+2022-03-07,Blob Storage,83
+2022-03-07,SQL Database,426
+2022-03-07,Functions,445
+2022-03-07,Monitor,191
+2022-03-08,Virtual Machines,252
+2022-03-08,Blob Storage,292
+2022-03-08,SQL Database,490
+2022-03-08,Functions,190
+2022-03-08,Monitor,244
+2022-03-09,Virtual Machines,258
+2022-03-09,Blob Storage,334
+2022-03-09,SQL Database,228
+2022-03-09,Functions,266
+2022-03-09,Monitor,256
+2022-03-10,Virtual Machines,412
+2022-03-10,Blob Storage,349
+2022-03-10,SQL Database,154
+2022-03-10,Functions,165
+2022-03-10,Monitor,91
+2022-03-11,Virtual Machines,198
+2022-03-11,Blob Storage,266
+2022-03-11,SQL Database,496
+2022-03-11,Functions,420
+2022-03-11,Monitor,313
+2022-03-12,Virtual Machines,198
+2022-03-12,Blob Storage,183
+2022-03-12,SQL Database,186
+2022-03-12,Functions,393
+2022-03-12,Monitor,344
+2022-03-13,Virtual Machines,249
+2022-03-13,Blob Storage,329
+2022-03-13,SQL Database,206
+2022-03-13,Functions,448
+2022-03-13,Monitor,342
+2022-03-14,Virtual Machines,335
+2022-03-14,Blob Storage,1112
+2022-03-14,SQL Database,234
+2022-03-14,Functions,373
+2022-03-14,Monitor,184
+2022-03-15,Virtual Machines,312
+2022-03-15,Blob Storage,271
+2022-03-15,SQL Database,462
+2022-03-15,Functions,403
+2022-03-15,Monitor,507
+2022-03-16,Virtual Machines,432
+2022-03-16,Blob Storage,287
+2022-03-16,SQL Database,423
+2022-03-16,Functions,214
+2022-03-16,Monitor,447
+2022-03-17,Virtual Machines,1295
+2022-03-17,Blob Storage,463
+2022-03-17,SQL Database,423
+2022-03-17,Functions,322
+2022-03-17,Monitor,306
+2022-03-18,Virtual Machines,485
+2022-03-18,Blob Storage,245
+2022-03-18,SQL Database,295
+2022-03-18,Functions,460
+2022-03-18,Monitor,431
+2022-03-19,Virtual Machines,348
+2022-03-19,Blob Storage,789
+2022-03-19,SQL Database,214
+2022-03-19,Functions,188
+2022-03-19,Monitor,1027
+2022-03-20,Virtual Machines,412
+2022-03-20,Blob Storage,447
+2022-03-20,SQL Database,258
+2022-03-20,Functions,469
+2022-03-20,Monitor,278
+2022-03-21,Virtual Machines,469
+2022-03-21,Blob Storage,218
+2022-03-21,SQL Database,252
+2022-03-21,Functions,439
+2022-03-21,Monitor,348
+2022-03-22,Virtual Machines,207
+2022-03-22,Blob Storage,1195
+2022-03-22,SQL Database,437
+2022-03-22,Functions,476
+2022-03-22,Monitor,184
+2022-03-23,Virtual Machines,376
+2022-03-23,Blob Storage,129
+2022-03-23,SQL Database,268
+2022-03-23,Functions,310
+2022-03-23,Monitor,175
+2022-03-24,Virtual Machines,387
+2022-03-24,Blob Storage,275
+2022-03-24,SQL Database,156
+2022-03-24,Functions,400
+2022-03-24,Monitor,467
+2022-03-25,Virtual Machines,332
+2022-03-25,Blob Storage,495
+2022-03-25,SQL Database,506
+2022-03-25,Functions,249
+2022-03-25,Monitor,432
+2022-03-26,Virtual Machines,191
+2022-03-26,Blob Storage,321
+2022-03-26,SQL Database,522
+2022-03-26,Functions,157
+2022-03-26,Monitor,351
+2022-03-27,Virtual Machines,367
+2022-03-27,Blob Storage,163
+2022-03-27,SQL Database,352
+2022-03-27,Functions,204
+2022-03-27,Monitor,314
+2022-03-28,Virtual Machines,259
+2022-03-28,Blob Storage,436
+2022-03-28,SQL Database,470
+2022-03-28,Functions,323
+2022-03-28,Monitor,301
+2022-03-29,Virtual Machines,426
+2022-03-29,Blob Storage,471
+2022-03-29,SQL Database,205
+2022-03-29,Functions,220
+2022-03-29,Monitor,299
+2022-03-30,Virtual Machines,131
+2022-03-30,Blob Storage,474
+2022-03-30,SQL Database,425
+2022-03-30,Functions,394
+2022-03-30,Monitor,189
+2022-03-31,Virtual Machines,418
+2022-03-31,Blob Storage,527
+2022-03-31,SQL Database,180
+2022-03-31,Functions,376
+2022-03-31,Monitor,401
+2022-04-01,Virtual Machines,373
+2022-04-01,Blob Storage,425
+2022-04-01,SQL Database,459
+2022-04-01,Functions,321
+2022-04-01,Monitor,246
+2022-04-02,Virtual Machines,270
+2022-04-02,Blob Storage,322
+2022-04-02,SQL Database,383
+2022-04-02,Functions,579
+2022-04-02,Monitor,332
+2022-04-03,Virtual Machines,297
+2022-04-03,Blob Storage,88
+2022-04-03,SQL Database,151
+2022-04-03,Functions,1427
+2022-04-03,Monitor,343
+2022-04-04,Virtual Machines,223
+2022-04-04,Blob Storage,229
+2022-04-04,SQL Database,227
+2022-04-04,Functions,353
+2022-04-04,Monitor,548
+2022-04-05,Virtual Machines,374
+2022-04-05,Blob Storage,426
+2022-04-05,SQL Database,336
+2022-04-05,Functions,510
+2022-04-05,Monitor,261
+2022-04-06,Virtual Machines,368
+2022-04-06,Blob Storage,257
+2022-04-06,SQL Database,453
+2022-04-06,Functions,1595
+2022-04-06,Monitor,129
+2022-04-07,Virtual Machines,361
+2022-04-07,Blob Storage,320
+2022-04-07,SQL Database,473
+2022-04-07,Functions,529
+2022-04-07,Monitor,475
+2022-04-08,Virtual Machines,206
+2022-04-08,Blob Storage,502
+2022-04-08,SQL Database,312
+2022-04-08,Functions,525
+2022-04-08,Monitor,565
+2022-04-09,Virtual Machines,1466
+2022-04-09,Blob Storage,522
+2022-04-09,SQL Database,288
+2022-04-09,Functions,135
+2022-04-09,Monitor,1152
+2022-04-10,Virtual Machines,180
+2022-04-10,Blob Storage,343
+2022-04-10,SQL Database,213
+2022-04-10,Functions,336
+2022-04-10,Monitor,476
+2022-04-11,Virtual Machines,125
+2022-04-11,Blob Storage,384
+2022-04-11,SQL Database,166
+2022-04-11,Functions,458
+2022-04-11,Monitor,526
+2022-04-12,Virtual Machines,506
+2022-04-12,Blob Storage,165
+2022-04-12,SQL Database,528
+2022-04-12,Functions,126
+2022-04-12,Monitor,311
+2022-04-13,Virtual Machines,330
+2022-04-13,Blob Storage,258
+2022-04-13,SQL Database,246
+2022-04-13,Functions,243
+2022-04-13,Monitor,289
+2022-04-14,Virtual Machines,194
+2022-04-14,Blob Storage,242
+2022-04-14,SQL Database,381
+2022-04-14,Functions,437
+2022-04-14,Monitor,197
+2022-04-15,Virtual Machines,179
+2022-04-15,Blob Storage,237
+2022-04-15,SQL Database,243
+2022-04-15,Functions,553
+2022-04-15,Monitor,185
+2022-04-16,Virtual Machines,256
+2022-04-16,Blob Storage,400
+2022-04-16,SQL Database,369
+2022-04-16,Functions,463
+2022-04-16,Monitor,150
+2022-04-17,Virtual Machines,88
+2022-04-17,Blob Storage,374
+2022-04-17,SQL Database,360
+2022-04-17,Functions,123
+2022-04-17,Monitor,327
+2022-04-18,Virtual Machines,338
+2022-04-18,Blob Storage,409
+2022-04-18,SQL Database,299
+2022-04-18,Functions,223
+2022-04-18,Monitor,471
+2022-04-19,Virtual Machines,498
+2022-04-19,Blob Storage,219
+2022-04-19,SQL Database,117
+2022-04-19,Functions,557
+2022-04-19,Monitor,450
+2022-04-20,Virtual Machines,343
+2022-04-20,Blob Storage,508
+2022-04-20,SQL Database,278
+2022-04-20,Functions,316
+2022-04-20,Monitor,494
+2022-04-21,Virtual Machines,276
+2022-04-21,Blob Storage,462
+2022-04-21,SQL Database,512
+2022-04-21,Functions,367
+2022-04-21,Monitor,235
+2022-04-22,Virtual Machines,447
+2022-04-22,Blob Storage,354
+2022-04-22,SQL Database,314
+2022-04-22,Functions,505
+2022-04-22,Monitor,353
+2022-04-23,Virtual Machines,163
+2022-04-23,Blob Storage,358
+2022-04-23,SQL Database,162
+2022-04-23,Functions,227
+2022-04-23,Monitor,299
+2022-04-24,Virtual Machines,212
+2022-04-24,Blob Storage,298
+2022-04-24,SQL Database,308
+2022-04-24,Functions,417
+2022-04-24,Monitor,358
+2022-04-25,Virtual Machines,413
+2022-04-25,Blob Storage,301
+2022-04-25,SQL Database,1149
+2022-04-25,Functions,133
+2022-04-25,Monitor,1982
+2022-04-26,Virtual Machines,425
+2022-04-26,Blob Storage,423
+2022-04-26,SQL Database,437
+2022-04-26,Functions,517
+2022-04-26,Monitor,369
+2022-04-27,Virtual Machines,481
+2022-04-27,Blob Storage,226
+2022-04-27,SQL Database,400
+2022-04-27,Functions,304
+2022-04-27,Monitor,215
+2022-04-28,Virtual Machines,439
+2022-04-28,Blob Storage,540
+2022-04-28,SQL Database,432
+2022-04-28,Functions,128
+2022-04-28,Monitor,430
+2022-04-29,Virtual Machines,235
+2022-04-29,Blob Storage,358
+2022-04-29,SQL Database,280
+2022-04-29,Functions,179
+2022-04-29,Monitor,350
+2022-04-30,Virtual Machines,1753
+2022-04-30,Blob Storage,549
+2022-04-30,SQL Database,497
+2022-04-30,Functions,229
+2022-04-30,Monitor,101
+2022-05-01,Virtual Machines,309
+2022-05-01,Blob Storage,1149
+2022-05-01,SQL Database,496
+2022-05-01,Functions,474
+2022-05-01,Monitor,281
+2022-05-02,Virtual Machines,443
+2022-05-02,Blob Storage,457
+2022-05-02,SQL Database,219
+2022-05-02,Functions,82
+2022-05-02,Monitor,414
+2022-05-03,Virtual Machines,282
+2022-05-03,Blob Storage,493
+2022-05-03,SQL Database,414
+2022-05-03,Functions,80
+2022-05-03,Monitor,102
+2022-05-04,Virtual Machines,211
+2022-05-04,Blob Storage,469
+2022-05-04,SQL Database,130
+2022-05-04,Functions,458
+2022-05-04,Monitor,158
+2022-05-05,Virtual Machines,106
+2022-05-05,Blob Storage,433
+2022-05-05,SQL Database,318
+2022-05-05,Functions,229
+2022-05-05,Monitor,467
+2022-05-06,Virtual Machines,439
+2022-05-06,Blob Storage,364
+2022-05-06,SQL Database,402
+2022-05-06,Functions,460
+2022-05-06,Monitor,429
+2022-05-07,Virtual Machines,334
+2022-05-07,Blob Storage,318
+2022-05-07,SQL Database,466
+2022-05-07,Functions,301
+2022-05-07,Monitor,276
+2022-05-08,Virtual Machines,441
+2022-05-08,Blob Storage,252
+2022-05-08,SQL Database,244
+2022-05-08,Functions,346
+2022-05-08,Monitor,389
+2022-05-09,Virtual Machines,337
+2022-05-09,Blob Storage,414
+2022-05-09,SQL Database,456
+2022-05-09,Functions,387
+2022-05-09,Monitor,244
+2022-05-10,Virtual Machines,275
+2022-05-10,Blob Storage,170
+2022-05-10,SQL Database,482
+2022-05-10,Functions,1438
+2022-05-10,Monitor,261
+2022-05-11,Virtual Machines,321
+2022-05-11,Blob Storage,121
+2022-05-11,SQL Database,346
+2022-05-11,Functions,394
+2022-05-11,Monitor,407
+2022-05-12,Virtual Machines,302
+2022-05-12,Blob Storage,482
+2022-05-12,SQL Database,182
+2022-05-12,Functions,252
+2022-05-12,Monitor,375
+2022-05-13,Virtual Machines,1356
+2022-05-13,Blob Storage,337
+2022-05-13,SQL Database,302
+2022-05-13,Functions,171
+2022-05-13,Monitor,185
+2022-05-14,Virtual Machines,404
+2022-05-14,Blob Storage,164
+2022-05-14,SQL Database,289
+2022-05-14,Functions,418
+2022-05-14,Monitor,238
+2022-05-15,Virtual Machines,924
+2022-05-15,Blob Storage,188
+2022-05-15,SQL Database,251
+2022-05-15,Functions,1401
+2022-05-15,Monitor,492
+2022-05-16,Virtual Machines,457
+2022-05-16,Blob Storage,230
+2022-05-16,SQL Database,496
+2022-05-16,Functions,486
+2022-05-16,Monitor,509
+2022-05-17,Virtual Machines,253
+2022-05-17,Blob Storage,518
+2022-05-17,SQL Database,435
+2022-05-17,Functions,144
+2022-05-17,Monitor,234
+2022-05-18,Virtual Machines,208
+2022-05-18,Blob Storage,399
+2022-05-18,SQL Database,159
+2022-05-18,Functions,271
+2022-05-18,Monitor,442
+2022-05-19,Virtual Machines,327
+2022-05-19,Blob Storage,397
+2022-05-19,SQL Database,122
+2022-05-19,Functions,485
+2022-05-19,Monitor,524
+2022-05-20,Virtual Machines,246
+2022-05-20,Blob Storage,378
+2022-05-20,SQL Database,181
+2022-05-20,Functions,347
+2022-05-20,Monitor,152
+2022-05-21,Virtual Machines,377
+2022-05-21,Blob Storage,534
+2022-05-21,SQL Database,285
+2022-05-21,Functions,210
+2022-05-21,Monitor,334
+2022-05-22,Virtual Machines,382
+2022-05-22,Blob Storage,420
+2022-05-22,SQL Database,290
+2022-05-22,Functions,1788
+2022-05-22,Monitor,196
+2022-05-23,Virtual Machines,333
+2022-05-23,Blob Storage,572
+2022-05-23,SQL Database,178
+2022-05-23,Functions,259
+2022-05-23,Monitor,340
+2022-05-24,Virtual Machines,505
+2022-05-24,Blob Storage,289
+2022-05-24,SQL Database,341
+2022-05-24,Functions,139
+2022-05-24,Monitor,450
+2022-05-25,Virtual Machines,354
+2022-05-25,Blob Storage,293
+2022-05-25,SQL Database,432
+2022-05-25,Functions,465
+2022-05-25,Monitor,530
+2022-05-26,Virtual Machines,146
+2022-05-26,Blob Storage,336
+2022-05-26,SQL Database,138
+2022-05-26,Functions,417
+2022-05-26,Monitor,455
+2022-05-27,Virtual Machines,450
+2022-05-27,Blob Storage,499
+2022-05-27,SQL Database,184
+2022-05-27,Functions,146
+2022-05-27,Monitor,370
+2022-05-28,Virtual Machines,396
+2022-05-28,Blob Storage,357
+2022-05-28,SQL Database,203
+2022-05-28,Functions,304
+2022-05-28,Monitor,1592
+2022-05-29,Virtual Machines,440
+2022-05-29,Blob Storage,1534
+2022-05-29,SQL Database,427
+2022-05-29,Functions,384
+2022-05-29,Monitor,130
+2022-05-30,Virtual Machines,462
+2022-05-30,Blob Storage,297
+2022-05-30,SQL Database,323
+2022-05-30,Functions,264
+2022-05-30,Monitor,294
+2022-05-31,Virtual Machines,469
+2022-05-31,Blob Storage,505
+2022-05-31,SQL Database,392
+2022-05-31,Functions,223
+2022-05-31,Monitor,458
+2022-06-01,Virtual Machines,318
+2022-06-01,Blob Storage,317
+2022-06-01,SQL Database,382
+2022-06-01,Functions,286
+2022-06-01,Monitor,156
+2022-06-02,Virtual Machines,219
+2022-06-02,Blob Storage,425
+2022-06-02,SQL Database,282
+2022-06-02,Functions,369
+2022-06-02,Monitor,1100
+2022-06-03,Virtual Machines,270
+2022-06-03,Blob Storage,457
+2022-06-03,SQL Database,786
+2022-06-03,Functions,364
+2022-06-03,Monitor,154
+2022-06-04,Virtual Machines,150
+2022-06-04,Blob Storage,395
+2022-06-04,SQL Database,272
+2022-06-04,Functions,147
+2022-06-04,Monitor,127
+2022-06-05,Virtual Machines,405
+2022-06-05,Blob Storage,312
+2022-06-05,SQL Database,1839
+2022-06-05,Functions,290
+2022-06-05,Monitor,205
+2022-06-06,Virtual Machines,200
+2022-06-06,Blob Storage,267
+2022-06-06,SQL Database,124
+2022-06-06,Functions,511
+2022-06-06,Monitor,256
+2022-06-07,Virtual Machines,358
+2022-06-07,Blob Storage,503
+2022-06-07,SQL Database,442
+2022-06-07,Functions,538
+2022-06-07,Monitor,265
+2022-06-08,Virtual Machines,335
+2022-06-08,Blob Storage,303
+2022-06-08,SQL Database,373
+2022-06-08,Functions,117
+2022-06-08,Monitor,534
+2022-06-09,Virtual Machines,450
+2022-06-09,Blob Storage,511
+2022-06-09,SQL Database,159
+2022-06-09,Functions,385
+2022-06-09,Monitor,518
+2022-06-10,Virtual Machines,545
+2022-06-10,Blob Storage,282
+2022-06-10,SQL Database,260
+2022-06-10,Functions,450
+2022-06-10,Monitor,362
+2022-06-11,Virtual Machines,297
+2022-06-11,Blob Storage,537
+2022-06-11,SQL Database,284
+2022-06-11,Functions,325
+2022-06-11,Monitor,476
+2022-06-12,Virtual Machines,408
+2022-06-12,Blob Storage,263
+2022-06-12,SQL Database,299
+2022-06-12,Functions,385
+2022-06-12,Monitor,1680
+2022-06-13,Virtual Machines,320
+2022-06-13,Blob Storage,215
+2022-06-13,SQL Database,523
+2022-06-13,Functions,212
+2022-06-13,Monitor,300
+2022-06-14,Virtual Machines,546
+2022-06-14,Blob Storage,146
+2022-06-14,SQL Database,274
+2022-06-14,Functions,131
+2022-06-14,Monitor,232
+2022-06-15,Virtual Machines,326
+2022-06-15,Blob Storage,145
+2022-06-15,SQL Database,314
+2022-06-15,Functions,337
+2022-06-15,Monitor,474
+2022-06-16,Virtual Machines,481
+2022-06-16,Blob Storage,387
+2022-06-16,SQL Database,428
+2022-06-16,Functions,454
+2022-06-16,Monitor,285
+2022-06-17,Virtual Machines,485
+2022-06-17,Blob Storage,262
+2022-06-17,SQL Database,405
+2022-06-17,Functions,396
+2022-06-17,Monitor,446
+2022-06-18,Virtual Machines,429
+2022-06-18,Blob Storage,1749
+2022-06-18,SQL Database,315
+2022-06-18,Functions,543
+2022-06-18,Monitor,100
+2022-06-19,Virtual Machines,445
+2022-06-19,Blob Storage,243
+2022-06-19,SQL Database,240
+2022-06-19,Functions,140
+2022-06-19,Monitor,362
+2022-06-20,Virtual Machines,256
+2022-06-20,Blob Storage,418
+2022-06-20,SQL Database,185
+2022-06-20,Functions,253
+2022-06-20,Monitor,327
+2022-06-21,Virtual Machines,247
+2022-06-21,Blob Storage,458
+2022-06-21,SQL Database,443
+2022-06-21,Functions,482
+2022-06-21,Monitor,273
+2022-06-22,Virtual Machines,559
+2022-06-22,Blob Storage,576
+2022-06-22,SQL Database,465
+2022-06-22,Functions,406
+2022-06-22,Monitor,476
+2022-06-23,Virtual Machines,271
+2022-06-23,Blob Storage,368
+2022-06-23,SQL Database,363
+2022-06-23,Functions,265
+2022-06-23,Monitor,374
+2022-06-24,Virtual Machines,81
+2022-06-24,Blob Storage,394
+2022-06-24,SQL Database,180
+2022-06-24,Functions,347
+2022-06-24,Monitor,1312
+2022-06-25,Virtual Machines,110
+2022-06-25,Blob Storage,335
+2022-06-25,SQL Database,264
+2022-06-25,Functions,1196
+2022-06-25,Monitor,290
+2022-06-26,Virtual Machines,461
+2022-06-26,Blob Storage,481
+2022-06-26,SQL Database,457
+2022-06-26,Functions,434
+2022-06-26,Monitor,327
+2022-06-27,Virtual Machines,346
+2022-06-27,Blob Storage,393
+2022-06-27,SQL Database,89
+2022-06-27,Functions,180
+2022-06-27,Monitor,315
+2022-06-28,Virtual Machines,380
+2022-06-28,Blob Storage,472
+2022-06-28,SQL Database,91
+2022-06-28,Functions,390
+2022-06-28,Monitor,405
+2022-06-29,Virtual Machines,292
+2022-06-29,Blob Storage,492
+2022-06-29,SQL Database,176
+2022-06-29,Functions,454
+2022-06-29,Monitor,253
+2022-06-30,Virtual Machines,207
+2022-06-30,Blob Storage,99
+2022-06-30,SQL Database,496
+2022-06-30,Functions,373
+2022-06-30,Monitor,228
+2022-07-01,Virtual Machines,209
+2022-07-01,Blob Storage,1012
+2022-07-01,SQL Database,472
+2022-07-01,Functions,494
+2022-07-01,Monitor,1894
+2022-07-02,Virtual Machines,214
+2022-07-02,Blob Storage,398
+2022-07-02,SQL Database,418
+2022-07-02,Functions,218
+2022-07-02,Monitor,248
+2022-07-03,Virtual Machines,1460
+2022-07-03,Blob Storage,426
+2022-07-03,SQL Database,534
+2022-07-03,Functions,283
+2022-07-03,Monitor,409
+2022-07-04,Virtual Machines,174
+2022-07-04,Blob Storage,192
+2022-07-04,SQL Database,513
+2022-07-04,Functions,95
+2022-07-04,Monitor,250
+2022-07-05,Virtual Machines,387
+2022-07-05,Blob Storage,259
+2022-07-05,SQL Database,262
+2022-07-05,Functions,205
+2022-07-05,Monitor,753
+2022-07-06,Virtual Machines,260
+2022-07-06,Blob Storage,340
+2022-07-06,SQL Database,391
+2022-07-06,Functions,367
+2022-07-06,Monitor,460
+2022-07-07,Virtual Machines,210
+2022-07-07,Blob Storage,365
+2022-07-07,SQL Database,504
+2022-07-07,Functions,465
+2022-07-07,Monitor,467
+2022-07-08,Virtual Machines,236
+2022-07-08,Blob Storage,387
+2022-07-08,SQL Database,442
+2022-07-08,Functions,594
+2022-07-08,Monitor,1555
+2022-07-09,Virtual Machines,290
+2022-07-09,Blob Storage,527
+2022-07-09,SQL Database,176
+2022-07-09,Functions,193
+2022-07-09,Monitor,1642
+2022-07-10,Virtual Machines,182
+2022-07-10,Blob Storage,206
+2022-07-10,SQL Database,290
+2022-07-10,Functions,236
+2022-07-10,Monitor,286
+2022-07-11,Virtual Machines,407
+2022-07-11,Blob Storage,480
+2022-07-11,SQL Database,293
+2022-07-11,Functions,518
+2022-07-11,Monitor,214
+2022-07-12,Virtual Machines,365
+2022-07-12,Blob Storage,474
+2022-07-12,SQL Database,1514
+2022-07-12,Functions,234
+2022-07-12,Monitor,190
+2022-07-13,Virtual Machines,303
+2022-07-13,Blob Storage,144
+2022-07-13,SQL Database,425
+2022-07-13,Functions,477
+2022-07-13,Monitor,534
+2022-07-14,Virtual Machines,376
+2022-07-14,Blob Storage,432
+2022-07-14,SQL Database,504
+2022-07-14,Functions,481
+2022-07-14,Monitor,1649
+2022-07-15,Virtual Machines,431
+2022-07-15,Blob Storage,431
+2022-07-15,SQL Database,316
+2022-07-15,Functions,404
+2022-07-15,Monitor,339
+2022-07-16,Virtual Machines,338
+2022-07-16,Blob Storage,245
+2022-07-16,SQL Database,351
+2022-07-16,Functions,286
+2022-07-16,Monitor,150
+2022-07-17,Virtual Machines,112
+2022-07-17,Blob Storage,517
+2022-07-17,SQL Database,489
+2022-07-17,Functions,465
+2022-07-17,Monitor,522
+2022-07-18,Virtual Machines,392
+2022-07-18,Blob Storage,505
+2022-07-18,SQL Database,204
+2022-07-18,Functions,401
+2022-07-18,Monitor,181
+2022-07-19,Virtual Machines,127
+2022-07-19,Blob Storage,350
+2022-07-19,SQL Database,474
+2022-07-19,Functions,663
+2022-07-19,Monitor,452
+2022-07-20,Virtual Machines,386
+2022-07-20,Blob Storage,197
+2022-07-20,SQL Database,468
+2022-07-20,Functions,231
+2022-07-20,Monitor,464
+2022-07-21,Virtual Machines,198
+2022-07-21,Blob Storage,198
+2022-07-21,SQL Database,278
+2022-07-21,Functions,142
+2022-07-21,Monitor,975
+2022-07-22,Virtual Machines,385
+2022-07-22,Blob Storage,1250
+2022-07-22,SQL Database,331
+2022-07-22,Functions,181
+2022-07-22,Monitor,220
+2022-07-23,Virtual Machines,286
+2022-07-23,Blob Storage,194
+2022-07-23,SQL Database,220
+2022-07-23,Functions,320
+2022-07-23,Monitor,435
+2022-07-24,Virtual Machines,363
+2022-07-24,Blob Storage,322
+2022-07-24,SQL Database,340
+2022-07-24,Functions,1725
+2022-07-24,Monitor,224
+2022-07-25,Virtual Machines,382
+2022-07-25,Blob Storage,385
+2022-07-25,SQL Database,355
+2022-07-25,Functions,224
+2022-07-25,Monitor,1332
+2022-07-26,Virtual Machines,332
+2022-07-26,Blob Storage,326
+2022-07-26,SQL Database,435
+2022-07-26,Functions,184
+2022-07-26,Monitor,242
+2022-07-27,Virtual Machines,362
+2022-07-27,Blob Storage,287
+2022-07-27,SQL Database,171
+2022-07-27,Functions,464
+2022-07-27,Monitor,361
+2022-07-28,Virtual Machines,342
+2022-07-28,Blob Storage,408
+2022-07-28,SQL Database,469
+2022-07-28,Functions,387
+2022-07-28,Monitor,264
+2022-07-29,Virtual Machines,335
+2022-07-29,Blob Storage,476
+2022-07-29,SQL Database,420
+2022-07-29,Functions,449
+2022-07-29,Monitor,443
+2022-07-30,Virtual Machines,223
+2022-07-30,Blob Storage,486
+2022-07-30,SQL Database,160
+2022-07-30,Functions,589
+2022-07-30,Monitor,302
+2022-07-31,Virtual Machines,144
+2022-07-31,Blob Storage,383
+2022-07-31,SQL Database,316
+2022-07-31,Functions,303
+2022-07-31,Monitor,463
+2022-08-01,Virtual Machines,362
+2022-08-01,Blob Storage,237
+2022-08-01,SQL Database,420
+2022-08-01,Functions,248
+2022-08-01,Monitor,949
+2022-08-02,Virtual Machines,123
+2022-08-02,Blob Storage,291
+2022-08-02,SQL Database,198
+2022-08-02,Functions,298
+2022-08-02,Monitor,407
+2022-08-03,Virtual Machines,439
+2022-08-03,Blob Storage,1675
+2022-08-03,SQL Database,257
+2022-08-03,Functions,403
+2022-08-03,Monitor,52
+2022-08-04,Virtual Machines,519
+2022-08-04,Blob Storage,238
+2022-08-04,SQL Database,234
+2022-08-04,Functions,455
+2022-08-04,Monitor,484
+2022-08-05,Virtual Machines,332
+2022-08-05,Blob Storage,177
+2022-08-05,SQL Database,482
+2022-08-05,Functions,315
+2022-08-05,Monitor,182
+2022-08-06,Virtual Machines,312
+2022-08-06,Blob Storage,1265
+2022-08-06,SQL Database,279
+2022-08-06,Functions,530
+2022-08-06,Monitor,332
+2022-08-07,Virtual Machines,231
+2022-08-07,Blob Storage,275
+2022-08-07,SQL Database,502
+2022-08-07,Functions,441
+2022-08-07,Monitor,419
+2022-08-08,Virtual Machines,375
+2022-08-08,Blob Storage,274
+2022-08-08,SQL Database,189
+2022-08-08,Functions,417
+2022-08-08,Monitor,455
+2022-08-09,Virtual Machines,113
+2022-08-09,Blob Storage,412
+2022-08-09,SQL Database,161
+2022-08-09,Functions,255
+2022-08-09,Monitor,528
+2022-08-10,Virtual Machines,392
+2022-08-10,Blob Storage,352
+2022-08-10,SQL Database,411
+2022-08-10,Functions,1674
+2022-08-10,Monitor,230
+2022-08-11,Virtual Machines,494
+2022-08-11,Blob Storage,550
+2022-08-11,SQL Database,559
+2022-08-11,Functions,473
+2022-08-11,Monitor,379
+2022-08-12,Virtual Machines,138
+2022-08-12,Blob Storage,451
+2022-08-12,SQL Database,404
+2022-08-12,Functions,553
+2022-08-12,Monitor,212
+2022-08-13,Virtual Machines,217
+2022-08-13,Blob Storage,119
+2022-08-13,SQL Database,125
+2022-08-13,Functions,504
+2022-08-13,Monitor,140
+2022-08-14,Virtual Machines,392
+2022-08-14,Blob Storage,195
+2022-08-14,SQL Database,374
+2022-08-14,Functions,78
+2022-08-14,Monitor,331
+2022-08-15,Virtual Machines,355
+2022-08-15,Blob Storage,335
+2022-08-15,SQL Database,324
+2022-08-15,Functions,378
+2022-08-15,Monitor,474
+2022-08-16,Virtual Machines,515
+2022-08-16,Blob Storage,285
+2022-08-16,SQL Database,307
+2022-08-16,Functions,200
+2022-08-16,Monitor,453
+2022-08-17,Virtual Machines,303
+2022-08-17,Blob Storage,197
+2022-08-17,SQL Database,224
+2022-08-17,Functions,122
+2022-08-17,Monitor,125
+2022-08-18,Virtual Machines,175
+2022-08-18,Blob Storage,336
+2022-08-18,SQL Database,301
+2022-08-18,Functions,202
+2022-08-18,Monitor,483
+2022-08-19,Virtual Machines,390
+2022-08-19,Blob Storage,148
+2022-08-19,SQL Database,409
+2022-08-19,Functions,235
+2022-08-19,Monitor,371
+2022-08-20,Virtual Machines,804
+2022-08-20,Blob Storage,390
+2022-08-20,SQL Database,159
+2022-08-20,Functions,258
+2022-08-20,Monitor,315
+2022-08-21,Virtual Machines,355
+2022-08-21,Blob Storage,336
+2022-08-21,SQL Database,202
+2022-08-21,Functions,233
+2022-08-21,Monitor,418
+2022-08-22,Virtual Machines,141
+2022-08-22,Blob Storage,174
+2022-08-22,SQL Database,192
+2022-08-22,Functions,128
+2022-08-22,Monitor,253
+2022-08-23,Virtual Machines,190
+2022-08-23,Blob Storage,422
+2022-08-23,SQL Database,415
+2022-08-23,Functions,204
+2022-08-23,Monitor,312
+2022-08-24,Virtual Machines,179
+2022-08-24,Blob Storage,481
+2022-08-24,SQL Database,404
+2022-08-24,Functions,195
+2022-08-24,Monitor,180
+2022-08-25,Virtual Machines,503
+2022-08-25,Blob Storage,200
+2022-08-25,SQL Database,306
+2022-08-25,Functions,1523
+2022-08-25,Monitor,110
+2022-08-26,Virtual Machines,313
+2022-08-26,Blob Storage,326
+2022-08-26,SQL Database,163
+2022-08-26,Functions,331
+2022-08-26,Monitor,299
+2022-08-27,Virtual Machines,255
+2022-08-27,Blob Storage,206
+2022-08-27,SQL Database,507
+2022-08-27,Functions,198
+2022-08-27,Monitor,442
+2022-08-28,Virtual Machines,101
+2022-08-28,Blob Storage,502
+2022-08-28,SQL Database,1760
+2022-08-28,Functions,295
+2022-08-28,Monitor,316
+2022-08-29,Virtual Machines,410
+2022-08-29,Blob Storage,438
+2022-08-29,SQL Database,273
+2022-08-29,Functions,420
+2022-08-29,Monitor,336
+2022-08-30,Virtual Machines,522
+2022-08-30,Blob Storage,495
+2022-08-30,SQL Database,254
+2022-08-30,Functions,372
+2022-08-30,Monitor,439
+2022-08-31,Virtual Machines,359
+2022-08-31,Blob Storage,504
+2022-08-31,SQL Database,351
+2022-08-31,Functions,394
+2022-08-31,Monitor,519
+2022-09-01,Virtual Machines,93
+2022-09-01,Blob Storage,469
+2022-09-01,SQL Database,293
+2022-09-01,Functions,146
+2022-09-01,Monitor,395
+2022-09-02,Virtual Machines,529
+2022-09-02,Blob Storage,101
+2022-09-02,SQL Database,130
+2022-09-02,Functions,524
+2022-09-02,Monitor,338
+2022-09-03,Virtual Machines,293
+2022-09-03,Blob Storage,459
+2022-09-03,SQL Database,293
+2022-09-03,Functions,532
+2022-09-03,Monitor,146
+2022-09-04,Virtual Machines,275
+2022-09-04,Blob Storage,335
+2022-09-04,SQL Database,171
+2022-09-04,Functions,531
+2022-09-04,Monitor,479
+2022-09-05,Virtual Machines,101
+2022-09-05,Blob Storage,346
+2022-09-05,SQL Database,312
+2022-09-05,Functions,175
+2022-09-05,Monitor,522
+2022-09-06,Virtual Machines,310
+2022-09-06,Blob Storage,443
+2022-09-06,SQL Database,491
+2022-09-06,Functions,74
+2022-09-06,Monitor,190
+2022-09-07,Virtual Machines,299
+2022-09-07,Blob Storage,1533
+2022-09-07,SQL Database,500
+2022-09-07,Functions,1667
+2022-09-07,Monitor,215
+2022-09-08,Virtual Machines,929
+2022-09-08,Blob Storage,531
+2022-09-08,SQL Database,187
+2022-09-08,Functions,396
+2022-09-08,Monitor,487
+2022-09-09,Virtual Machines,138
+2022-09-09,Blob Storage,405
+2022-09-09,SQL Database,134
+2022-09-09,Functions,427
+2022-09-09,Monitor,212
+2022-09-10,Virtual Machines,509
+2022-09-10,Blob Storage,455
+2022-09-10,SQL Database,458
+2022-09-10,Functions,514
+2022-09-10,Monitor,300
+2022-09-11,Virtual Machines,532
+2022-09-11,Blob Storage,212
+2022-09-11,SQL Database,200
+2022-09-11,Functions,194
+2022-09-11,Monitor,209
+2022-09-12,Virtual Machines,319
+2022-09-12,Blob Storage,125
+2022-09-12,SQL Database,543
+2022-09-12,Functions,401
+2022-09-12,Monitor,524
+2022-09-13,Virtual Machines,220
+2022-09-13,Blob Storage,231
+2022-09-13,SQL Database,395
+2022-09-13,Functions,306
+2022-09-13,Monitor,247
+2022-09-14,Virtual Machines,161
+2022-09-14,Blob Storage,514
+2022-09-14,SQL Database,80
+2022-09-14,Functions,495
+2022-09-14,Monitor,205
+2022-09-15,Virtual Machines,1158
+2022-09-15,Blob Storage,287
+2022-09-15,SQL Database,299
+2022-09-15,Functions,159
+2022-09-15,Monitor,178
+2022-09-16,Virtual Machines,264
+2022-09-16,Blob Storage,243
+2022-09-16,SQL Database,566
+2022-09-16,Functions,157
+2022-09-16,Monitor,1548
+2022-09-17,Virtual Machines,416
+2022-09-17,Blob Storage,1110
+2022-09-17,SQL Database,392
+2022-09-17,Functions,543
+2022-09-17,Monitor,487
+2022-09-18,Virtual Machines,485
+2022-09-18,Blob Storage,374
+2022-09-18,SQL Database,429
+2022-09-18,Functions,456
+2022-09-18,Monitor,236
+2022-09-19,Virtual Machines,160
+2022-09-19,Blob Storage,186
+2022-09-19,SQL Database,1835
+2022-09-19,Functions,228
+2022-09-19,Monitor,249
+2022-09-20,Virtual Machines,211
+2022-09-20,Blob Storage,218
+2022-09-20,SQL Database,199
+2022-09-20,Functions,193
+2022-09-20,Monitor,422
+2022-09-21,Virtual Machines,481
+2022-09-21,Blob Storage,1055
+2022-09-21,SQL Database,350
+2022-09-21,Functions,83
+2022-09-21,Monitor,229
+2022-09-22,Virtual Machines,338
+2022-09-22,Blob Storage,157
+2022-09-22,SQL Database,422
+2022-09-22,Functions,482
+2022-09-22,Monitor,400
+2022-09-23,Virtual Machines,285
+2022-09-23,Blob Storage,301
+2022-09-23,SQL Database,441
+2022-09-23,Functions,231
+2022-09-23,Monitor,363
+2022-09-24,Virtual Machines,688
+2022-09-24,Blob Storage,98
+2022-09-24,SQL Database,140
+2022-09-24,Functions,147
+2022-09-24,Monitor,275
+2022-09-25,Virtual Machines,313
+2022-09-25,Blob Storage,1098
+2022-09-25,SQL Database,378
+2022-09-25,Functions,318
+2022-09-25,Monitor,339
+2022-09-26,Virtual Machines,431
+2022-09-26,Blob Storage,538
+2022-09-26,SQL Database,469
+2022-09-26,Functions,136
+2022-09-26,Monitor,313
+2022-09-27,Virtual Machines,155
+2022-09-27,Blob Storage,205
+2022-09-27,SQL Database,1338
+2022-09-27,Functions,110
+2022-09-27,Monitor,71
+2022-09-28,Virtual Machines,322
+2022-09-28,Blob Storage,193
+2022-09-28,SQL Database,243
+2022-09-28,Functions,406
+2022-09-28,Monitor,428
+2022-09-29,Virtual Machines,512
+2022-09-29,Blob Storage,190
+2022-09-29,SQL Database,242
+2022-09-29,Functions,530
+2022-09-29,Monitor,228
+2022-09-30,Virtual Machines,80
+2022-09-30,Blob Storage,356
+2022-09-30,SQL Database,341
+2022-09-30,Functions,368
+2022-09-30,Monitor,393
+2022-10-01,Virtual Machines,284
+2022-10-01,Blob Storage,356
+2022-10-01,SQL Database,542
+2022-10-01,Functions,465
+2022-10-01,Monitor,205
+2022-10-02,Virtual Machines,128
+2022-10-02,Blob Storage,201
+2022-10-02,SQL Database,332
+2022-10-02,Functions,477
+2022-10-02,Monitor,191
+2022-10-03,Virtual Machines,533
+2022-10-03,Blob Storage,281
+2022-10-03,SQL Database,510
+2022-10-03,Functions,99
+2022-10-03,Monitor,297
+2022-10-04,Virtual Machines,334
+2022-10-04,Blob Storage,500
+2022-10-04,SQL Database,157
+2022-10-04,Functions,471
+2022-10-04,Monitor,453
+2022-10-05,Virtual Machines,491
+2022-10-05,Blob Storage,278
+2022-10-05,SQL Database,304
+2022-10-05,Functions,154
+2022-10-05,Monitor,101
+2022-10-06,Virtual Machines,392
+2022-10-06,Blob Storage,278
+2022-10-06,SQL Database,406
+2022-10-06,Functions,436
+2022-10-06,Monitor,439
+2022-10-07,Virtual Machines,347
+2022-10-07,Blob Storage,340
+2022-10-07,SQL Database,198
+2022-10-07,Functions,71
+2022-10-07,Monitor,216
+2022-10-08,Virtual Machines,168
+2022-10-08,Blob Storage,394
+2022-10-08,SQL Database,200
+2022-10-08,Functions,148
+2022-10-08,Monitor,361
+2022-10-09,Virtual Machines,1300
+2022-10-09,Blob Storage,191
+2022-10-09,SQL Database,300
+2022-10-09,Functions,297
+2022-10-09,Monitor,150
+2022-10-10,Virtual Machines,370
+2022-10-10,Blob Storage,353
+2022-10-10,SQL Database,468
+2022-10-10,Functions,207
+2022-10-10,Monitor,260
+2022-10-11,Virtual Machines,468
+2022-10-11,Blob Storage,428
+2022-10-11,SQL Database,109
+2022-10-11,Functions,489
+2022-10-11,Monitor,398
+2022-10-12,Virtual Machines,306
+2022-10-12,Blob Storage,209
+2022-10-12,SQL Database,401
+2022-10-12,Functions,306
+2022-10-12,Monitor,238
+2022-10-13,Virtual Machines,509
+2022-10-13,Blob Storage,484
+2022-10-13,SQL Database,178
+2022-10-13,Functions,442
+2022-10-13,Monitor,1410
+2022-10-14,Virtual Machines,366
+2022-10-14,Blob Storage,210
+2022-10-14,SQL Database,498
+2022-10-14,Functions,262
+2022-10-14,Monitor,339
+2022-10-15,Virtual Machines,531
+2022-10-15,Blob Storage,512
+2022-10-15,SQL Database,63
+2022-10-15,Functions,572
+2022-10-15,Monitor,551
+2022-10-16,Virtual Machines,262
+2022-10-16,Blob Storage,138
+2022-10-16,SQL Database,373
+2022-10-16,Functions,484
+2022-10-16,Monitor,345
+2022-10-17,Virtual Machines,169
+2022-10-17,Blob Storage,285
+2022-10-17,SQL Database,502
+2022-10-17,Functions,526
+2022-10-17,Monitor,476
+2022-10-18,Virtual Machines,186
+2022-10-18,Blob Storage,297
+2022-10-18,SQL Database,542
+2022-10-18,Functions,218
+2022-10-18,Monitor,408
+2022-10-19,Virtual Machines,157
+2022-10-19,Blob Storage,559
+2022-10-19,SQL Database,169
+2022-10-19,Functions,386
+2022-10-19,Monitor,174
+2022-10-20,Virtual Machines,403
+2022-10-20,Blob Storage,157
+2022-10-20,SQL Database,350
+2022-10-20,Functions,221
+2022-10-20,Monitor,593
+2022-10-21,Virtual Machines,484
+2022-10-21,Blob Storage,435
+2022-10-21,SQL Database,352
+2022-10-21,Functions,157
+2022-10-21,Monitor,259
+2022-10-22,Virtual Machines,436
+2022-10-22,Blob Storage,470
+2022-10-22,SQL Database,471
+2022-10-22,Functions,350
+2022-10-22,Monitor,140
+2022-10-23,Virtual Machines,204
+2022-10-23,Blob Storage,236
+2022-10-23,SQL Database,184
+2022-10-23,Functions,326
+2022-10-23,Monitor,380
+2022-10-24,Virtual Machines,500
+2022-10-24,Blob Storage,289
+2022-10-24,SQL Database,518
+2022-10-24,Functions,211
+2022-10-24,Monitor,407
+2022-10-25,Virtual Machines,744
+2022-10-25,Blob Storage,348
+2022-10-25,SQL Database,587
+2022-10-25,Functions,330
+2022-10-25,Monitor,489
+2022-10-26,Virtual Machines,324
+2022-10-26,Blob Storage,273
+2022-10-26,SQL Database,130
+2022-10-26,Functions,566
+2022-10-26,Monitor,428
+2022-10-27,Virtual Machines,149
+2022-10-27,Blob Storage,258
+2022-10-27,SQL Database,142
+2022-10-27,Functions,339
+2022-10-27,Monitor,455
+2022-10-28,Virtual Machines,227
+2022-10-28,Blob Storage,531
+2022-10-28,SQL Database,382
+2022-10-28,Functions,295
+2022-10-28,Monitor,194
+2022-10-29,Virtual Machines,279
+2022-10-29,Blob Storage,399
+2022-10-29,SQL Database,391
+2022-10-29,Functions,978
+2022-10-29,Monitor,225
+2022-10-30,Virtual Machines,145
+2022-10-30,Blob Storage,263
+2022-10-30,SQL Database,175
+2022-10-30,Functions,475
+2022-10-30,Monitor,320
+2022-10-31,Virtual Machines,437
+2022-10-31,Blob Storage,318
+2022-10-31,SQL Database,380
+2022-10-31,Functions,83
+2022-10-31,Monitor,213
+2022-11-01,Virtual Machines,140
+2022-11-01,Blob Storage,276
+2022-11-01,SQL Database,454
+2022-11-01,Functions,158
+2022-11-01,Monitor,403
+2022-11-02,Virtual Machines,241
+2022-11-02,Blob Storage,459
+2022-11-02,SQL Database,325
+2022-11-02,Functions,114
+2022-11-02,Monitor,218
+2022-11-03,Virtual Machines,193
+2022-11-03,Blob Storage,255
+2022-11-03,SQL Database,301
+2022-11-03,Functions,166
+2022-11-03,Monitor,61
+2022-11-04,Virtual Machines,213
+2022-11-04,Blob Storage,204
+2022-11-04,SQL Database,308
+2022-11-04,Functions,966
+2022-11-04,Monitor,390
+2022-11-05,Virtual Machines,213
+2022-11-05,Blob Storage,203
+2022-11-05,SQL Database,257
+2022-11-05,Functions,386
+2022-11-05,Monitor,372
+2022-11-06,Virtual Machines,291
+2022-11-06,Blob Storage,235
+2022-11-06,SQL Database,364
+2022-11-06,Functions,189
+2022-11-06,Monitor,456
+2022-11-07,Virtual Machines,265
+2022-11-07,Blob Storage,423
+2022-11-07,SQL Database,460
+2022-11-07,Functions,459
+2022-11-07,Monitor,177
+2022-11-08,Virtual Machines,337
+2022-11-08,Blob Storage,405
+2022-11-08,SQL Database,200
+2022-11-08,Functions,541
+2022-11-08,Monitor,138
+2022-11-09,Virtual Machines,259
+2022-11-09,Blob Storage,532
+2022-11-09,SQL Database,192
+2022-11-09,Functions,288
+2022-11-09,Monitor,325
+2022-11-10,Virtual Machines,122
+2022-11-10,Blob Storage,250
+2022-11-10,SQL Database,334
+2022-11-10,Functions,178
+2022-11-10,Monitor,430
+2022-11-11,Virtual Machines,281
+2022-11-11,Blob Storage,465
+2022-11-11,SQL Database,342
+2022-11-11,Functions,169
+2022-11-11,Monitor,169
+2022-11-12,Virtual Machines,238
+2022-11-12,Blob Storage,451
+2022-11-12,SQL Database,320
+2022-11-12,Functions,377
+2022-11-12,Monitor,408
+2022-11-13,Virtual Machines,454
+2022-11-13,Blob Storage,413
+2022-11-13,SQL Database,423
+2022-11-13,Functions,353
+2022-11-13,Monitor,363
+2022-11-14,Virtual Machines,438
+2022-11-14,Blob Storage,238
+2022-11-14,SQL Database,312
+2022-11-14,Functions,287
+2022-11-14,Monitor,164
+2022-11-15,Virtual Machines,337
+2022-11-15,Blob Storage,364
+2022-11-15,SQL Database,350
+2022-11-15,Functions,313
+2022-11-15,Monitor,339
+2022-11-16,Virtual Machines,207
+2022-11-16,Blob Storage,568
+2022-11-16,SQL Database,205
+2022-11-16,Functions,234
+2022-11-16,Monitor,185
+2022-11-17,Virtual Machines,401
+2022-11-17,Blob Storage,308
+2022-11-17,SQL Database,179
+2022-11-17,Functions,481
+2022-11-17,Monitor,459
+2022-11-18,Virtual Machines,218
+2022-11-18,Blob Storage,356
+2022-11-18,SQL Database,369
+2022-11-18,Functions,426
+2022-11-18,Monitor,319
+2022-11-19,Virtual Machines,108
+2022-11-19,Blob Storage,395
+2022-11-19,SQL Database,483
+2022-11-19,Functions,145
+2022-11-19,Monitor,439
+2022-11-20,Virtual Machines,342
+2022-11-20,Blob Storage,343
+2022-11-20,SQL Database,138
+2022-11-20,Functions,252
+2022-11-20,Monitor,399
+2022-11-21,Virtual Machines,1421
+2022-11-21,Blob Storage,393
+2022-11-21,SQL Database,291
+2022-11-21,Functions,253
+2022-11-21,Monitor,497
+2022-11-22,Virtual Machines,306
+2022-11-22,Blob Storage,276
+2022-11-22,SQL Database,186
+2022-11-22,Functions,298
+2022-11-22,Monitor,319
+2022-11-23,Virtual Machines,419
+2022-11-23,Blob Storage,430
+2022-11-23,SQL Database,262
+2022-11-23,Functions,333
+2022-11-23,Monitor,515
+2022-11-24,Virtual Machines,189
+2022-11-24,Blob Storage,315
+2022-11-24,SQL Database,299
+2022-11-24,Functions,61
+2022-11-24,Monitor,230
+2022-11-25,Virtual Machines,464
+2022-11-25,Blob Storage,167
+2022-11-25,SQL Database,340
+2022-11-25,Functions,114
+2022-11-25,Monitor,450
+2022-11-26,Virtual Machines,523
+2022-11-26,Blob Storage,332
+2022-11-26,SQL Database,318
+2022-11-26,Functions,71
+2022-11-26,Monitor,328
+2022-11-27,Virtual Machines,82
+2022-11-27,Blob Storage,144
+2022-11-27,SQL Database,292
+2022-11-27,Functions,1045
+2022-11-27,Monitor,84
+2022-11-28,Virtual Machines,475
+2022-11-28,Blob Storage,370
+2022-11-28,SQL Database,425
+2022-11-28,Functions,451
+2022-11-28,Monitor,219
+2022-11-29,Virtual Machines,81
+2022-11-29,Blob Storage,495
+2022-11-29,SQL Database,204
+2022-11-29,Functions,306
+2022-11-29,Monitor,373
+2022-11-30,Virtual Machines,499
+2022-11-30,Blob Storage,145
+2022-11-30,SQL Database,421
+2022-11-30,Functions,486
+2022-11-30,Monitor,130
+2022-12-01,Virtual Machines,303
+2022-12-01,Blob Storage,180
+2022-12-01,SQL Database,240
+2022-12-01,Functions,461
+2022-12-01,Monitor,321
+2022-12-02,Virtual Machines,243
+2022-12-02,Blob Storage,469
+2022-12-02,SQL Database,506
+2022-12-02,Functions,423
+2022-12-02,Monitor,245
+2022-12-03,Virtual Machines,365
+2022-12-03,Blob Storage,539
+2022-12-03,SQL Database,285
+2022-12-03,Functions,472
+2022-12-03,Monitor,278
+2022-12-04,Virtual Machines,238
+2022-12-04,Blob Storage,126
+2022-12-04,SQL Database,448
+2022-12-04,Functions,336
+2022-12-04,Monitor,475
+2022-12-05,Virtual Machines,363
+2022-12-05,Blob Storage,425
+2022-12-05,SQL Database,156
+2022-12-05,Functions,248
+2022-12-05,Monitor,394
+2022-12-06,Virtual Machines,297
+2022-12-06,Blob Storage,526
+2022-12-06,SQL Database,403
+2022-12-06,Functions,413
+2022-12-06,Monitor,272
+2022-12-07,Virtual Machines,459
+2022-12-07,Blob Storage,468
+2022-12-07,SQL Database,377
+2022-12-07,Functions,489
+2022-12-07,Monitor,474
+2022-12-08,Virtual Machines,337
+2022-12-08,Blob Storage,221
+2022-12-08,SQL Database,501
+2022-12-08,Functions,349
+2022-12-08,Monitor,522
+2022-12-09,Virtual Machines,371
+2022-12-09,Blob Storage,508
+2022-12-09,SQL Database,229
+2022-12-09,Functions,347
+2022-12-09,Monitor,396
+2022-12-10,Virtual Machines,218
+2022-12-10,Blob Storage,147
+2022-12-10,SQL Database,382
+2022-12-10,Functions,186
+2022-12-10,Monitor,977
+2022-12-11,Virtual Machines,347
+2022-12-11,Blob Storage,250
+2022-12-11,SQL Database,123
+2022-12-11,Functions,343
+2022-12-11,Monitor,519
+2022-12-12,Virtual Machines,263
+2022-12-12,Blob Storage,309
+2022-12-12,SQL Database,201
+2022-12-12,Functions,393
+2022-12-12,Monitor,1676
+2022-12-13,Virtual Machines,267
+2022-12-13,Blob Storage,269
+2022-12-13,SQL Database,385
+2022-12-13,Functions,438
+2022-12-13,Monitor,436
+2022-12-14,Virtual Machines,455
+2022-12-14,Blob Storage,139
+2022-12-14,SQL Database,517
+2022-12-14,Functions,508
+2022-12-14,Monitor,303
+2022-12-15,Virtual Machines,454
+2022-12-15,Blob Storage,174
+2022-12-15,SQL Database,507
+2022-12-15,Functions,295
+2022-12-15,Monitor,362
+2022-12-16,Virtual Machines,154
+2022-12-16,Blob Storage,287
+2022-12-16,SQL Database,481
+2022-12-16,Functions,543
+2022-12-16,Monitor,214
+2022-12-17,Virtual Machines,423
+2022-12-17,Blob Storage,185
+2022-12-17,SQL Database,360
+2022-12-17,Functions,237
+2022-12-17,Monitor,238
+2022-12-18,Virtual Machines,304
+2022-12-18,Blob Storage,200
+2022-12-18,SQL Database,475
+2022-12-18,Functions,455
+2022-12-18,Monitor,238
+2022-12-19,Virtual Machines,217
+2022-12-19,Blob Storage,235
+2022-12-19,SQL Database,438
+2022-12-19,Functions,410
+2022-12-19,Monitor,67
+2022-12-20,Virtual Machines,258
+2022-12-20,Blob Storage,343
+2022-12-20,SQL Database,177
+2022-12-20,Functions,201
+2022-12-20,Monitor,443
+2022-12-21,Virtual Machines,493
+2022-12-21,Blob Storage,429
+2022-12-21,SQL Database,323
+2022-12-21,Functions,501
+2022-12-21,Monitor,497
+2022-12-22,Virtual Machines,340
+2022-12-22,Blob Storage,252
+2022-12-22,SQL Database,461
+2022-12-22,Functions,435
+2022-12-22,Monitor,339
+2022-12-23,Virtual Machines,369
+2022-12-23,Blob Storage,392
+2022-12-23,SQL Database,335
+2022-12-23,Functions,311
+2022-12-23,Monitor,278
+2022-12-24,Virtual Machines,235
+2022-12-24,Blob Storage,336
+2022-12-24,SQL Database,410
+2022-12-24,Functions,433
+2022-12-24,Monitor,400
+2022-12-25,Virtual Machines,220
+2022-12-25,Blob Storage,402
+2022-12-25,SQL Database,414
+2022-12-25,Functions,99
+2022-12-25,Monitor,449
+2022-12-26,Virtual Machines,195
+2022-12-26,Blob Storage,179
+2022-12-26,SQL Database,151
+2022-12-26,Functions,495
+2022-12-26,Monitor,540
+2022-12-27,Virtual Machines,250
+2022-12-27,Blob Storage,365
+2022-12-27,SQL Database,337
+2022-12-27,Functions,394
+2022-12-27,Monitor,403
+2022-12-28,Virtual Machines,156
+2022-12-28,Blob Storage,471
+2022-12-28,SQL Database,572
+2022-12-28,Functions,290
+2022-12-28,Monitor,266
+2022-12-29,Virtual Machines,146
+2022-12-29,Blob Storage,441
+2022-12-29,SQL Database,139
+2022-12-29,Functions,180
+2022-12-29,Monitor,541
+2022-12-30,Virtual Machines,226
+2022-12-30,Blob Storage,256
+2022-12-30,SQL Database,409
+2022-12-30,Functions,570
+2022-12-30,Monitor,417
+2022-12-31,Virtual Machines,237
+2022-12-31,Blob Storage,97
+2022-12-31,SQL Database,228
+2022-12-31,Functions,410
+2022-12-31,Monitor,238
+2023-01-01,Virtual Machines,227
+2023-01-01,Blob Storage,321
+2023-01-01,SQL Database,218
+2023-01-01,Functions,661
+2023-01-01,Monitor,531
+2023-01-02,Virtual Machines,489
+2023-01-02,Blob Storage,1402
+2023-01-02,SQL Database,445
+2023-01-02,Functions,330
+2023-01-02,Monitor,333
+2023-01-03,Virtual Machines,621
+2023-01-03,Blob Storage,239
+2023-01-03,SQL Database,567
+2023-01-03,Functions,1253
+2023-01-03,Monitor,525
+2023-01-04,Virtual Machines,1202
+2023-01-04,Blob Storage,516
+2023-01-04,SQL Database,315
+2023-01-04,Functions,467
+2023-01-04,Monitor,431
+2023-01-05,Virtual Machines,392
+2023-01-05,Blob Storage,403
+2023-01-05,SQL Database,333
+2023-01-05,Functions,288
+2023-01-05,Monitor,382
+2023-01-06,Virtual Machines,267
+2023-01-06,Blob Storage,530
+2023-01-06,SQL Database,578
+2023-01-06,Functions,354
+2023-01-06,Monitor,537
+2023-01-07,Virtual Machines,212
+2023-01-07,Blob Storage,413
+2023-01-07,SQL Database,398
+2023-01-07,Functions,487
+2023-01-07,Monitor,734
+2023-01-08,Virtual Machines,180
+2023-01-08,Blob Storage,302
+2023-01-08,SQL Database,443
+2023-01-08,Functions,465
+2023-01-08,Monitor,610
+2023-01-09,Virtual Machines,602
+2023-01-09,Blob Storage,539
+2023-01-09,SQL Database,609
+2023-01-09,Functions,529
+2023-01-09,Monitor,395
+2023-01-10,Virtual Machines,384
+2023-01-10,Blob Storage,420
+2023-01-10,SQL Database,556
+2023-01-10,Functions,515
+2023-01-10,Monitor,499
+2023-01-11,Virtual Machines,546
+2023-01-11,Blob Storage,432
+2023-01-11,SQL Database,380
+2023-01-11,Functions,337
+2023-01-11,Monitor,340
+2023-01-12,Virtual Machines,307
+2023-01-12,Blob Storage,550
+2023-01-12,SQL Database,434
+2023-01-12,Functions,398
+2023-01-12,Monitor,1417
+2023-01-13,Virtual Machines,1740
+2023-01-13,Blob Storage,598
+2023-01-13,SQL Database,591
+2023-01-13,Functions,253
+2023-01-13,Monitor,361
+2023-01-14,Virtual Machines,444
+2023-01-14,Blob Storage,207
+2023-01-14,SQL Database,215
+2023-01-14,Functions,517
+2023-01-14,Monitor,276
+2023-01-15,Virtual Machines,399
+2023-01-15,Blob Storage,265
+2023-01-15,SQL Database,244
+2023-01-15,Functions,586
+2023-01-15,Monitor,308
+2023-01-16,Virtual Machines,523
+2023-01-16,Blob Storage,510
+2023-01-16,SQL Database,408
+2023-01-16,Functions,200
+2023-01-16,Monitor,458
+2023-01-17,Virtual Machines,585
+2023-01-17,Blob Storage,608
+2023-01-17,SQL Database,282
+2023-01-17,Functions,421
+2023-01-17,Monitor,346
+2023-01-18,Virtual Machines,293
+2023-01-18,Blob Storage,233
+2023-01-18,SQL Database,399
+2023-01-18,Functions,451
+2023-01-18,Monitor,449
+2023-01-19,Virtual Machines,300
+2023-01-19,Blob Storage,194
+2023-01-19,SQL Database,582
+2023-01-19,Functions,356
+2023-01-19,Monitor,257
+2023-01-20,Virtual Machines,524
+2023-01-20,Blob Storage,494
+2023-01-20,SQL Database,517
+2023-01-20,Functions,374
+2023-01-20,Monitor,281
+2023-01-21,Virtual Machines,603
+2023-01-21,Blob Storage,644
+2023-01-21,SQL Database,602
+2023-01-21,Functions,610
+2023-01-21,Monitor,432
+2023-01-22,Virtual Machines,344
+2023-01-22,Blob Storage,595
+2023-01-22,SQL Database,154
+2023-01-22,Functions,492
+2023-01-22,Monitor,389
+2023-01-23,Virtual Machines,563
+2023-01-23,Blob Storage,323
+2023-01-23,SQL Database,140
+2023-01-23,Functions,226
+2023-01-23,Monitor,1246
+2023-01-24,Virtual Machines,1822
+2023-01-24,Blob Storage,434
+2023-01-24,SQL Database,556
+2023-01-24,Functions,305
+2023-01-24,Monitor,411
+2023-01-25,Virtual Machines,596
+2023-01-25,Blob Storage,655
+2023-01-25,SQL Database,444
+2023-01-25,Functions,244
+2023-01-25,Monitor,261
+2023-01-26,Virtual Machines,441
+2023-01-26,Blob Storage,388
+2023-01-26,SQL Database,394
+2023-01-26,Functions,458
+2023-01-26,Monitor,699
+2023-01-27,Virtual Machines,332
+2023-01-27,Blob Storage,146
+2023-01-27,SQL Database,404
+2023-01-27,Functions,1532
+2023-01-27,Monitor,492
+2023-01-28,Virtual Machines,541
+2023-01-28,Blob Storage,361
+2023-01-28,SQL Database,147
+2023-01-28,Functions,647
+2023-01-28,Monitor,264
+2023-01-29,Virtual Machines,516
+2023-01-29,Blob Storage,541
+2023-01-29,SQL Database,305
+2023-01-29,Functions,421
+2023-01-29,Monitor,456
+2023-01-30,Virtual Machines,319
+2023-01-30,Blob Storage,1588
+2023-01-30,SQL Database,651
+2023-01-30,Functions,459
+2023-01-30,Monitor,1665
+2023-01-31,Virtual Machines,564
+2023-01-31,Blob Storage,566
+2023-01-31,SQL Database,374
+2023-01-31,Functions,420
+2023-01-31,Monitor,521
+2023-02-01,Virtual Machines,477
+2023-02-01,Blob Storage,331
+2023-02-01,SQL Database,530
+2023-02-01,Functions,477
+2023-02-01,Monitor,645
+2023-02-02,Virtual Machines,555
+2023-02-02,Blob Storage,305
+2023-02-02,SQL Database,366
+2023-02-02,Functions,592
+2023-02-02,Monitor,607
+2023-02-03,Virtual Machines,309
+2023-02-03,Blob Storage,298
+2023-02-03,SQL Database,558
+2023-02-03,Functions,584
+2023-02-03,Monitor,1455
+2023-02-04,Virtual Machines,644
+2023-02-04,Blob Storage,405
+2023-02-04,SQL Database,341
+2023-02-04,Functions,651
+2023-02-04,Monitor,295
+2023-02-05,Virtual Machines,592
+2023-02-05,Blob Storage,298
+2023-02-05,SQL Database,256
+2023-02-05,Functions,312
+2023-02-05,Monitor,400
+2023-02-06,Virtual Machines,238
+2023-02-06,Blob Storage,574
+2023-02-06,SQL Database,511
+2023-02-06,Functions,399
+2023-02-06,Monitor,443
+2023-02-07,Virtual Machines,165
+2023-02-07,Blob Storage,1971
+2023-02-07,SQL Database,488
+2023-02-07,Functions,531
+2023-02-07,Monitor,480
+2023-02-08,Virtual Machines,448
+2023-02-08,Blob Storage,389
+2023-02-08,SQL Database,569
+2023-02-08,Functions,412
+2023-02-08,Monitor,1619
+2023-02-09,Virtual Machines,460
+2023-02-09,Blob Storage,649
+2023-02-09,SQL Database,658
+2023-02-09,Functions,457
+2023-02-09,Monitor,545
+2023-02-10,Virtual Machines,318
+2023-02-10,Blob Storage,507
+2023-02-10,SQL Database,1407
+2023-02-10,Functions,351
+2023-02-10,Monitor,567
+2023-02-11,Virtual Machines,486
+2023-02-11,Blob Storage,437
+2023-02-11,SQL Database,1590
+2023-02-11,Functions,497
+2023-02-11,Monitor,395
+2023-02-12,Virtual Machines,585
+2023-02-12,Blob Storage,322
+2023-02-12,SQL Database,151
+2023-02-12,Functions,229
+2023-02-12,Monitor,211
+2023-02-13,Virtual Machines,685
+2023-02-13,Blob Storage,418
+2023-02-13,SQL Database,554
+2023-02-13,Functions,471
+2023-02-13,Monitor,719
+2023-02-14,Virtual Machines,449
+2023-02-14,Blob Storage,534
+2023-02-14,SQL Database,618
+2023-02-14,Functions,453
+2023-02-14,Monitor,312
+2023-02-15,Virtual Machines,1851
+2023-02-15,Blob Storage,342
+2023-02-15,SQL Database,223
+2023-02-15,Functions,295
+2023-02-15,Monitor,486
+2023-02-16,Virtual Machines,673
+2023-02-16,Blob Storage,526
+2023-02-16,SQL Database,503
+2023-02-16,Functions,648
+2023-02-16,Monitor,394
+2023-02-17,Virtual Machines,497
+2023-02-17,Blob Storage,316
+2023-02-17,SQL Database,328
+2023-02-17,Functions,583
+2023-02-17,Monitor,1485
+2023-02-18,Virtual Machines,510
+2023-02-18,Blob Storage,532
+2023-02-18,SQL Database,417
+2023-02-18,Functions,203
+2023-02-18,Monitor,510
+2023-02-19,Virtual Machines,273
+2023-02-19,Blob Storage,189
+2023-02-19,SQL Database,628
+2023-02-19,Functions,282
+2023-02-19,Monitor,237
+2023-02-20,Virtual Machines,451
+2023-02-20,Blob Storage,167
+2023-02-20,SQL Database,388
+2023-02-20,Functions,500
+2023-02-20,Monitor,359
+2023-02-21,Virtual Machines,545
+2023-02-21,Blob Storage,445
+2023-02-21,SQL Database,487
+2023-02-21,Functions,449
+2023-02-21,Monitor,574
+2023-02-22,Virtual Machines,291
+2023-02-22,Blob Storage,445
+2023-02-22,SQL Database,391
+2023-02-22,Functions,589
+2023-02-22,Monitor,512
+2023-02-23,Virtual Machines,382
+2023-02-23,Blob Storage,1328
+2023-02-23,SQL Database,551
+2023-02-23,Functions,340
+2023-02-23,Monitor,307
+2023-02-24,Virtual Machines,338
+2023-02-24,Blob Storage,402
+2023-02-24,SQL Database,437
+2023-02-24,Functions,191
+2023-02-24,Monitor,572
+2023-02-25,Virtual Machines,584
+2023-02-25,Blob Storage,450
+2023-02-25,SQL Database,293
+2023-02-25,Functions,678
+2023-02-25,Monitor,456
+2023-02-26,Virtual Machines,368
+2023-02-26,Blob Storage,254
+2023-02-26,SQL Database,398
+2023-02-26,Functions,431
+2023-02-26,Monitor,413
+2023-02-27,Virtual Machines,597
+2023-02-27,Blob Storage,552
+2023-02-27,SQL Database,438
+2023-02-27,Functions,322
+2023-02-27,Monitor,379
+2023-02-28,Virtual Machines,626
+2023-02-28,Blob Storage,487
+2023-02-28,SQL Database,545
+2023-02-28,Functions,241
+2023-02-28,Monitor,236
+2023-03-01,Virtual Machines,329
+2023-03-01,Blob Storage,314
+2023-03-01,SQL Database,304
+2023-03-01,Functions,563
+2023-03-01,Monitor,480
+2023-03-02,Virtual Machines,358
+2023-03-02,Blob Storage,374
+2023-03-02,SQL Database,516
+2023-03-02,Functions,282
+2023-03-02,Monitor,569
+2023-03-03,Virtual Machines,303
+2023-03-03,Blob Storage,237
+2023-03-03,SQL Database,592
+2023-03-03,Functions,382
+2023-03-03,Monitor,474
+2023-03-04,Virtual Machines,273
+2023-03-04,Blob Storage,419
+2023-03-04,SQL Database,397
+2023-03-04,Functions,525
+2023-03-04,Monitor,214
+2023-03-05,Virtual Machines,267
+2023-03-05,Blob Storage,513
+2023-03-05,SQL Database,310
+2023-03-05,Functions,526
+2023-03-05,Monitor,499
+2023-03-06,Virtual Machines,622
+2023-03-06,Blob Storage,389
+2023-03-06,SQL Database,432
+2023-03-06,Functions,335
+2023-03-06,Monitor,420
+2023-03-07,Virtual Machines,361
+2023-03-07,Blob Storage,557
+2023-03-07,SQL Database,619
+2023-03-07,Functions,563
+2023-03-07,Monitor,454
+2023-03-08,Virtual Machines,217
+2023-03-08,Blob Storage,222
+2023-03-08,SQL Database,497
+2023-03-08,Functions,244
+2023-03-08,Monitor,1043
+2023-03-09,Virtual Machines,424
+2023-03-09,Blob Storage,448
+2023-03-09,SQL Database,1352
+2023-03-09,Functions,398
+2023-03-09,Monitor,1667
+2023-03-10,Virtual Machines,536
+2023-03-10,Blob Storage,392
+2023-03-10,SQL Database,508
+2023-03-10,Functions,983
+2023-03-10,Monitor,275
+2023-03-11,Virtual Machines,273
+2023-03-11,Blob Storage,592
+2023-03-11,SQL Database,331
+2023-03-11,Functions,655
+2023-03-11,Monitor,553
+2023-03-12,Virtual Machines,295
+2023-03-12,Blob Storage,524
+2023-03-12,SQL Database,416
+2023-03-12,Functions,661
+2023-03-12,Monitor,394
+2023-03-13,Virtual Machines,522
+2023-03-13,Blob Storage,579
+2023-03-13,SQL Database,269
+2023-03-13,Functions,376
+2023-03-13,Monitor,592
+2023-03-14,Virtual Machines,345
+2023-03-14,Blob Storage,336
+2023-03-14,SQL Database,420
+2023-03-14,Functions,424
+2023-03-14,Monitor,575
+2023-03-15,Virtual Machines,528
+2023-03-15,Blob Storage,1629
+2023-03-15,SQL Database,209
+2023-03-15,Functions,554
+2023-03-15,Monitor,538
+2023-03-16,Virtual Machines,1545
+2023-03-16,Blob Storage,685
+2023-03-16,SQL Database,353
+2023-03-16,Functions,157
+2023-03-16,Monitor,355
+2023-03-17,Virtual Machines,432
+2023-03-17,Blob Storage,379
+2023-03-17,SQL Database,276
+2023-03-17,Functions,331
+2023-03-17,Monitor,248
+2023-03-18,Virtual Machines,338
+2023-03-18,Blob Storage,434
+2023-03-18,SQL Database,287
+2023-03-18,Functions,349
+2023-03-18,Monitor,410
+2023-03-19,Virtual Machines,601
+2023-03-19,Blob Storage,315
+2023-03-19,SQL Database,555
+2023-03-19,Functions,327
+2023-03-19,Monitor,541
+2023-03-20,Virtual Machines,599
+2023-03-20,Blob Storage,248
+2023-03-20,SQL Database,521
+2023-03-20,Functions,415
+2023-03-20,Monitor,330
+2023-03-21,Virtual Machines,443
+2023-03-21,Blob Storage,472
+2023-03-21,SQL Database,283
+2023-03-21,Functions,531
+2023-03-21,Monitor,369
+2023-03-22,Virtual Machines,392
+2023-03-22,Blob Storage,664
+2023-03-22,SQL Database,241
+2023-03-22,Functions,553
+2023-03-22,Monitor,384
+2023-03-23,Virtual Machines,588
+2023-03-23,Blob Storage,417
+2023-03-23,SQL Database,264
+2023-03-23,Functions,374
+2023-03-23,Monitor,614
+2023-03-24,Virtual Machines,477
+2023-03-24,Blob Storage,372
+2023-03-24,SQL Database,350
+2023-03-24,Functions,246
+2023-03-24,Monitor,371
+2023-03-25,Virtual Machines,359
+2023-03-25,Blob Storage,342
+2023-03-25,SQL Database,452
+2023-03-25,Functions,318
+2023-03-25,Monitor,656
+2023-03-26,Virtual Machines,589
+2023-03-26,Blob Storage,512
+2023-03-26,SQL Database,373
+2023-03-26,Functions,275
+2023-03-26,Monitor,669
+2023-03-27,Virtual Machines,1454
+2023-03-27,Blob Storage,539
+2023-03-27,SQL Database,199
+2023-03-27,Functions,521
+2023-03-27,Monitor,357
+2023-03-28,Virtual Machines,183
+2023-03-28,Blob Storage,165
+2023-03-28,SQL Database,630
+2023-03-28,Functions,277
+2023-03-28,Monitor,297
+2023-03-29,Virtual Machines,292
+2023-03-29,Blob Storage,543
+2023-03-29,SQL Database,290
+2023-03-29,Functions,472
+2023-03-29,Monitor,602
+2023-03-30,Virtual Machines,257
+2023-03-30,Blob Storage,497
+2023-03-30,SQL Database,478
+2023-03-30,Functions,438
+2023-03-30,Monitor,286
+2023-03-31,Virtual Machines,478
+2023-03-31,Blob Storage,656
+2023-03-31,SQL Database,566
+2023-03-31,Functions,496
+2023-03-31,Monitor,569
+2023-04-01,Virtual Machines,422
+2023-04-01,Blob Storage,278
+2023-04-01,SQL Database,348
+2023-04-01,Functions,424
+2023-04-01,Monitor,303
+2023-04-02,Virtual Machines,515
+2023-04-02,Blob Storage,250
+2023-04-02,SQL Database,407
+2023-04-02,Functions,377
+2023-04-02,Monitor,585
+2023-04-03,Virtual Machines,681
+2023-04-03,Blob Storage,551
+2023-04-03,SQL Database,260
+2023-04-03,Functions,647
+2023-04-03,Monitor,217
+2023-04-04,Virtual Machines,433
+2023-04-04,Blob Storage,529
+2023-04-04,SQL Database,554
+2023-04-04,Functions,376
+2023-04-04,Monitor,700
+2023-04-05,Virtual Machines,459
+2023-04-05,Blob Storage,311
+2023-04-05,SQL Database,497
+2023-04-05,Functions,552
+2023-04-05,Monitor,618
+2023-04-06,Virtual Machines,561
+2023-04-06,Blob Storage,532
+2023-04-06,SQL Database,278
+2023-04-06,Functions,446
+2023-04-06,Monitor,433
+2023-04-07,Virtual Machines,517
+2023-04-07,Blob Storage,440
+2023-04-07,SQL Database,360
+2023-04-07,Functions,502
+2023-04-07,Monitor,562
+2023-04-08,Virtual Machines,617
+2023-04-08,Blob Storage,363
+2023-04-08,SQL Database,433
+2023-04-08,Functions,386
+2023-04-08,Monitor,513
+2023-04-09,Virtual Machines,398
+2023-04-09,Blob Storage,318
+2023-04-09,SQL Database,380
+2023-04-09,Functions,538
+2023-04-09,Monitor,421
+2023-04-10,Virtual Machines,139
+2023-04-10,Blob Storage,235
+2023-04-10,SQL Database,322
+2023-04-10,Functions,390
+2023-04-10,Monitor,527
+2023-04-11,Virtual Machines,601
+2023-04-11,Blob Storage,638
+2023-04-11,SQL Database,246
+2023-04-11,Functions,248
+2023-04-11,Monitor,595
+2023-04-12,Virtual Machines,256
+2023-04-12,Blob Storage,551
+2023-04-12,SQL Database,598
+2023-04-12,Functions,196
+2023-04-12,Monitor,378
+2023-04-13,Virtual Machines,518
+2023-04-13,Blob Storage,333
+2023-04-13,SQL Database,553
+2023-04-13,Functions,514
+2023-04-13,Monitor,454
+2023-04-14,Virtual Machines,307
+2023-04-14,Blob Storage,469
+2023-04-14,SQL Database,305
+2023-04-14,Functions,522
+2023-04-14,Monitor,1569
+2023-04-15,Virtual Machines,282
+2023-04-15,Blob Storage,362
+2023-04-15,SQL Database,1455
+2023-04-15,Functions,239
+2023-04-15,Monitor,413
+2023-04-16,Virtual Machines,521
+2023-04-16,Blob Storage,365
+2023-04-16,SQL Database,554
+2023-04-16,Functions,528
+2023-04-16,Monitor,445
+2023-04-17,Virtual Machines,361
+2023-04-17,Blob Storage,604
+2023-04-17,SQL Database,228
+2023-04-17,Functions,266
+2023-04-17,Monitor,458
+2023-04-18,Virtual Machines,348
+2023-04-18,Blob Storage,540
+2023-04-18,SQL Database,178
+2023-04-18,Functions,361
+2023-04-18,Monitor,443
+2023-04-19,Virtual Machines,392
+2023-04-19,Blob Storage,440
+2023-04-19,SQL Database,609
+2023-04-19,Functions,438
+2023-04-19,Monitor,335
+2023-04-20,Virtual Machines,609
+2023-04-20,Blob Storage,524
+2023-04-20,SQL Database,366
+2023-04-20,Functions,597
+2023-04-20,Monitor,570
+2023-04-21,Virtual Machines,278
+2023-04-21,Blob Storage,378
+2023-04-21,SQL Database,284
+2023-04-21,Functions,616
+2023-04-21,Monitor,365
+2023-04-22,Virtual Machines,639
+2023-04-22,Blob Storage,361
+2023-04-22,SQL Database,318
+2023-04-22,Functions,392
+2023-04-22,Monitor,303
+2023-04-23,Virtual Machines,488
+2023-04-23,Blob Storage,219
+2023-04-23,SQL Database,293
+2023-04-23,Functions,470
+2023-04-23,Monitor,403
+2023-04-24,Virtual Machines,226
+2023-04-24,Blob Storage,386
+2023-04-24,SQL Database,266
+2023-04-24,Functions,201
+2023-04-24,Monitor,333
+2023-04-25,Virtual Machines,482
+2023-04-25,Blob Storage,425
+2023-04-25,SQL Database,937
+2023-04-25,Functions,420
+2023-04-25,Monitor,297
+2023-04-26,Virtual Machines,506
+2023-04-26,Blob Storage,196
+2023-04-26,SQL Database,530
+2023-04-26,Functions,510
+2023-04-26,Monitor,1947
+2023-04-27,Virtual Machines,257
+2023-04-27,Blob Storage,383
+2023-04-27,SQL Database,498
+2023-04-27,Functions,228
+2023-04-27,Monitor,528
+2023-04-28,Virtual Machines,406
+2023-04-28,Blob Storage,317
+2023-04-28,SQL Database,330
+2023-04-28,Functions,339
+2023-04-28,Monitor,928
+2023-04-29,Virtual Machines,326
+2023-04-29,Blob Storage,349
+2023-04-29,SQL Database,555
+2023-04-29,Functions,441
+2023-04-29,Monitor,544
+2023-04-30,Virtual Machines,398
+2023-04-30,Blob Storage,455
+2023-04-30,SQL Database,296
+2023-04-30,Functions,251
+2023-04-30,Monitor,165
+2023-05-01,Virtual Machines,510
+2023-05-01,Blob Storage,490
+2023-05-01,SQL Database,565
+2023-05-01,Functions,359
+2023-05-01,Monitor,158
+2023-05-02,Virtual Machines,368
+2023-05-02,Blob Storage,367
+2023-05-02,SQL Database,449
+2023-05-02,Functions,318
+2023-05-02,Monitor,215
+2023-05-03,Virtual Machines,413
+2023-05-03,Blob Storage,384
+2023-05-03,SQL Database,635
+2023-05-03,Functions,519
+2023-05-03,Monitor,661
+2023-05-04,Virtual Machines,624
+2023-05-04,Blob Storage,614
+2023-05-04,SQL Database,1629
+2023-05-04,Functions,396
+2023-05-04,Monitor,293
+2023-05-05,Virtual Machines,376
+2023-05-05,Blob Storage,614
+2023-05-05,SQL Database,308
+2023-05-05,Functions,336
+2023-05-05,Monitor,524
+2023-05-06,Virtual Machines,484
+2023-05-06,Blob Storage,507
+2023-05-06,SQL Database,434
+2023-05-06,Functions,320
+2023-05-06,Monitor,485
+2023-05-07,Virtual Machines,559
+2023-05-07,Blob Storage,364
+2023-05-07,SQL Database,660
+2023-05-07,Functions,1690
+2023-05-07,Monitor,388
+2023-05-08,Virtual Machines,582
+2023-05-08,Blob Storage,403
+2023-05-08,SQL Database,350
+2023-05-08,Functions,439
+2023-05-08,Monitor,641
+2023-05-09,Virtual Machines,464
+2023-05-09,Blob Storage,493
+2023-05-09,SQL Database,527
+2023-05-09,Functions,546
+2023-05-09,Monitor,524
+2023-05-10,Virtual Machines,432
+2023-05-10,Blob Storage,578
+2023-05-10,SQL Database,510
+2023-05-10,Functions,388
+2023-05-10,Monitor,421
+2023-05-11,Virtual Machines,628
+2023-05-11,Blob Storage,363
+2023-05-11,SQL Database,627
+2023-05-11,Functions,1687
+2023-05-11,Monitor,641
+2023-05-12,Virtual Machines,1344
+2023-05-12,Blob Storage,634
+2023-05-12,SQL Database,241
+2023-05-12,Functions,245
+2023-05-12,Monitor,299
+2023-05-13,Virtual Machines,378
+2023-05-13,Blob Storage,415
+2023-05-13,SQL Database,623
+2023-05-13,Functions,168
+2023-05-13,Monitor,569
+2023-05-14,Virtual Machines,384
+2023-05-14,Blob Storage,448
+2023-05-14,SQL Database,684
+2023-05-14,Functions,562
+2023-05-14,Monitor,295
+2023-05-15,Virtual Machines,387
+2023-05-15,Blob Storage,685
+2023-05-15,SQL Database,260
+2023-05-15,Functions,451
+2023-05-15,Monitor,495
+2023-05-16,Virtual Machines,335
+2023-05-16,Blob Storage,421
+2023-05-16,SQL Database,389
+2023-05-16,Functions,215
+2023-05-16,Monitor,305
+2023-05-17,Virtual Machines,347
+2023-05-17,Blob Storage,501
+2023-05-17,SQL Database,265
+2023-05-17,Functions,304
+2023-05-17,Monitor,486
+2023-05-18,Virtual Machines,488
+2023-05-18,Blob Storage,534
+2023-05-18,SQL Database,533
+2023-05-18,Functions,266
+2023-05-18,Monitor,448
+2023-05-19,Virtual Machines,896
+2023-05-19,Blob Storage,461
+2023-05-19,SQL Database,304
+2023-05-19,Functions,334
+2023-05-19,Monitor,485
+2023-05-20,Virtual Machines,244
+2023-05-20,Blob Storage,412
+2023-05-20,SQL Database,438
+2023-05-20,Functions,282
+2023-05-20,Monitor,180
+2023-05-21,Virtual Machines,246
+2023-05-21,Blob Storage,395
+2023-05-21,SQL Database,422
+2023-05-21,Functions,389
+2023-05-21,Monitor,510
+2023-05-22,Virtual Machines,263
+2023-05-22,Blob Storage,219
+2023-05-22,SQL Database,367
+2023-05-22,Functions,374
+2023-05-22,Monitor,1063
+2023-05-23,Virtual Machines,394
+2023-05-23,Blob Storage,211
+2023-05-23,SQL Database,341
+2023-05-23,Functions,399
+2023-05-23,Monitor,517
+2023-05-24,Virtual Machines,401
+2023-05-24,Blob Storage,702
+2023-05-24,SQL Database,366
+2023-05-24,Functions,657
+2023-05-24,Monitor,588
+2023-05-25,Virtual Machines,604
+2023-05-25,Blob Storage,682
+2023-05-25,SQL Database,770
+2023-05-25,Functions,467
+2023-05-25,Monitor,465
+2023-05-26,Virtual Machines,366
+2023-05-26,Blob Storage,234
+2023-05-26,SQL Database,176
+2023-05-26,Functions,675
+2023-05-26,Monitor,474
+2023-05-27,Virtual Machines,516
+2023-05-27,Blob Storage,642
+2023-05-27,SQL Database,332
+2023-05-27,Functions,613
+2023-05-27,Monitor,416
+2023-05-28,Virtual Machines,492
+2023-05-28,Blob Storage,512
+2023-05-28,SQL Database,584
+2023-05-28,Functions,246
+2023-05-28,Monitor,435
+2023-05-29,Virtual Machines,560
+2023-05-29,Blob Storage,413
+2023-05-29,SQL Database,587
+2023-05-29,Functions,426
+2023-05-29,Monitor,618
+2023-05-30,Virtual Machines,462
+2023-05-30,Blob Storage,1373
+2023-05-30,SQL Database,352
+2023-05-30,Functions,453
+2023-05-30,Monitor,455
+2023-05-31,Virtual Machines,622
+2023-05-31,Blob Storage,434
+2023-05-31,SQL Database,545
+2023-05-31,Functions,409
+2023-05-31,Monitor,280
+2023-06-01,Virtual Machines,216
+2023-06-01,Blob Storage,543
+2023-06-01,SQL Database,594
+2023-06-01,Functions,515
+2023-06-01,Monitor,572
+2023-06-02,Virtual Machines,476
+2023-06-02,Blob Storage,327
+2023-06-02,SQL Database,596
+2023-06-02,Functions,277
+2023-06-02,Monitor,288
+2023-06-03,Virtual Machines,403
+2023-06-03,Blob Storage,382
+2023-06-03,SQL Database,556
+2023-06-03,Functions,469
+2023-06-03,Monitor,311
+2023-06-04,Virtual Machines,556
+2023-06-04,Blob Storage,296
+2023-06-04,SQL Database,584
+2023-06-04,Functions,608
+2023-06-04,Monitor,526
+2023-06-05,Virtual Machines,228
+2023-06-05,Blob Storage,609
+2023-06-05,SQL Database,438
+2023-06-05,Functions,501
+2023-06-05,Monitor,488
+2023-06-06,Virtual Machines,534
+2023-06-06,Blob Storage,651
+2023-06-06,SQL Database,493
+2023-06-06,Functions,500
+2023-06-06,Monitor,391
+2023-06-07,Virtual Machines,446
+2023-06-07,Blob Storage,480
+2023-06-07,SQL Database,408
+2023-06-07,Functions,218
+2023-06-07,Monitor,640
+2023-06-08,Virtual Machines,280
+2023-06-08,Blob Storage,481
+2023-06-08,SQL Database,363
+2023-06-08,Functions,348
+2023-06-08,Monitor,273
+2023-06-09,Virtual Machines,282
+2023-06-09,Blob Storage,519
+2023-06-09,SQL Database,1218
+2023-06-09,Functions,434
+2023-06-09,Monitor,507
+2023-06-10,Virtual Machines,474
+2023-06-10,Blob Storage,453
+2023-06-10,SQL Database,549
+2023-06-10,Functions,536
+2023-06-10,Monitor,641
+2023-06-11,Virtual Machines,182
+2023-06-11,Blob Storage,276
+2023-06-11,SQL Database,280
+2023-06-11,Functions,212
+2023-06-11,Monitor,467
+2023-06-12,Virtual Machines,1424
+2023-06-12,Blob Storage,247
+2023-06-12,SQL Database,1336
+2023-06-12,Functions,483
+2023-06-12,Monitor,477
+2023-06-13,Virtual Machines,552
+2023-06-13,Blob Storage,427
+2023-06-13,SQL Database,410
+2023-06-13,Functions,510
+2023-06-13,Monitor,379
+2023-06-14,Virtual Machines,295
+2023-06-14,Blob Storage,253
+2023-06-14,SQL Database,511
+2023-06-14,Functions,423
+2023-06-14,Monitor,379
+2023-06-15,Virtual Machines,241
+2023-06-15,Blob Storage,400
+2023-06-15,SQL Database,576
+2023-06-15,Functions,605
+2023-06-15,Monitor,289
+2023-06-16,Virtual Machines,433
+2023-06-16,Blob Storage,411
+2023-06-16,SQL Database,364
+2023-06-16,Functions,289
+2023-06-16,Monitor,581
+2023-06-17,Virtual Machines,617
+2023-06-17,Blob Storage,594
+2023-06-17,SQL Database,306
+2023-06-17,Functions,410
+2023-06-17,Monitor,547
+2023-06-18,Virtual Machines,431
+2023-06-18,Blob Storage,444
+2023-06-18,SQL Database,512
+2023-06-18,Functions,662
+2023-06-18,Monitor,316
+2023-06-19,Virtual Machines,387
+2023-06-19,Blob Storage,414
+2023-06-19,SQL Database,342
+2023-06-19,Functions,601
+2023-06-19,Monitor,469
+2023-06-20,Virtual Machines,386
+2023-06-20,Blob Storage,576
+2023-06-20,SQL Database,454
+2023-06-20,Functions,583
+2023-06-20,Monitor,394
+2023-06-21,Virtual Machines,537
+2023-06-21,Blob Storage,459
+2023-06-21,SQL Database,670
+2023-06-21,Functions,244
+2023-06-21,Monitor,642
+2023-06-22,Virtual Machines,455
+2023-06-22,Blob Storage,274
+2023-06-22,SQL Database,528
+2023-06-22,Functions,586
+2023-06-22,Monitor,270
+2023-06-23,Virtual Machines,298
+2023-06-23,Blob Storage,559
+2023-06-23,SQL Database,685
+2023-06-23,Functions,324
+2023-06-23,Monitor,269
+2023-06-24,Virtual Machines,661
+2023-06-24,Blob Storage,545
+2023-06-24,SQL Database,426
+2023-06-24,Functions,486
+2023-06-24,Monitor,187
+2023-06-25,Virtual Machines,399
+2023-06-25,Blob Storage,358
+2023-06-25,SQL Database,382
+2023-06-25,Functions,433
+2023-06-25,Monitor,538
+2023-06-26,Virtual Machines,443
+2023-06-26,Blob Storage,370
+2023-06-26,SQL Database,403
+2023-06-26,Functions,311
+2023-06-26,Monitor,484
+2023-06-27,Virtual Machines,290
+2023-06-27,Blob Storage,236
+2023-06-27,SQL Database,516
+2023-06-27,Functions,442
+2023-06-27,Monitor,246
+2023-06-28,Virtual Machines,262
+2023-06-28,Blob Storage,1338
+2023-06-28,SQL Database,574
+2023-06-28,Functions,398
+2023-06-28,Monitor,322
+2023-06-29,Virtual Machines,442
+2023-06-29,Blob Storage,616
+2023-06-29,SQL Database,1290
+2023-06-29,Functions,310
+2023-06-29,Monitor,300
+2023-06-30,Virtual Machines,285
+2023-06-30,Blob Storage,237
+2023-06-30,SQL Database,201
+2023-06-30,Functions,550
+2023-06-30,Monitor,438
+2023-07-01,Virtual Machines,180
+2023-07-01,Blob Storage,390
+2023-07-01,SQL Database,382
+2023-07-01,Functions,279
+2023-07-01,Monitor,272
+2023-07-02,Virtual Machines,461
+2023-07-02,Blob Storage,435
+2023-07-02,SQL Database,324
+2023-07-02,Functions,339
+2023-07-02,Monitor,401
+2023-07-03,Virtual Machines,301
+2023-07-03,Blob Storage,736
+2023-07-03,SQL Database,592
+2023-07-03,Functions,470
+2023-07-03,Monitor,481
+2023-07-04,Virtual Machines,419
+2023-07-04,Blob Storage,281
+2023-07-04,SQL Database,320
+2023-07-04,Functions,649
+2023-07-04,Monitor,2079
+2023-07-05,Virtual Machines,172
+2023-07-05,Blob Storage,302
+2023-07-05,SQL Database,384
+2023-07-05,Functions,505
+2023-07-05,Monitor,302
+2023-07-06,Virtual Machines,262
+2023-07-06,Blob Storage,610
+2023-07-06,SQL Database,625
+2023-07-06,Functions,440
+2023-07-06,Monitor,421
+2023-07-07,Virtual Machines,557
+2023-07-07,Blob Storage,241
+2023-07-07,SQL Database,596
+2023-07-07,Functions,399
+2023-07-07,Monitor,596
+2023-07-08,Virtual Machines,562
+2023-07-08,Blob Storage,225
+2023-07-08,SQL Database,651
+2023-07-08,Functions,403
+2023-07-08,Monitor,383
+2023-07-09,Virtual Machines,458
+2023-07-09,Blob Storage,275
+2023-07-09,SQL Database,296
+2023-07-09,Functions,600
+2023-07-09,Monitor,183
+2023-07-10,Virtual Machines,273
+2023-07-10,Blob Storage,2071
+2023-07-10,SQL Database,588
+2023-07-10,Functions,258
+2023-07-10,Monitor,2065
+2023-07-11,Virtual Machines,528
+2023-07-11,Blob Storage,347
+2023-07-11,SQL Database,403
+2023-07-11,Functions,331
+2023-07-11,Monitor,263
+2023-07-12,Virtual Machines,441
+2023-07-12,Blob Storage,425
+2023-07-12,SQL Database,645
+2023-07-12,Functions,986
+2023-07-12,Monitor,404
+2023-07-13,Virtual Machines,333
+2023-07-13,Blob Storage,381
+2023-07-13,SQL Database,486
+2023-07-13,Functions,548
+2023-07-13,Monitor,487
+2023-07-14,Virtual Machines,330
+2023-07-14,Blob Storage,370
+2023-07-14,SQL Database,972
+2023-07-14,Functions,305
+2023-07-14,Monitor,306
+2023-07-15,Virtual Machines,286
+2023-07-15,Blob Storage,310
+2023-07-15,SQL Database,277
+2023-07-15,Functions,208
+2023-07-15,Monitor,604
+2023-07-16,Virtual Machines,524
+2023-07-16,Blob Storage,295
+2023-07-16,SQL Database,316
+2023-07-16,Functions,285
+2023-07-16,Monitor,506
+2023-07-17,Virtual Machines,607
+2023-07-17,Blob Storage,331
+2023-07-17,SQL Database,561
+2023-07-17,Functions,322
+2023-07-17,Monitor,242
+2023-07-18,Virtual Machines,495
+2023-07-18,Blob Storage,529
+2023-07-18,SQL Database,450
+2023-07-18,Functions,612
+2023-07-18,Monitor,233
+2023-07-19,Virtual Machines,670
+2023-07-19,Blob Storage,334
+2023-07-19,SQL Database,300
+2023-07-19,Functions,510
+2023-07-19,Monitor,422
+2023-07-20,Virtual Machines,470
+2023-07-20,Blob Storage,996
+2023-07-20,SQL Database,398
+2023-07-20,Functions,693
+2023-07-20,Monitor,455
+2023-07-21,Virtual Machines,585
+2023-07-21,Blob Storage,608
+2023-07-21,SQL Database,368
+2023-07-21,Functions,348
+2023-07-21,Monitor,388
+2023-07-22,Virtual Machines,436
+2023-07-22,Blob Storage,267
+2023-07-22,SQL Database,397
+2023-07-22,Functions,434
+2023-07-22,Monitor,387
+2023-07-23,Virtual Machines,246
+2023-07-23,Blob Storage,224
+2023-07-23,SQL Database,535
+2023-07-23,Functions,1671
+2023-07-23,Monitor,517
+2023-07-24,Virtual Machines,626
+2023-07-24,Blob Storage,233
+2023-07-24,SQL Database,591
+2023-07-24,Functions,385
+2023-07-24,Monitor,273
+2023-07-25,Virtual Machines,360
+2023-07-25,Blob Storage,313
+2023-07-25,SQL Database,306
+2023-07-25,Functions,480
+2023-07-25,Monitor,387
+2023-07-26,Virtual Machines,571
+2023-07-26,Blob Storage,538
+2023-07-26,SQL Database,523
+2023-07-26,Functions,417
+2023-07-26,Monitor,239
+2023-07-27,Virtual Machines,496
+2023-07-27,Blob Storage,576
+2023-07-27,SQL Database,389
+2023-07-27,Functions,685
+2023-07-27,Monitor,365
+2023-07-28,Virtual Machines,289
+2023-07-28,Blob Storage,251
+2023-07-28,SQL Database,506
+2023-07-28,Functions,1092
+2023-07-28,Monitor,512
+2023-07-29,Virtual Machines,324
+2023-07-29,Blob Storage,585
+2023-07-29,SQL Database,338
+2023-07-29,Functions,449
+2023-07-29,Monitor,272
+2023-07-30,Virtual Machines,661
+2023-07-30,Blob Storage,403
+2023-07-30,SQL Database,657
+2023-07-30,Functions,436
+2023-07-30,Monitor,436
+2023-07-31,Virtual Machines,420
+2023-07-31,Blob Storage,1671
+2023-07-31,SQL Database,504
+2023-07-31,Functions,358
+2023-07-31,Monitor,585
+2023-08-01,Virtual Machines,569
+2023-08-01,Blob Storage,566
+2023-08-01,SQL Database,158
+2023-08-01,Functions,359
+2023-08-01,Monitor,456
+2023-08-02,Virtual Machines,590
+2023-08-02,Blob Storage,568
+2023-08-02,SQL Database,490
+2023-08-02,Functions,304
+2023-08-02,Monitor,315
+2023-08-03,Virtual Machines,370
+2023-08-03,Blob Storage,473
+2023-08-03,SQL Database,462
+2023-08-03,Functions,361
+2023-08-03,Monitor,389
+2023-08-04,Virtual Machines,236
+2023-08-04,Blob Storage,570
+2023-08-04,SQL Database,525
+2023-08-04,Functions,469
+2023-08-04,Monitor,188
+2023-08-05,Virtual Machines,394
+2023-08-05,Blob Storage,370
+2023-08-05,SQL Database,598
+2023-08-05,Functions,330
+2023-08-05,Monitor,492
+2023-08-06,Virtual Machines,435
+2023-08-06,Blob Storage,309
+2023-08-06,SQL Database,512
+2023-08-06,Functions,704
+2023-08-06,Monitor,1765
+2023-08-07,Virtual Machines,224
+2023-08-07,Blob Storage,285
+2023-08-07,SQL Database,259
+2023-08-07,Functions,272
+2023-08-07,Monitor,517
+2023-08-08,Virtual Machines,309
+2023-08-08,Blob Storage,442
+2023-08-08,SQL Database,434
+2023-08-08,Functions,413
+2023-08-08,Monitor,630
+2023-08-09,Virtual Machines,489
+2023-08-09,Blob Storage,446
+2023-08-09,SQL Database,628
+2023-08-09,Functions,207
+2023-08-09,Monitor,483
+2023-08-10,Virtual Machines,571
+2023-08-10,Blob Storage,413
+2023-08-10,SQL Database,453
+2023-08-10,Functions,368
+2023-08-10,Monitor,258
+2023-08-11,Virtual Machines,337
+2023-08-11,Blob Storage,366
+2023-08-11,SQL Database,447
+2023-08-11,Functions,631
+2023-08-11,Monitor,387
+2023-08-12,Virtual Machines,332
+2023-08-12,Blob Storage,375
+2023-08-12,SQL Database,533
+2023-08-12,Functions,728
+2023-08-12,Monitor,436
+2023-08-13,Virtual Machines,374
+2023-08-13,Blob Storage,590
+2023-08-13,SQL Database,1999
+2023-08-13,Functions,415
+2023-08-13,Monitor,473
+2023-08-14,Virtual Machines,448
+2023-08-14,Blob Storage,657
+2023-08-14,SQL Database,578
+2023-08-14,Functions,500
+2023-08-14,Monitor,496
+2023-08-15,Virtual Machines,539
+2023-08-15,Blob Storage,428
+2023-08-15,SQL Database,273
+2023-08-15,Functions,635
+2023-08-15,Monitor,488
+2023-08-16,Virtual Machines,437
+2023-08-16,Blob Storage,383
+2023-08-16,SQL Database,562
+2023-08-16,Functions,331
+2023-08-16,Monitor,355
+2023-08-17,Virtual Machines,410
+2023-08-17,Blob Storage,234
+2023-08-17,SQL Database,253
+2023-08-17,Functions,537
+2023-08-17,Monitor,312
+2023-08-18,Virtual Machines,1689
+2023-08-18,Blob Storage,604
+2023-08-18,SQL Database,448
+2023-08-18,Functions,398
+2023-08-18,Monitor,215
+2023-08-19,Virtual Machines,415
+2023-08-19,Blob Storage,478
+2023-08-19,SQL Database,482
+2023-08-19,Functions,399
+2023-08-19,Monitor,1624
+2023-08-20,Virtual Machines,221
+2023-08-20,Blob Storage,451
+2023-08-20,SQL Database,516
+2023-08-20,Functions,308
+2023-08-20,Monitor,536
+2023-08-21,Virtual Machines,503
+2023-08-21,Blob Storage,489
+2023-08-21,SQL Database,308
+2023-08-21,Functions,515
+2023-08-21,Monitor,493
+2023-08-22,Virtual Machines,392
+2023-08-22,Blob Storage,561
+2023-08-22,SQL Database,437
+2023-08-22,Functions,608
+2023-08-22,Monitor,315
+2023-08-23,Virtual Machines,434
+2023-08-23,Blob Storage,433
+2023-08-23,SQL Database,503
+2023-08-23,Functions,251
+2023-08-23,Monitor,329
+2023-08-24,Virtual Machines,436
+2023-08-24,Blob Storage,408
+2023-08-24,SQL Database,506
+2023-08-24,Functions,1353
+2023-08-24,Monitor,682
+2023-08-25,Virtual Machines,617
+2023-08-25,Blob Storage,601
+2023-08-25,SQL Database,303
+2023-08-25,Functions,587
+2023-08-25,Monitor,566
+2023-08-26,Virtual Machines,565
+2023-08-26,Blob Storage,507
+2023-08-26,SQL Database,565
+2023-08-26,Functions,544
+2023-08-26,Monitor,421
+2023-08-27,Virtual Machines,407
+2023-08-27,Blob Storage,463
+2023-08-27,SQL Database,325
+2023-08-27,Functions,220
+2023-08-27,Monitor,623
+2023-08-28,Virtual Machines,159
+2023-08-28,Blob Storage,465
+2023-08-28,SQL Database,293
+2023-08-28,Functions,401
+2023-08-28,Monitor,356
+2023-08-29,Virtual Machines,471
+2023-08-29,Blob Storage,252
+2023-08-29,SQL Database,298
+2023-08-29,Functions,520
+2023-08-29,Monitor,460
+2023-08-30,Virtual Machines,373
+2023-08-30,Blob Storage,586
+2023-08-30,SQL Database,628
+2023-08-30,Functions,247
+2023-08-30,Monitor,698
+2023-08-31,Virtual Machines,584
+2023-08-31,Blob Storage,299
+2023-08-31,SQL Database,471
+2023-08-31,Functions,530
+2023-08-31,Monitor,548
+2023-09-01,Virtual Machines,358
+2023-09-01,Blob Storage,237
+2023-09-01,SQL Database,401
+2023-09-01,Functions,398
+2023-09-01,Monitor,579
+2023-09-02,Virtual Machines,266
+2023-09-02,Blob Storage,473
+2023-09-02,SQL Database,434
+2023-09-02,Functions,250
+2023-09-02,Monitor,634
+2023-09-03,Virtual Machines,520
+2023-09-03,Blob Storage,584
+2023-09-03,SQL Database,443
+2023-09-03,Functions,533
+2023-09-03,Monitor,290
+2023-09-04,Virtual Machines,436
+2023-09-04,Blob Storage,297
+2023-09-04,SQL Database,484
+2023-09-04,Functions,500
+2023-09-04,Monitor,235
+2023-09-05,Virtual Machines,454
+2023-09-05,Blob Storage,488
+2023-09-05,SQL Database,528
+2023-09-05,Functions,535
+2023-09-05,Monitor,557
+2023-09-06,Virtual Machines,313
+2023-09-06,Blob Storage,479
+2023-09-06,SQL Database,543
+2023-09-06,Functions,557
+2023-09-06,Monitor,419
+2023-09-07,Virtual Machines,251
+2023-09-07,Blob Storage,507
+2023-09-07,SQL Database,534
+2023-09-07,Functions,444
+2023-09-07,Monitor,343
+2023-09-08,Virtual Machines,181
+2023-09-08,Blob Storage,476
+2023-09-08,SQL Database,489
+2023-09-08,Functions,502
+2023-09-08,Monitor,274
+2023-09-09,Virtual Machines,256
+2023-09-09,Blob Storage,549
+2023-09-09,SQL Database,313
+2023-09-09,Functions,561
+2023-09-09,Monitor,567
+2023-09-10,Virtual Machines,549
+2023-09-10,Blob Storage,305
+2023-09-10,SQL Database,541
+2023-09-10,Functions,293
+2023-09-10,Monitor,339
+2023-09-11,Virtual Machines,341
+2023-09-11,Blob Storage,544
+2023-09-11,SQL Database,379
+2023-09-11,Functions,194
+2023-09-11,Monitor,1332
+2023-09-12,Virtual Machines,433
+2023-09-12,Blob Storage,335
+2023-09-12,SQL Database,502
+2023-09-12,Functions,659
+2023-09-12,Monitor,498
+2023-09-13,Virtual Machines,486
+2023-09-13,Blob Storage,334
+2023-09-13,SQL Database,595
+2023-09-13,Functions,581
+2023-09-13,Monitor,377
+2023-09-14,Virtual Machines,588
+2023-09-14,Blob Storage,445
+2023-09-14,SQL Database,582
+2023-09-14,Functions,498
+2023-09-14,Monitor,652
+2023-09-15,Virtual Machines,464
+2023-09-15,Blob Storage,518
+2023-09-15,SQL Database,523
+2023-09-15,Functions,491
+2023-09-15,Monitor,326
+2023-09-16,Virtual Machines,612
+2023-09-16,Blob Storage,535
+2023-09-16,SQL Database,618
+2023-09-16,Functions,1311
+2023-09-16,Monitor,1845
+2023-09-17,Virtual Machines,488
+2023-09-17,Blob Storage,414
+2023-09-17,SQL Database,656
+2023-09-17,Functions,388
+2023-09-17,Monitor,312
+2023-09-18,Virtual Machines,317
+2023-09-18,Blob Storage,319
+2023-09-18,SQL Database,247
+2023-09-18,Functions,1152
+2023-09-18,Monitor,608
+2023-09-19,Virtual Machines,334
+2023-09-19,Blob Storage,464
+2023-09-19,SQL Database,478
+2023-09-19,Functions,524
+2023-09-19,Monitor,183
+2023-09-20,Virtual Machines,603
+2023-09-20,Blob Storage,543
+2023-09-20,SQL Database,380
+2023-09-20,Functions,300
+2023-09-20,Monitor,489
+2023-09-21,Virtual Machines,302
+2023-09-21,Blob Storage,338
+2023-09-21,SQL Database,383
+2023-09-21,Functions,528
+2023-09-21,Monitor,390
+2023-09-22,Virtual Machines,534
+2023-09-22,Blob Storage,580
+2023-09-22,SQL Database,515
+2023-09-22,Functions,339
+2023-09-22,Monitor,322
+2023-09-23,Virtual Machines,294
+2023-09-23,Blob Storage,268
+2023-09-23,SQL Database,631
+2023-09-23,Functions,533
+2023-09-23,Monitor,474
+2023-09-24,Virtual Machines,381
+2023-09-24,Blob Storage,629
+2023-09-24,SQL Database,552
+2023-09-24,Functions,293
+2023-09-24,Monitor,283
+2023-09-25,Virtual Machines,396
+2023-09-25,Blob Storage,181
+2023-09-25,SQL Database,557
+2023-09-25,Functions,468
+2023-09-25,Monitor,260
+2023-09-26,Virtual Machines,449
+2023-09-26,Blob Storage,498
+2023-09-26,SQL Database,224
+2023-09-26,Functions,586
+2023-09-26,Monitor,605
+2023-09-27,Virtual Machines,1829
+2023-09-27,Blob Storage,278
+2023-09-27,SQL Database,293
+2023-09-27,Functions,335
+2023-09-27,Monitor,327
+2023-09-28,Virtual Machines,291
+2023-09-28,Blob Storage,473
+2023-09-28,SQL Database,345
+2023-09-28,Functions,1056
+2023-09-28,Monitor,1591
+2023-09-29,Virtual Machines,443
+2023-09-29,Blob Storage,326
+2023-09-29,SQL Database,470
+2023-09-29,Functions,393
+2023-09-29,Monitor,526
+2023-09-30,Virtual Machines,534
+2023-09-30,Blob Storage,352
+2023-09-30,SQL Database,307
+2023-09-30,Functions,539
+2023-09-30,Monitor,202
+2023-10-01,Virtual Machines,426
+2023-10-01,Blob Storage,462
+2023-10-01,SQL Database,505
+2023-10-01,Functions,241
+2023-10-01,Monitor,626
+2023-10-02,Virtual Machines,285
+2023-10-02,Blob Storage,514
+2023-10-02,SQL Database,405
+2023-10-02,Functions,392
+2023-10-02,Monitor,493
+2023-10-03,Virtual Machines,382
+2023-10-03,Blob Storage,367
+2023-10-03,SQL Database,521
+2023-10-03,Functions,380
+2023-10-03,Monitor,245
+2023-10-04,Virtual Machines,528
+2023-10-04,Blob Storage,833
+2023-10-04,SQL Database,597
+2023-10-04,Functions,494
+2023-10-04,Monitor,250
+2023-10-05,Virtual Machines,612
+2023-10-05,Blob Storage,297
+2023-10-05,SQL Database,563
+2023-10-05,Functions,1336
+2023-10-05,Monitor,205
+2023-10-06,Virtual Machines,276
+2023-10-06,Blob Storage,401
+2023-10-06,SQL Database,315
+2023-10-06,Functions,650
+2023-10-06,Monitor,487
+2023-10-07,Virtual Machines,336
+2023-10-07,Blob Storage,613
+2023-10-07,SQL Database,572
+2023-10-07,Functions,512
+2023-10-07,Monitor,514
+2023-10-08,Virtual Machines,297
+2023-10-08,Blob Storage,1663
+2023-10-08,SQL Database,276
+2023-10-08,Functions,499
+2023-10-08,Monitor,600
+2023-10-09,Virtual Machines,210
+2023-10-09,Blob Storage,493
+2023-10-09,SQL Database,448
+2023-10-09,Functions,430
+2023-10-09,Monitor,355
+2023-10-10,Virtual Machines,286
+2023-10-10,Blob Storage,177
+2023-10-10,SQL Database,646
+2023-10-10,Functions,1343
+2023-10-10,Monitor,480
+2023-10-11,Virtual Machines,570
+2023-10-11,Blob Storage,389
+2023-10-11,SQL Database,328
+2023-10-11,Functions,420
+2023-10-11,Monitor,496
+2023-10-12,Virtual Machines,239
+2023-10-12,Blob Storage,448
+2023-10-12,SQL Database,248
+2023-10-12,Functions,497
+2023-10-12,Monitor,353
+2023-10-13,Virtual Machines,300
+2023-10-13,Blob Storage,649
+2023-10-13,SQL Database,574
+2023-10-13,Functions,532
+2023-10-13,Monitor,393
+2023-10-14,Virtual Machines,615
+2023-10-14,Blob Storage,447
+2023-10-14,SQL Database,457
+2023-10-14,Functions,377
+2023-10-14,Monitor,398
+2023-10-15,Virtual Machines,499
+2023-10-15,Blob Storage,548
+2023-10-15,SQL Database,380
+2023-10-15,Functions,481
+2023-10-15,Monitor,418
+2023-10-16,Virtual Machines,228
+2023-10-16,Blob Storage,385
+2023-10-16,SQL Database,289
+2023-10-16,Functions,217
+2023-10-16,Monitor,503
+2023-10-17,Virtual Machines,515
+2023-10-17,Blob Storage,566
+2023-10-17,SQL Database,515
+2023-10-17,Functions,282
+2023-10-17,Monitor,925
+2023-10-18,Virtual Machines,530
+2023-10-18,Blob Storage,369
+2023-10-18,SQL Database,484
+2023-10-18,Functions,293
+2023-10-18,Monitor,626
+2023-10-19,Virtual Machines,430
+2023-10-19,Blob Storage,437
+2023-10-19,SQL Database,501
+2023-10-19,Functions,195
+2023-10-19,Monitor,313
+2023-10-20,Virtual Machines,426
+2023-10-20,Blob Storage,424
+2023-10-20,SQL Database,311
+2023-10-20,Functions,276
+2023-10-20,Monitor,567
+2023-10-21,Virtual Machines,322
+2023-10-21,Blob Storage,517
+2023-10-21,SQL Database,503
+2023-10-21,Functions,380
+2023-10-21,Monitor,468
+2023-10-22,Virtual Machines,515
+2023-10-22,Blob Storage,606
+2023-10-22,SQL Database,543
+2023-10-22,Functions,409
+2023-10-22,Monitor,521
+2023-10-23,Virtual Machines,531
+2023-10-23,Blob Storage,1375
+2023-10-23,SQL Database,330
+2023-10-23,Functions,372
+2023-10-23,Monitor,265
+2023-10-24,Virtual Machines,479
+2023-10-24,Blob Storage,484
+2023-10-24,SQL Database,414
+2023-10-24,Functions,601
+2023-10-24,Monitor,363
+2023-10-25,Virtual Machines,603
+2023-10-25,Blob Storage,237
+2023-10-25,SQL Database,444
+2023-10-25,Functions,500
+2023-10-25,Monitor,434
+2023-10-26,Virtual Machines,544
+2023-10-26,Blob Storage,276
+2023-10-26,SQL Database,250
+2023-10-26,Functions,476
+2023-10-26,Monitor,501
+2023-10-27,Virtual Machines,180
+2023-10-27,Blob Storage,163
+2023-10-27,SQL Database,366
+2023-10-27,Functions,344
+2023-10-27,Monitor,313
+2023-10-28,Virtual Machines,572
+2023-10-28,Blob Storage,409
+2023-10-28,SQL Database,322
+2023-10-28,Functions,491
+2023-10-28,Monitor,655
+2023-10-29,Virtual Machines,542
+2023-10-29,Blob Storage,449
+2023-10-29,SQL Database,296
+2023-10-29,Functions,290
+2023-10-29,Monitor,333
+2023-10-30,Virtual Machines,529
+2023-10-30,Blob Storage,170
+2023-10-30,SQL Database,585
+2023-10-30,Functions,468
+2023-10-30,Monitor,534
+2023-10-31,Virtual Machines,520
+2023-10-31,Blob Storage,589
+2023-10-31,SQL Database,465
+2023-10-31,Functions,547
+2023-10-31,Monitor,334
+2023-11-01,Virtual Machines,453
+2023-11-01,Blob Storage,604
+2023-11-01,SQL Database,474
+2023-11-01,Functions,466
+2023-11-01,Monitor,444
+2023-11-02,Virtual Machines,304
+2023-11-02,Blob Storage,339
+2023-11-02,SQL Database,420
+2023-11-02,Functions,1479
+2023-11-02,Monitor,788
+2023-11-03,Virtual Machines,429
+2023-11-03,Blob Storage,498
+2023-11-03,SQL Database,425
+2023-11-03,Functions,510
+2023-11-03,Monitor,589
+2023-11-04,Virtual Machines,324
+2023-11-04,Blob Storage,328
+2023-11-04,SQL Database,219
+2023-11-04,Functions,268
+2023-11-04,Monitor,219
+2023-11-05,Virtual Machines,436
+2023-11-05,Blob Storage,408
+2023-11-05,SQL Database,304
+2023-11-05,Functions,465
+2023-11-05,Monitor,252
+2023-11-06,Virtual Machines,285
+2023-11-06,Blob Storage,528
+2023-11-06,SQL Database,1235
+2023-11-06,Functions,481
+2023-11-06,Monitor,557
+2023-11-07,Virtual Machines,325
+2023-11-07,Blob Storage,322
+2023-11-07,SQL Database,440
+2023-11-07,Functions,420
+2023-11-07,Monitor,561
+2023-11-08,Virtual Machines,386
+2023-11-08,Blob Storage,498
+2023-11-08,SQL Database,586
+2023-11-08,Functions,402
+2023-11-08,Monitor,336
+2023-11-09,Virtual Machines,345
+2023-11-09,Blob Storage,482
+2023-11-09,SQL Database,356
+2023-11-09,Functions,462
+2023-11-09,Monitor,410
+2023-11-10,Virtual Machines,556
+2023-11-10,Blob Storage,482
+2023-11-10,SQL Database,504
+2023-11-10,Functions,366
+2023-11-10,Monitor,242
+2023-11-11,Virtual Machines,450
+2023-11-11,Blob Storage,465
+2023-11-11,SQL Database,301
+2023-11-11,Functions,516
+2023-11-11,Monitor,1675
+2023-11-12,Virtual Machines,359
+2023-11-12,Blob Storage,407
+2023-11-12,SQL Database,312
+2023-11-12,Functions,440
+2023-11-12,Monitor,603
+2023-11-13,Virtual Machines,314
+2023-11-13,Blob Storage,409
+2023-11-13,SQL Database,625
+2023-11-13,Functions,325
+2023-11-13,Monitor,442
+2023-11-14,Virtual Machines,610
+2023-11-14,Blob Storage,527
+2023-11-14,SQL Database,1115
+2023-11-14,Functions,330
+2023-11-14,Monitor,356
+2023-11-15,Virtual Machines,423
+2023-11-15,Blob Storage,288
+2023-11-15,SQL Database,273
+2023-11-15,Functions,365
+2023-11-15,Monitor,323
+2023-11-16,Virtual Machines,469
+2023-11-16,Blob Storage,372
+2023-11-16,SQL Database,486
+2023-11-16,Functions,339
+2023-11-16,Monitor,1635
+2023-11-17,Virtual Machines,446
+2023-11-17,Blob Storage,422
+2023-11-17,SQL Database,562
+2023-11-17,Functions,346
+2023-11-17,Monitor,347
+2023-11-18,Virtual Machines,265
+2023-11-18,Blob Storage,368
+2023-11-18,SQL Database,413
+2023-11-18,Functions,343
+2023-11-18,Monitor,313
+2023-11-19,Virtual Machines,283
+2023-11-19,Blob Storage,247
+2023-11-19,SQL Database,450
+2023-11-19,Functions,333
+2023-11-19,Monitor,412
+2023-11-20,Virtual Machines,182
+2023-11-20,Blob Storage,310
+2023-11-20,SQL Database,437
+2023-11-20,Functions,473
+2023-11-20,Monitor,379
+2023-11-21,Virtual Machines,259
+2023-11-21,Blob Storage,408
+2023-11-21,SQL Database,368
+2023-11-21,Functions,510
+2023-11-21,Monitor,265
+2023-11-22,Virtual Machines,591
+2023-11-22,Blob Storage,534
+2023-11-22,SQL Database,547
+2023-11-22,Functions,276
+2023-11-22,Monitor,483
+2023-11-23,Virtual Machines,489
+2023-11-23,Blob Storage,307
+2023-11-23,SQL Database,404
+2023-11-23,Functions,331
+2023-11-23,Monitor,708
+2023-11-24,Virtual Machines,420
+2023-11-24,Blob Storage,463
+2023-11-24,SQL Database,417
+2023-11-24,Functions,421
+2023-11-24,Monitor,624
+2023-11-25,Virtual Machines,232
+2023-11-25,Blob Storage,512
+2023-11-25,SQL Database,489
+2023-11-25,Functions,252
+2023-11-25,Monitor,247
+2023-11-26,Virtual Machines,338
+2023-11-26,Blob Storage,238
+2023-11-26,SQL Database,384
+2023-11-26,Functions,591
+2023-11-26,Monitor,322
+2023-11-27,Virtual Machines,540
+2023-11-27,Blob Storage,237
+2023-11-27,SQL Database,350
+2023-11-27,Functions,339
+2023-11-27,Monitor,1192
+2023-11-28,Virtual Machines,577
+2023-11-28,Blob Storage,426
+2023-11-28,SQL Database,440
+2023-11-28,Functions,340
+2023-11-28,Monitor,284
+2023-11-29,Virtual Machines,444
+2023-11-29,Blob Storage,244
+2023-11-29,SQL Database,290
+2023-11-29,Functions,1182
+2023-11-29,Monitor,370
+2023-11-30,Virtual Machines,501
+2023-11-30,Blob Storage,469
+2023-11-30,SQL Database,1838
+2023-11-30,Functions,529
+2023-11-30,Monitor,129
+2023-12-01,Virtual Machines,230
+2023-12-01,Blob Storage,327
+2023-12-01,SQL Database,506
+2023-12-01,Functions,258
+2023-12-01,Monitor,517
+2023-12-02,Virtual Machines,520
+2023-12-02,Blob Storage,564
+2023-12-02,SQL Database,514
+2023-12-02,Functions,289
+2023-12-02,Monitor,1691
+2023-12-03,Virtual Machines,498
+2023-12-03,Blob Storage,595
+2023-12-03,SQL Database,658
+2023-12-03,Functions,1318
+2023-12-03,Monitor,270
+2023-12-04,Virtual Machines,468
+2023-12-04,Blob Storage,488
+2023-12-04,SQL Database,336
+2023-12-04,Functions,649
+2023-12-04,Monitor,353
+2023-12-05,Virtual Machines,395
+2023-12-05,Blob Storage,1234
+2023-12-05,SQL Database,333
+2023-12-05,Functions,491
+2023-12-05,Monitor,388
+2023-12-06,Virtual Machines,551
+2023-12-06,Blob Storage,293
+2023-12-06,SQL Database,604
+2023-12-06,Functions,442
+2023-12-06,Monitor,391
+2023-12-07,Virtual Machines,492
+2023-12-07,Blob Storage,403
+2023-12-07,SQL Database,303
+2023-12-07,Functions,366
+2023-12-07,Monitor,283
+2023-12-08,Virtual Machines,561
+2023-12-08,Blob Storage,512
+2023-12-08,SQL Database,239
+2023-12-08,Functions,540
+2023-12-08,Monitor,547
+2023-12-09,Virtual Machines,192
+2023-12-09,Blob Storage,343
+2023-12-09,SQL Database,576
+2023-12-09,Functions,558
+2023-12-09,Monitor,277
+2023-12-10,Virtual Machines,345
+2023-12-10,Blob Storage,247
+2023-12-10,SQL Database,238
+2023-12-10,Functions,551
+2023-12-10,Monitor,432
+2023-12-11,Virtual Machines,209
+2023-12-11,Blob Storage,453
+2023-12-11,SQL Database,445
+2023-12-11,Functions,254
+2023-12-11,Monitor,496
+2023-12-12,Virtual Machines,366
+2023-12-12,Blob Storage,606
+2023-12-12,SQL Database,437
+2023-12-12,Functions,335
+2023-12-12,Monitor,435
+2023-12-13,Virtual Machines,616
+2023-12-13,Blob Storage,462
+2023-12-13,SQL Database,393
+2023-12-13,Functions,423
+2023-12-13,Monitor,261
+2023-12-14,Virtual Machines,248
+2023-12-14,Blob Storage,144
+2023-12-14,SQL Database,248
+2023-12-14,Functions,428
+2023-12-14,Monitor,393
+2023-12-15,Virtual Machines,373
+2023-12-15,Blob Storage,536
+2023-12-15,SQL Database,197
+2023-12-15,Functions,551
+2023-12-15,Monitor,231
+2023-12-16,Virtual Machines,330
+2023-12-16,Blob Storage,535
+2023-12-16,SQL Database,346
+2023-12-16,Functions,290
+2023-12-16,Monitor,249
+2023-12-17,Virtual Machines,615
+2023-12-17,Blob Storage,494
+2023-12-17,SQL Database,285
+2023-12-17,Functions,587
+2023-12-17,Monitor,420
+2023-12-18,Virtual Machines,1713
+2023-12-18,Blob Storage,305
+2023-12-18,SQL Database,523
+2023-12-18,Functions,309
+2023-12-18,Monitor,312
+2023-12-19,Virtual Machines,302
+2023-12-19,Blob Storage,647
+2023-12-19,SQL Database,371
+2023-12-19,Functions,168
+2023-12-19,Monitor,384
+2023-12-20,Virtual Machines,438
+2023-12-20,Blob Storage,290
+2023-12-20,SQL Database,407
+2023-12-20,Functions,611
+2023-12-20,Monitor,259
+2023-12-21,Virtual Machines,421
+2023-12-21,Blob Storage,554
+2023-12-21,SQL Database,582
+2023-12-21,Functions,266
+2023-12-21,Monitor,367
+2023-12-22,Virtual Machines,531
+2023-12-22,Blob Storage,282
+2023-12-22,SQL Database,391
+2023-12-22,Functions,567
+2023-12-22,Monitor,394
+2023-12-23,Virtual Machines,570
+2023-12-23,Blob Storage,674
+2023-12-23,SQL Database,229
+2023-12-23,Functions,306
+2023-12-23,Monitor,582
+2023-12-24,Virtual Machines,503
+2023-12-24,Blob Storage,344
+2023-12-24,SQL Database,344
+2023-12-24,Functions,377
+2023-12-24,Monitor,629
+2023-12-25,Virtual Machines,519
+2023-12-25,Blob Storage,167
+2023-12-25,SQL Database,329
+2023-12-25,Functions,494
+2023-12-25,Monitor,401
+2023-12-26,Virtual Machines,547
+2023-12-26,Blob Storage,533
+2023-12-26,SQL Database,376
+2023-12-26,Functions,653
+2023-12-26,Monitor,363
+2023-12-27,Virtual Machines,521
+2023-12-27,Blob Storage,269
+2023-12-27,SQL Database,557
+2023-12-27,Functions,477
+2023-12-27,Monitor,1313
+2023-12-28,Virtual Machines,523
+2023-12-28,Blob Storage,420
+2023-12-28,SQL Database,498
+2023-12-28,Functions,1333
+2023-12-28,Monitor,379
+2023-12-29,Virtual Machines,156
+2023-12-29,Blob Storage,573
+2023-12-29,SQL Database,234
+2023-12-29,Functions,387
+2023-12-29,Monitor,381
+2023-12-30,Virtual Machines,414
+2023-12-30,Blob Storage,331
+2023-12-30,SQL Database,319
+2023-12-30,Functions,600
+2023-12-30,Monitor,447
+2023-12-31,Virtual Machines,278
+2023-12-31,Blob Storage,665
+2023-12-31,SQL Database,463
+2023-12-31,Functions,672
+2023-12-31,Monitor,338
+2024-01-01,Virtual Machines,455
+2024-01-01,Blob Storage,281
+2024-01-01,SQL Database,470
+2024-01-01,Functions,695
+2024-01-01,Monitor,520
+2024-01-02,Virtual Machines,425
+2024-01-02,Blob Storage,540
+2024-01-02,SQL Database,697
+2024-01-02,Functions,507
+2024-01-02,Monitor,834
+2024-01-03,Virtual Machines,435
+2024-01-03,Blob Storage,509
+2024-01-03,SQL Database,542
+2024-01-03,Functions,490
+2024-01-03,Monitor,1387
+2024-01-04,Virtual Machines,697
+2024-01-04,Blob Storage,604
+2024-01-04,SQL Database,416
+2024-01-04,Functions,392
+2024-01-04,Monitor,688
+2024-01-05,Virtual Machines,427
+2024-01-05,Blob Storage,1118
+2024-01-05,SQL Database,475
+2024-01-05,Functions,293
+2024-01-05,Monitor,675
+2024-01-06,Virtual Machines,593
+2024-01-06,Blob Storage,548
+2024-01-06,SQL Database,349
+2024-01-06,Functions,310
+2024-01-06,Monitor,431
+2024-01-07,Virtual Machines,430
+2024-01-07,Blob Storage,708
+2024-01-07,SQL Database,405
+2024-01-07,Functions,648
+2024-01-07,Monitor,721
+2024-01-08,Virtual Machines,595
+2024-01-08,Blob Storage,525
+2024-01-08,SQL Database,1461
+2024-01-08,Functions,624
+2024-01-08,Monitor,486
+2024-01-09,Virtual Machines,456
+2024-01-09,Blob Storage,723
+2024-01-09,SQL Database,550
+2024-01-09,Functions,463
+2024-01-09,Monitor,511
+2024-01-10,Virtual Machines,578
+2024-01-10,Blob Storage,651
+2024-01-10,SQL Database,818
+2024-01-10,Functions,223
+2024-01-10,Monitor,651
+2024-01-11,Virtual Machines,646
+2024-01-11,Blob Storage,540
+2024-01-11,SQL Database,341
+2024-01-11,Functions,295
+2024-01-11,Monitor,558
+2024-01-12,Virtual Machines,440
+2024-01-12,Blob Storage,561
+2024-01-12,SQL Database,498
+2024-01-12,Functions,760
+2024-01-12,Monitor,657
+2024-01-13,Virtual Machines,688
+2024-01-13,Blob Storage,475
+2024-01-13,SQL Database,381
+2024-01-13,Functions,753
+2024-01-13,Monitor,440
+2024-01-14,Virtual Machines,340
+2024-01-14,Blob Storage,789
+2024-01-14,SQL Database,507
+2024-01-14,Functions,432
+2024-01-14,Monitor,372
+2024-01-15,Virtual Machines,312
+2024-01-15,Blob Storage,395
+2024-01-15,SQL Database,729
+2024-01-15,Functions,492
+2024-01-15,Monitor,365
+2024-01-16,Virtual Machines,494
+2024-01-16,Blob Storage,611
+2024-01-16,SQL Database,560
+2024-01-16,Functions,550
+2024-01-16,Monitor,642
+2024-01-17,Virtual Machines,2072
+2024-01-17,Blob Storage,592
+2024-01-17,SQL Database,672
+2024-01-17,Functions,621
+2024-01-17,Monitor,663
+2024-01-18,Virtual Machines,688
+2024-01-18,Blob Storage,379
+2024-01-18,SQL Database,404
+2024-01-18,Functions,1450
+2024-01-18,Monitor,567
+2024-01-19,Virtual Machines,640
+2024-01-19,Blob Storage,798
+2024-01-19,SQL Database,551
+2024-01-19,Functions,655
+2024-01-19,Monitor,410
+2024-01-20,Virtual Machines,779
+2024-01-20,Blob Storage,460
+2024-01-20,SQL Database,598
+2024-01-20,Functions,692
+2024-01-20,Monitor,565
+2024-01-21,Virtual Machines,483
+2024-01-21,Blob Storage,537
+2024-01-21,SQL Database,794
+2024-01-21,Functions,455
+2024-01-21,Monitor,622
+2024-01-22,Virtual Machines,311
+2024-01-22,Blob Storage,570
+2024-01-22,SQL Database,415
+2024-01-22,Functions,290
+2024-01-22,Monitor,727
+2024-01-23,Virtual Machines,693
+2024-01-23,Blob Storage,669
+2024-01-23,SQL Database,581
+2024-01-23,Functions,517
+2024-01-23,Monitor,324
+2024-01-24,Virtual Machines,523
+2024-01-24,Blob Storage,1062
+2024-01-24,SQL Database,700
+2024-01-24,Functions,603
+2024-01-24,Monitor,675
+2024-01-25,Virtual Machines,602
+2024-01-25,Blob Storage,299
+2024-01-25,SQL Database,492
+2024-01-25,Functions,590
+2024-01-25,Monitor,384
+2024-01-26,Virtual Machines,770
+2024-01-26,Blob Storage,831
+2024-01-26,SQL Database,675
+2024-01-26,Functions,540
+2024-01-26,Monitor,434
+2024-01-27,Virtual Machines,554
+2024-01-27,Blob Storage,322
+2024-01-27,SQL Database,400
+2024-01-27,Functions,687
+2024-01-27,Monitor,1613
+2024-01-28,Virtual Machines,436
+2024-01-28,Blob Storage,548
+2024-01-28,SQL Database,423
+2024-01-28,Functions,772
+2024-01-28,Monitor,660
+2024-01-29,Virtual Machines,347
+2024-01-29,Blob Storage,793
+2024-01-29,SQL Database,432
+2024-01-29,Functions,799
+2024-01-29,Monitor,659
+2024-01-30,Virtual Machines,302
+2024-01-30,Blob Storage,499
+2024-01-30,SQL Database,546
+2024-01-30,Functions,518
+2024-01-30,Monitor,774
+2024-01-31,Virtual Machines,566
+2024-01-31,Blob Storage,565
+2024-01-31,SQL Database,656
+2024-01-31,Functions,390
+2024-01-31,Monitor,459
+2024-02-01,Virtual Machines,693
+2024-02-01,Blob Storage,656
+2024-02-01,SQL Database,424
+2024-02-01,Functions,439
+2024-02-01,Monitor,464
+2024-02-02,Virtual Machines,779
+2024-02-02,Blob Storage,435
+2024-02-02,SQL Database,307
+2024-02-02,Functions,309
+2024-02-02,Monitor,287
+2024-02-03,Virtual Machines,440
+2024-02-03,Blob Storage,395
+2024-02-03,SQL Database,676
+2024-02-03,Functions,637
+2024-02-03,Monitor,1117
+2024-02-04,Virtual Machines,645
+2024-02-04,Blob Storage,632
+2024-02-04,SQL Database,343
+2024-02-04,Functions,2005
+2024-02-04,Monitor,900
+2024-02-05,Virtual Machines,470
+2024-02-05,Blob Storage,789
+2024-02-05,SQL Database,656
+2024-02-05,Functions,665
+2024-02-05,Monitor,421
+2024-02-06,Virtual Machines,554
+2024-02-06,Blob Storage,539
+2024-02-06,SQL Database,466
+2024-02-06,Functions,664
+2024-02-06,Monitor,571
+2024-02-07,Virtual Machines,1914
+2024-02-07,Blob Storage,550
+2024-02-07,SQL Database,356
+2024-02-07,Functions,404
+2024-02-07,Monitor,286
+2024-02-08,Virtual Machines,481
+2024-02-08,Blob Storage,382
+2024-02-08,SQL Database,2269
+2024-02-08,Functions,501
+2024-02-08,Monitor,429
+2024-02-09,Virtual Machines,334
+2024-02-09,Blob Storage,423
+2024-02-09,SQL Database,388
+2024-02-09,Functions,631
+2024-02-09,Monitor,458
+2024-02-10,Virtual Machines,349
+2024-02-10,Blob Storage,516
+2024-02-10,SQL Database,490
+2024-02-10,Functions,791
+2024-02-10,Monitor,458
+2024-02-11,Virtual Machines,757
+2024-02-11,Blob Storage,325
+2024-02-11,SQL Database,1138
+2024-02-11,Functions,391
+2024-02-11,Monitor,629
+2024-02-12,Virtual Machines,588
+2024-02-12,Blob Storage,489
+2024-02-12,SQL Database,301
+2024-02-12,Functions,589
+2024-02-12,Monitor,783
+2024-02-13,Virtual Machines,719
+2024-02-13,Blob Storage,549
+2024-02-13,SQL Database,506
+2024-02-13,Functions,447
+2024-02-13,Monitor,363
+2024-02-14,Virtual Machines,323
+2024-02-14,Blob Storage,618
+2024-02-14,SQL Database,394
+2024-02-14,Functions,719
+2024-02-14,Monitor,675
+2024-02-15,Virtual Machines,593
+2024-02-15,Blob Storage,714
+2024-02-15,SQL Database,709
+2024-02-15,Functions,605
+2024-02-15,Monitor,705
+2024-02-16,Virtual Machines,739
+2024-02-16,Blob Storage,325
+2024-02-16,SQL Database,460
+2024-02-16,Functions,632
+2024-02-16,Monitor,634
+2024-02-17,Virtual Machines,452
+2024-02-17,Blob Storage,362
+2024-02-17,SQL Database,534
+2024-02-17,Functions,625
+2024-02-17,Monitor,173
+2024-02-18,Virtual Machines,1683
+2024-02-18,Blob Storage,735
+2024-02-18,SQL Database,259
+2024-02-18,Functions,531
+2024-02-18,Monitor,581
+2024-02-19,Virtual Machines,755
+2024-02-19,Blob Storage,382
+2024-02-19,SQL Database,619
+2024-02-19,Functions,782
+2024-02-19,Monitor,359
+2024-02-20,Virtual Machines,521
+2024-02-20,Blob Storage,639
+2024-02-20,SQL Database,532
+2024-02-20,Functions,491
+2024-02-20,Monitor,676
+2024-02-21,Virtual Machines,612
+2024-02-21,Blob Storage,421
+2024-02-21,SQL Database,568
+2024-02-21,Functions,841
+2024-02-21,Monitor,437
+2024-02-22,Virtual Machines,371
+2024-02-22,Blob Storage,361
+2024-02-22,SQL Database,824
+2024-02-22,Functions,405
+2024-02-22,Monitor,386
+2024-02-23,Virtual Machines,708
+2024-02-23,Blob Storage,475
+2024-02-23,SQL Database,495
+2024-02-23,Functions,470
+2024-02-23,Monitor,722
+2024-02-24,Virtual Machines,496
+2024-02-24,Blob Storage,503
+2024-02-24,SQL Database,397
+2024-02-24,Functions,567
+2024-02-24,Monitor,313
+2024-02-25,Virtual Machines,633
+2024-02-25,Blob Storage,499
+2024-02-25,SQL Database,525
+2024-02-25,Functions,318
+2024-02-25,Monitor,321
+2024-02-26,Virtual Machines,570
+2024-02-26,Blob Storage,713
+2024-02-26,SQL Database,405
+2024-02-26,Functions,425
+2024-02-26,Monitor,217
+2024-02-27,Virtual Machines,766
+2024-02-27,Blob Storage,396
+2024-02-27,SQL Database,552
+2024-02-27,Functions,645
+2024-02-27,Monitor,476
+2024-02-28,Virtual Machines,663
+2024-02-28,Blob Storage,423
+2024-02-28,SQL Database,594
+2024-02-28,Functions,592
+2024-02-28,Monitor,338
+2024-02-29,Virtual Machines,568
+2024-02-29,Blob Storage,411
+2024-02-29,SQL Database,600
+2024-02-29,Functions,655
+2024-02-29,Monitor,305
+2024-03-01,Virtual Machines,454
+2024-03-01,Blob Storage,359
+2024-03-01,SQL Database,460
+2024-03-01,Functions,618
+2024-03-01,Monitor,486
+2024-03-02,Virtual Machines,504
+2024-03-02,Blob Storage,460
+2024-03-02,SQL Database,375
+2024-03-02,Functions,360
+2024-03-02,Monitor,1159
+2024-03-03,Virtual Machines,623
+2024-03-03,Blob Storage,713
+2024-03-03,SQL Database,466
+2024-03-03,Functions,1335
+2024-03-03,Monitor,299
+2024-03-04,Virtual Machines,290
+2024-03-04,Blob Storage,468
+2024-03-04,SQL Database,502
+2024-03-04,Functions,568
+2024-03-04,Monitor,518
+2024-03-05,Virtual Machines,557
+2024-03-05,Blob Storage,354
+2024-03-05,SQL Database,392
+2024-03-05,Functions,621
+2024-03-05,Monitor,417
+2024-03-06,Virtual Machines,471
+2024-03-06,Blob Storage,726
+2024-03-06,SQL Database,627
+2024-03-06,Functions,275
+2024-03-06,Monitor,619
+2024-03-07,Virtual Machines,559
+2024-03-07,Blob Storage,651
+2024-03-07,SQL Database,770
+2024-03-07,Functions,602
+2024-03-07,Monitor,440
+2024-03-08,Virtual Machines,406
+2024-03-08,Blob Storage,597
+2024-03-08,SQL Database,678
+2024-03-08,Functions,682
+2024-03-08,Monitor,485
+2024-03-09,Virtual Machines,522
+2024-03-09,Blob Storage,581
+2024-03-09,SQL Database,335
+2024-03-09,Functions,540
+2024-03-09,Monitor,592
+2024-03-10,Virtual Machines,354
+2024-03-10,Blob Storage,378
+2024-03-10,SQL Database,612
+2024-03-10,Functions,448
+2024-03-10,Monitor,622
+2024-03-11,Virtual Machines,741
+2024-03-11,Blob Storage,384
+2024-03-11,SQL Database,1807
+2024-03-11,Functions,363
+2024-03-11,Monitor,540
+2024-03-12,Virtual Machines,940
+2024-03-12,Blob Storage,341
+2024-03-12,SQL Database,664
+2024-03-12,Functions,810
+2024-03-12,Monitor,681
+2024-03-13,Virtual Machines,332
+2024-03-13,Blob Storage,732
+2024-03-13,SQL Database,507
+2024-03-13,Functions,657
+2024-03-13,Monitor,788
+2024-03-14,Virtual Machines,511
+2024-03-14,Blob Storage,649
+2024-03-14,SQL Database,474
+2024-03-14,Functions,467
+2024-03-14,Monitor,1082
+2024-03-15,Virtual Machines,528
+2024-03-15,Blob Storage,334
+2024-03-15,SQL Database,411
+2024-03-15,Functions,614
+2024-03-15,Monitor,674
+2024-03-16,Virtual Machines,619
+2024-03-16,Blob Storage,206
+2024-03-16,SQL Database,597
+2024-03-16,Functions,605
+2024-03-16,Monitor,556
+2024-03-17,Virtual Machines,408
+2024-03-17,Blob Storage,760
+2024-03-17,SQL Database,384
+2024-03-17,Functions,569
+2024-03-17,Monitor,673
+2024-03-18,Virtual Machines,328
+2024-03-18,Blob Storage,1530
+2024-03-18,SQL Database,411
+2024-03-18,Functions,404
+2024-03-18,Monitor,483
+2024-03-19,Virtual Machines,650
+2024-03-19,Blob Storage,772
+2024-03-19,SQL Database,317
+2024-03-19,Functions,634
+2024-03-19,Monitor,671
+2024-03-20,Virtual Machines,422
+2024-03-20,Blob Storage,383
+2024-03-20,SQL Database,681
+2024-03-20,Functions,618
+2024-03-20,Monitor,499
+2024-03-21,Virtual Machines,672
+2024-03-21,Blob Storage,703
+2024-03-21,SQL Database,596
+2024-03-21,Functions,551
+2024-03-21,Monitor,728
+2024-03-22,Virtual Machines,649
+2024-03-22,Blob Storage,595
+2024-03-22,SQL Database,504
+2024-03-22,Functions,663
+2024-03-22,Monitor,1464
+2024-03-23,Virtual Machines,486
+2024-03-23,Blob Storage,320
+2024-03-23,SQL Database,441
+2024-03-23,Functions,425
+2024-03-23,Monitor,606
+2024-03-24,Virtual Machines,623
+2024-03-24,Blob Storage,420
+2024-03-24,SQL Database,514
+2024-03-24,Functions,472
+2024-03-24,Monitor,1795
+2024-03-25,Virtual Machines,371
+2024-03-25,Blob Storage,571
+2024-03-25,SQL Database,672
+2024-03-25,Functions,495
+2024-03-25,Monitor,417
+2024-03-26,Virtual Machines,581
+2024-03-26,Blob Storage,452
+2024-03-26,SQL Database,362
+2024-03-26,Functions,402
+2024-03-26,Monitor,596
+2024-03-27,Virtual Machines,409
+2024-03-27,Blob Storage,550
+2024-03-27,SQL Database,1870
+2024-03-27,Functions,606
+2024-03-27,Monitor,531
+2024-03-28,Virtual Machines,230
+2024-03-28,Blob Storage,405
+2024-03-28,SQL Database,483
+2024-03-28,Functions,233
+2024-03-28,Monitor,481
+2024-03-29,Virtual Machines,369
+2024-03-29,Blob Storage,570
+2024-03-29,SQL Database,351
+2024-03-29,Functions,622
+2024-03-29,Monitor,675
+2024-03-30,Virtual Machines,312
+2024-03-30,Blob Storage,335
+2024-03-30,SQL Database,446
+2024-03-30,Functions,381
+2024-03-30,Monitor,444
+2024-03-31,Virtual Machines,350
+2024-03-31,Blob Storage,433
+2024-03-31,SQL Database,530
+2024-03-31,Functions,586
+2024-03-31,Monitor,629
+2024-04-01,Virtual Machines,427
+2024-04-01,Blob Storage,306
+2024-04-01,SQL Database,559
+2024-04-01,Functions,593
+2024-04-01,Monitor,606
+2024-04-02,Virtual Machines,560
+2024-04-02,Blob Storage,807
+2024-04-02,SQL Database,681
+2024-04-02,Functions,407
+2024-04-02,Monitor,363
+2024-04-03,Virtual Machines,235
+2024-04-03,Blob Storage,566
+2024-04-03,SQL Database,509
+2024-04-03,Functions,522
+2024-04-03,Monitor,341
+2024-04-04,Virtual Machines,416
+2024-04-04,Blob Storage,540
+2024-04-04,SQL Database,554
+2024-04-04,Functions,582
+2024-04-04,Monitor,745
+2024-04-05,Virtual Machines,643
+2024-04-05,Blob Storage,526
+2024-04-05,SQL Database,484
+2024-04-05,Functions,473
+2024-04-05,Monitor,440
+2024-04-06,Virtual Machines,477
+2024-04-06,Blob Storage,748
+2024-04-06,SQL Database,747
+2024-04-06,Functions,490
+2024-04-06,Monitor,388
+2024-04-07,Virtual Machines,487
+2024-04-07,Blob Storage,340
+2024-04-07,SQL Database,637
+2024-04-07,Functions,342
+2024-04-07,Monitor,574
+2024-04-08,Virtual Machines,732
+2024-04-08,Blob Storage,600
+2024-04-08,SQL Database,725
+2024-04-08,Functions,567
+2024-04-08,Monitor,559
+2024-04-09,Virtual Machines,677
+2024-04-09,Blob Storage,602
+2024-04-09,SQL Database,516
+2024-04-09,Functions,1305
+2024-04-09,Monitor,464
+2024-04-10,Virtual Machines,393
+2024-04-10,Blob Storage,523
+2024-04-10,SQL Database,290
+2024-04-10,Functions,389
+2024-04-10,Monitor,402
+2024-04-11,Virtual Machines,327
+2024-04-11,Blob Storage,651
+2024-04-11,SQL Database,500
+2024-04-11,Functions,596
+2024-04-11,Monitor,670
+2024-04-12,Virtual Machines,327
+2024-04-12,Blob Storage,727
+2024-04-12,SQL Database,271
+2024-04-12,Functions,526
+2024-04-12,Monitor,611
+2024-04-13,Virtual Machines,382
+2024-04-13,Blob Storage,1077
+2024-04-13,SQL Database,619
+2024-04-13,Functions,370
+2024-04-13,Monitor,548
+2024-04-14,Virtual Machines,573
+2024-04-14,Blob Storage,536
+2024-04-14,SQL Database,521
+2024-04-14,Functions,423
+2024-04-14,Monitor,683
+2024-04-15,Virtual Machines,554
+2024-04-15,Blob Storage,393
+2024-04-15,SQL Database,1784
+2024-04-15,Functions,1761
+2024-04-15,Monitor,386
+2024-04-16,Virtual Machines,579
+2024-04-16,Blob Storage,521
+2024-04-16,SQL Database,790
+2024-04-16,Functions,414
+2024-04-16,Monitor,1359
+2024-04-17,Virtual Machines,543
+2024-04-17,Blob Storage,515
+2024-04-17,SQL Database,602
+2024-04-17,Functions,412
+2024-04-17,Monitor,419
+2024-04-18,Virtual Machines,1512
+2024-04-18,Blob Storage,641
+2024-04-18,SQL Database,653
+2024-04-18,Functions,612
+2024-04-18,Monitor,545
+2024-04-19,Virtual Machines,624
+2024-04-19,Blob Storage,703
+2024-04-19,SQL Database,709
+2024-04-19,Functions,632
+2024-04-19,Monitor,587
+2024-04-20,Virtual Machines,616
+2024-04-20,Blob Storage,612
+2024-04-20,SQL Database,789
+2024-04-20,Functions,375
+2024-04-20,Monitor,502
+2024-04-21,Virtual Machines,345
+2024-04-21,Blob Storage,473
+2024-04-21,SQL Database,401
+2024-04-21,Functions,505
+2024-04-21,Monitor,480
+2024-04-22,Virtual Machines,539
+2024-04-22,Blob Storage,658
+2024-04-22,SQL Database,621
+2024-04-22,Functions,1918
+2024-04-22,Monitor,718
+2024-04-23,Virtual Machines,697
+2024-04-23,Blob Storage,335
+2024-04-23,SQL Database,399
+2024-04-23,Functions,443
+2024-04-23,Monitor,335
+2024-04-24,Virtual Machines,437
+2024-04-24,Blob Storage,722
+2024-04-24,SQL Database,376
+2024-04-24,Functions,697
+2024-04-24,Monitor,633
+2024-04-25,Virtual Machines,326
+2024-04-25,Blob Storage,423
+2024-04-25,SQL Database,559
+2024-04-25,Functions,801
+2024-04-25,Monitor,362
+2024-04-26,Virtual Machines,455
+2024-04-26,Blob Storage,567
+2024-04-26,SQL Database,524
+2024-04-26,Functions,638
+2024-04-26,Monitor,540
+2024-04-27,Virtual Machines,798
+2024-04-27,Blob Storage,635
+2024-04-27,SQL Database,723
+2024-04-27,Functions,499
+2024-04-27,Monitor,583
+2024-04-28,Virtual Machines,753
+2024-04-28,Blob Storage,659
+2024-04-28,SQL Database,443
+2024-04-28,Functions,473
+2024-04-28,Monitor,390
+2024-04-29,Virtual Machines,963
+2024-04-29,Blob Storage,769
+2024-04-29,SQL Database,400
+2024-04-29,Functions,869
+2024-04-29,Monitor,657
+2024-04-30,Virtual Machines,658
+2024-04-30,Blob Storage,788
+2024-04-30,SQL Database,621
+2024-04-30,Functions,649
+2024-04-30,Monitor,717
+2024-05-01,Virtual Machines,712
+2024-05-01,Blob Storage,539
+2024-05-01,SQL Database,554
+2024-05-01,Functions,330
+2024-05-01,Monitor,1455
+2024-05-02,Virtual Machines,1280
+2024-05-02,Blob Storage,498
+2024-05-02,SQL Database,343
+2024-05-02,Functions,417
+2024-05-02,Monitor,466
+2024-05-03,Virtual Machines,543
+2024-05-03,Blob Storage,719
+2024-05-03,SQL Database,595
+2024-05-03,Functions,425
+2024-05-03,Monitor,412
+2024-05-04,Virtual Machines,662
+2024-05-04,Blob Storage,480
+2024-05-04,SQL Database,706
+2024-05-04,Functions,1896
+2024-05-04,Monitor,310
+2024-05-05,Virtual Machines,618
+2024-05-05,Blob Storage,611
+2024-05-05,SQL Database,411
+2024-05-05,Functions,431
+2024-05-05,Monitor,610
+2024-05-06,Virtual Machines,681
+2024-05-06,Blob Storage,674
+2024-05-06,SQL Database,422
+2024-05-06,Functions,660
+2024-05-06,Monitor,326
+2024-05-07,Virtual Machines,510
+2024-05-07,Blob Storage,694
+2024-05-07,SQL Database,576
+2024-05-07,Functions,385
+2024-05-07,Monitor,584
+2024-05-08,Virtual Machines,586
+2024-05-08,Blob Storage,568
+2024-05-08,SQL Database,608
+2024-05-08,Functions,342
+2024-05-08,Monitor,243
+2024-05-09,Virtual Machines,527
+2024-05-09,Blob Storage,366
+2024-05-09,SQL Database,625
+2024-05-09,Functions,519
+2024-05-09,Monitor,176
+2024-05-10,Virtual Machines,440
+2024-05-10,Blob Storage,319
+2024-05-10,SQL Database,421
+2024-05-10,Functions,362
+2024-05-10,Monitor,567
+2024-05-11,Virtual Machines,279
+2024-05-11,Blob Storage,403
+2024-05-11,SQL Database,557
+2024-05-11,Functions,514
+2024-05-11,Monitor,393
+2024-05-12,Virtual Machines,676
+2024-05-12,Blob Storage,718
+2024-05-12,SQL Database,606
+2024-05-12,Functions,512
+2024-05-12,Monitor,555
+2024-05-13,Virtual Machines,420
+2024-05-13,Blob Storage,752
+2024-05-13,SQL Database,697
+2024-05-13,Functions,648
+2024-05-13,Monitor,294
+2024-05-14,Virtual Machines,786
+2024-05-14,Blob Storage,1849
+2024-05-14,SQL Database,692
+2024-05-14,Functions,391
+2024-05-14,Monitor,478
+2024-05-15,Virtual Machines,253
+2024-05-15,Blob Storage,403
+2024-05-15,SQL Database,456
+2024-05-15,Functions,548
+2024-05-15,Monitor,266
+2024-05-16,Virtual Machines,324
+2024-05-16,Blob Storage,464
+2024-05-16,SQL Database,501
+2024-05-16,Functions,658
+2024-05-16,Monitor,556
+2024-05-17,Virtual Machines,556
+2024-05-17,Blob Storage,1776
+2024-05-17,SQL Database,555
+2024-05-17,Functions,604
+2024-05-17,Monitor,421
+2024-05-18,Virtual Machines,548
+2024-05-18,Blob Storage,491
+2024-05-18,SQL Database,496
+2024-05-18,Functions,626
+2024-05-18,Monitor,432
+2024-05-19,Virtual Machines,555
+2024-05-19,Blob Storage,616
+2024-05-19,SQL Database,469
+2024-05-19,Functions,680
+2024-05-19,Monitor,482
+2024-05-20,Virtual Machines,510
+2024-05-20,Blob Storage,1095
+2024-05-20,SQL Database,458
+2024-05-20,Functions,618
+2024-05-20,Monitor,586
+2024-05-21,Virtual Machines,257
+2024-05-21,Blob Storage,477
+2024-05-21,SQL Database,596
+2024-05-21,Functions,672
+2024-05-21,Monitor,565
+2024-05-22,Virtual Machines,267
+2024-05-22,Blob Storage,2120
+2024-05-22,SQL Database,530
+2024-05-22,Functions,347
+2024-05-22,Monitor,656
+2024-05-23,Virtual Machines,520
+2024-05-23,Blob Storage,385
+2024-05-23,SQL Database,292
+2024-05-23,Functions,482
+2024-05-23,Monitor,491
+2024-05-24,Virtual Machines,650
+2024-05-24,Blob Storage,664
+2024-05-24,SQL Database,680
+2024-05-24,Functions,505
+2024-05-24,Monitor,641
+2024-05-25,Virtual Machines,710
+2024-05-25,Blob Storage,527
+2024-05-25,SQL Database,788
+2024-05-25,Functions,611
+2024-05-25,Monitor,694
+2024-05-26,Virtual Machines,681
+2024-05-26,Blob Storage,540
+2024-05-26,SQL Database,658
+2024-05-26,Functions,427
+2024-05-26,Monitor,559
+2024-05-27,Virtual Machines,631
+2024-05-27,Blob Storage,398
+2024-05-27,SQL Database,322
+2024-05-27,Functions,1331
+2024-05-27,Monitor,481
+2024-05-28,Virtual Machines,460
+2024-05-28,Blob Storage,431
+2024-05-28,SQL Database,360
+2024-05-28,Functions,532
+2024-05-28,Monitor,499
+2024-05-29,Virtual Machines,636
+2024-05-29,Blob Storage,1507
+2024-05-29,SQL Database,598
+2024-05-29,Functions,441
+2024-05-29,Monitor,255
+2024-05-30,Virtual Machines,1639
+2024-05-30,Blob Storage,304
+2024-05-30,SQL Database,278
+2024-05-30,Functions,740
+2024-05-30,Monitor,646
+2024-05-31,Virtual Machines,309
+2024-05-31,Blob Storage,709
+2024-05-31,SQL Database,701
+2024-05-31,Functions,1052
+2024-05-31,Monitor,606
+2024-06-01,Virtual Machines,480
+2024-06-01,Blob Storage,518
+2024-06-01,SQL Database,442
+2024-06-01,Functions,347
+2024-06-01,Monitor,389
+2024-06-02,Virtual Machines,602
+2024-06-02,Blob Storage,646
+2024-06-02,SQL Database,572
+2024-06-02,Functions,463
+2024-06-02,Monitor,638
+2024-06-03,Virtual Machines,486
+2024-06-03,Blob Storage,375
+2024-06-03,SQL Database,512
+2024-06-03,Functions,631
+2024-06-03,Monitor,527
+2024-06-04,Virtual Machines,669
+2024-06-04,Blob Storage,535
+2024-06-04,SQL Database,427
+2024-06-04,Functions,587
+2024-06-04,Monitor,419
+2024-06-05,Virtual Machines,721
+2024-06-05,Blob Storage,379
+2024-06-05,SQL Database,473
+2024-06-05,Functions,301
+2024-06-05,Monitor,338
+2024-06-06,Virtual Machines,504
+2024-06-06,Blob Storage,505
+2024-06-06,SQL Database,430
+2024-06-06,Functions,740
+2024-06-06,Monitor,726
+2024-06-07,Virtual Machines,376
+2024-06-07,Blob Storage,788
+2024-06-07,SQL Database,590
+2024-06-07,Functions,658
+2024-06-07,Monitor,365
+2024-06-08,Virtual Machines,337
+2024-06-08,Blob Storage,1652
+2024-06-08,SQL Database,319
+2024-06-08,Functions,313
+2024-06-08,Monitor,413
+2024-06-09,Virtual Machines,362
+2024-06-09,Blob Storage,988
+2024-06-09,SQL Database,351
+2024-06-09,Functions,688
+2024-06-09,Monitor,703
+2024-06-10,Virtual Machines,488
+2024-06-10,Blob Storage,413
+2024-06-10,SQL Database,668
+2024-06-10,Functions,219
+2024-06-10,Monitor,411
+2024-06-11,Virtual Machines,594
+2024-06-11,Blob Storage,653
+2024-06-11,SQL Database,761
+2024-06-11,Functions,496
+2024-06-11,Monitor,398
+2024-06-12,Virtual Machines,396
+2024-06-12,Blob Storage,618
+2024-06-12,SQL Database,634
+2024-06-12,Functions,805
+2024-06-12,Monitor,475
+2024-06-13,Virtual Machines,495
+2024-06-13,Blob Storage,569
+2024-06-13,SQL Database,397
+2024-06-13,Functions,452
+2024-06-13,Monitor,332
+2024-06-14,Virtual Machines,483
+2024-06-14,Blob Storage,632
+2024-06-14,SQL Database,296
+2024-06-14,Functions,458
+2024-06-14,Monitor,342
+2024-06-15,Virtual Machines,282
+2024-06-15,Blob Storage,570
+2024-06-15,SQL Database,523
+2024-06-15,Functions,585
+2024-06-15,Monitor,546
+2024-06-16,Virtual Machines,654
+2024-06-16,Blob Storage,449
+2024-06-16,SQL Database,551
+2024-06-16,Functions,480
+2024-06-16,Monitor,629
+2024-06-17,Virtual Machines,540
+2024-06-17,Blob Storage,510
+2024-06-17,SQL Database,1654
+2024-06-17,Functions,545
+2024-06-17,Monitor,490
+2024-06-18,Virtual Machines,263
+2024-06-18,Blob Storage,777
+2024-06-18,SQL Database,426
+2024-06-18,Functions,746
+2024-06-18,Monitor,482
+2024-06-19,Virtual Machines,701
+2024-06-19,Blob Storage,750
+2024-06-19,SQL Database,229
+2024-06-19,Functions,427
+2024-06-19,Monitor,626
+2024-06-20,Virtual Machines,417
+2024-06-20,Blob Storage,561
+2024-06-20,SQL Database,564
+2024-06-20,Functions,659
+2024-06-20,Monitor,572
+2024-06-21,Virtual Machines,559
+2024-06-21,Blob Storage,768
+2024-06-21,SQL Database,268
+2024-06-21,Functions,467
+2024-06-21,Monitor,714
+2024-06-22,Virtual Machines,397
+2024-06-22,Blob Storage,318
+2024-06-22,SQL Database,684
+2024-06-22,Functions,454
+2024-06-22,Monitor,1274
+2024-06-23,Virtual Machines,360
+2024-06-23,Blob Storage,404
+2024-06-23,SQL Database,371
+2024-06-23,Functions,591
+2024-06-23,Monitor,439
+2024-06-24,Virtual Machines,233
+2024-06-24,Blob Storage,732
+2024-06-24,SQL Database,306
+2024-06-24,Functions,511
+2024-06-24,Monitor,579
+2024-06-25,Virtual Machines,529
+2024-06-25,Blob Storage,280
+2024-06-25,SQL Database,470
+2024-06-25,Functions,468
+2024-06-25,Monitor,780
+2024-06-26,Virtual Machines,331
+2024-06-26,Blob Storage,681
+2024-06-26,SQL Database,665
+2024-06-26,Functions,780
+2024-06-26,Monitor,418
+2024-06-27,Virtual Machines,595
+2024-06-27,Blob Storage,638
+2024-06-27,SQL Database,386
+2024-06-27,Functions,460
+2024-06-27,Monitor,605
+2024-06-28,Virtual Machines,348
+2024-06-28,Blob Storage,591
+2024-06-28,SQL Database,604
+2024-06-28,Functions,612
+2024-06-28,Monitor,376
+2024-06-29,Virtual Machines,638
+2024-06-29,Blob Storage,358
+2024-06-29,SQL Database,379
+2024-06-29,Functions,1424
+2024-06-29,Monitor,312
+2024-06-30,Virtual Machines,566
+2024-06-30,Blob Storage,374
+2024-06-30,SQL Database,492
+2024-06-30,Functions,451
+2024-06-30,Monitor,345
+2024-07-01,Virtual Machines,308
+2024-07-01,Blob Storage,625
+2024-07-01,SQL Database,427
+2024-07-01,Functions,420
+2024-07-01,Monitor,750
+2024-07-02,Virtual Machines,373
+2024-07-02,Blob Storage,488
+2024-07-02,SQL Database,443
+2024-07-02,Functions,455
+2024-07-02,Monitor,405
+2024-07-03,Virtual Machines,545
+2024-07-03,Blob Storage,447
+2024-07-03,SQL Database,776
+2024-07-03,Functions,697
+2024-07-03,Monitor,589
+2024-07-04,Virtual Machines,442
+2024-07-04,Blob Storage,312
+2024-07-04,SQL Database,826
+2024-07-04,Functions,300
+2024-07-04,Monitor,635
+2024-07-05,Virtual Machines,345
+2024-07-05,Blob Storage,342
+2024-07-05,SQL Database,423
+2024-07-05,Functions,566
+2024-07-05,Monitor,1027
+2024-07-06,Virtual Machines,641
+2024-07-06,Blob Storage,604
+2024-07-06,SQL Database,534
+2024-07-06,Functions,1065
+2024-07-06,Monitor,601
+2024-07-07,Virtual Machines,559
+2024-07-07,Blob Storage,450
+2024-07-07,SQL Database,423
+2024-07-07,Functions,593
+2024-07-07,Monitor,721
+2024-07-08,Virtual Machines,496
+2024-07-08,Blob Storage,613
+2024-07-08,SQL Database,507
+2024-07-08,Functions,427
+2024-07-08,Monitor,348
+2024-07-09,Virtual Machines,733
+2024-07-09,Blob Storage,470
+2024-07-09,SQL Database,614
+2024-07-09,Functions,604
+2024-07-09,Monitor,420
+2024-07-10,Virtual Machines,992
+2024-07-10,Blob Storage,536
+2024-07-10,SQL Database,686
+2024-07-10,Functions,454
+2024-07-10,Monitor,683
+2024-07-11,Virtual Machines,564
+2024-07-11,Blob Storage,1930
+2024-07-11,SQL Database,305
+2024-07-11,Functions,783
+2024-07-11,Monitor,737
+2024-07-12,Virtual Machines,683
+2024-07-12,Blob Storage,396
+2024-07-12,SQL Database,691
+2024-07-12,Functions,407
+2024-07-12,Monitor,386
+2024-07-13,Virtual Machines,660
+2024-07-13,Blob Storage,495
+2024-07-13,SQL Database,714
+2024-07-13,Functions,542
+2024-07-13,Monitor,510
+2024-07-14,Virtual Machines,595
+2024-07-14,Blob Storage,803
+2024-07-14,SQL Database,422
+2024-07-14,Functions,524
+2024-07-14,Monitor,678
+2024-07-15,Virtual Machines,498
+2024-07-15,Blob Storage,1211
+2024-07-15,SQL Database,710
+2024-07-15,Functions,297
+2024-07-15,Monitor,1884
+2024-07-16,Virtual Machines,639
+2024-07-16,Blob Storage,308
+2024-07-16,SQL Database,533
+2024-07-16,Functions,373
+2024-07-16,Monitor,397
+2024-07-17,Virtual Machines,725
+2024-07-17,Blob Storage,683
+2024-07-17,SQL Database,736
+2024-07-17,Functions,402
+2024-07-17,Monitor,429
+2024-07-18,Virtual Machines,628
+2024-07-18,Blob Storage,534
+2024-07-18,SQL Database,488
+2024-07-18,Functions,372
+2024-07-18,Monitor,495
+2024-07-19,Virtual Machines,470
+2024-07-19,Blob Storage,520
+2024-07-19,SQL Database,328
+2024-07-19,Functions,717
+2024-07-19,Monitor,456
+2024-07-20,Virtual Machines,569
+2024-07-20,Blob Storage,425
+2024-07-20,SQL Database,321
+2024-07-20,Functions,619
+2024-07-20,Monitor,522
+2024-07-21,Virtual Machines,292
+2024-07-21,Blob Storage,562
+2024-07-21,SQL Database,682
+2024-07-21,Functions,312
+2024-07-21,Monitor,565
+2024-07-22,Virtual Machines,798
+2024-07-22,Blob Storage,359
+2024-07-22,SQL Database,398
+2024-07-22,Functions,695
+2024-07-22,Monitor,715
+2024-07-23,Virtual Machines,634
+2024-07-23,Blob Storage,412
+2024-07-23,SQL Database,196
+2024-07-23,Functions,465
+2024-07-23,Monitor,681
+2024-07-24,Virtual Machines,516
+2024-07-24,Blob Storage,594
+2024-07-24,SQL Database,485
+2024-07-24,Functions,467
+2024-07-24,Monitor,452
+2024-07-25,Virtual Machines,751
+2024-07-25,Blob Storage,705
+2024-07-25,SQL Database,250
+2024-07-25,Functions,632
+2024-07-25,Monitor,757
+2024-07-26,Virtual Machines,455
+2024-07-26,Blob Storage,389
+2024-07-26,SQL Database,336
+2024-07-26,Functions,501
+2024-07-26,Monitor,508
+2024-07-27,Virtual Machines,525
+2024-07-27,Blob Storage,512
+2024-07-27,SQL Database,436
+2024-07-27,Functions,750
+2024-07-27,Monitor,239
+2024-07-28,Virtual Machines,394
+2024-07-28,Blob Storage,495
+2024-07-28,SQL Database,690
+2024-07-28,Functions,522
+2024-07-28,Monitor,339
+2024-07-29,Virtual Machines,573
+2024-07-29,Blob Storage,438
+2024-07-29,SQL Database,407
+2024-07-29,Functions,539
+2024-07-29,Monitor,429
+2024-07-30,Virtual Machines,703
+2024-07-30,Blob Storage,353
+2024-07-30,SQL Database,377
+2024-07-30,Functions,1547
+2024-07-30,Monitor,402
+2024-07-31,Virtual Machines,291
+2024-07-31,Blob Storage,395
+2024-07-31,SQL Database,624
+2024-07-31,Functions,547
+2024-07-31,Monitor,418
+2024-08-01,Virtual Machines,600
+2024-08-01,Blob Storage,453
+2024-08-01,SQL Database,447
+2024-08-01,Functions,709
+2024-08-01,Monitor,761
+2024-08-02,Virtual Machines,765
+2024-08-02,Blob Storage,2104
+2024-08-02,SQL Database,444
+2024-08-02,Functions,345
+2024-08-02,Monitor,486
+2024-08-03,Virtual Machines,509
+2024-08-03,Blob Storage,509
+2024-08-03,SQL Database,741
+2024-08-03,Functions,772
+2024-08-03,Monitor,814
+2024-08-04,Virtual Machines,568
+2024-08-04,Blob Storage,715
+2024-08-04,SQL Database,507
+2024-08-04,Functions,432
+2024-08-04,Monitor,424
+2024-08-05,Virtual Machines,793
+2024-08-05,Blob Storage,573
+2024-08-05,SQL Database,322
+2024-08-05,Functions,552
+2024-08-05,Monitor,532
+2024-08-06,Virtual Machines,688
+2024-08-06,Blob Storage,457
+2024-08-06,SQL Database,1609
+2024-08-06,Functions,547
+2024-08-06,Monitor,506
+2024-08-07,Virtual Machines,464
+2024-08-07,Blob Storage,595
+2024-08-07,SQL Database,429
+2024-08-07,Functions,479
+2024-08-07,Monitor,342
+2024-08-08,Virtual Machines,512
+2024-08-08,Blob Storage,296
+2024-08-08,SQL Database,699
+2024-08-08,Functions,752
+2024-08-08,Monitor,582
+2024-08-09,Virtual Machines,331
+2024-08-09,Blob Storage,669
+2024-08-09,SQL Database,684
+2024-08-09,Functions,779
+2024-08-09,Monitor,484
+2024-08-10,Virtual Machines,388
+2024-08-10,Blob Storage,338
+2024-08-10,SQL Database,691
+2024-08-10,Functions,452
+2024-08-10,Monitor,633
+2024-08-11,Virtual Machines,693
+2024-08-11,Blob Storage,580
+2024-08-11,SQL Database,470
+2024-08-11,Functions,575
+2024-08-11,Monitor,547
+2024-08-12,Virtual Machines,531
+2024-08-12,Blob Storage,641
+2024-08-12,SQL Database,402
+2024-08-12,Functions,534
+2024-08-12,Monitor,429
+2024-08-13,Virtual Machines,323
+2024-08-13,Blob Storage,556
+2024-08-13,SQL Database,462
+2024-08-13,Functions,805
+2024-08-13,Monitor,515
+2024-08-14,Virtual Machines,401
+2024-08-14,Blob Storage,687
+2024-08-14,SQL Database,462
+2024-08-14,Functions,373
+2024-08-14,Monitor,504
+2024-08-15,Virtual Machines,270
+2024-08-15,Blob Storage,411
+2024-08-15,SQL Database,414
+2024-08-15,Functions,753
+2024-08-15,Monitor,543
+2024-08-16,Virtual Machines,479
+2024-08-16,Blob Storage,455
+2024-08-16,SQL Database,505
+2024-08-16,Functions,457
+2024-08-16,Monitor,580
+2024-08-17,Virtual Machines,617
+2024-08-17,Blob Storage,715
+2024-08-17,SQL Database,569
+2024-08-17,Functions,588
+2024-08-17,Monitor,408
+2024-08-18,Virtual Machines,708
+2024-08-18,Blob Storage,420
+2024-08-18,SQL Database,462
+2024-08-18,Functions,409
+2024-08-18,Monitor,740
+2024-08-19,Virtual Machines,596
+2024-08-19,Blob Storage,451
+2024-08-19,SQL Database,598
+2024-08-19,Functions,523
+2024-08-19,Monitor,393
+2024-08-20,Virtual Machines,413
+2024-08-20,Blob Storage,581
+2024-08-20,SQL Database,371
+2024-08-20,Functions,774
+2024-08-20,Monitor,1783
+2024-08-21,Virtual Machines,1805
+2024-08-21,Blob Storage,1460
+2024-08-21,SQL Database,364
+2024-08-21,Functions,595
+2024-08-21,Monitor,457
+2024-08-22,Virtual Machines,208
+2024-08-22,Blob Storage,570
+2024-08-22,SQL Database,794
+2024-08-22,Functions,638
+2024-08-22,Monitor,573
+2024-08-23,Virtual Machines,322
+2024-08-23,Blob Storage,402
+2024-08-23,SQL Database,1812
+2024-08-23,Functions,600
+2024-08-23,Monitor,430
+2024-08-24,Virtual Machines,493
+2024-08-24,Blob Storage,580
+2024-08-24,SQL Database,555
+2024-08-24,Functions,506
+2024-08-24,Monitor,266
+2024-08-25,Virtual Machines,775
+2024-08-25,Blob Storage,632
+2024-08-25,SQL Database,333
+2024-08-25,Functions,279
+2024-08-25,Monitor,499
+2024-08-26,Virtual Machines,579
+2024-08-26,Blob Storage,572
+2024-08-26,SQL Database,610
+2024-08-26,Functions,356
+2024-08-26,Monitor,417
+2024-08-27,Virtual Machines,785
+2024-08-27,Blob Storage,686
+2024-08-27,SQL Database,663
+2024-08-27,Functions,582
+2024-08-27,Monitor,541
+2024-08-28,Virtual Machines,571
+2024-08-28,Blob Storage,511
+2024-08-28,SQL Database,1094
+2024-08-28,Functions,615
+2024-08-28,Monitor,677
+2024-08-29,Virtual Machines,405
+2024-08-29,Blob Storage,415
+2024-08-29,SQL Database,565
+2024-08-29,Functions,691
+2024-08-29,Monitor,465
+2024-08-30,Virtual Machines,581
+2024-08-30,Blob Storage,799
+2024-08-30,SQL Database,615
+2024-08-30,Functions,555
+2024-08-30,Monitor,688
+2024-08-31,Virtual Machines,651
+2024-08-31,Blob Storage,608
+2024-08-31,SQL Database,587
+2024-08-31,Functions,383
+2024-08-31,Monitor,733
+2024-09-01,Virtual Machines,450
+2024-09-01,Blob Storage,562
+2024-09-01,SQL Database,416
+2024-09-01,Functions,633
+2024-09-01,Monitor,368
+2024-09-02,Virtual Machines,599
+2024-09-02,Blob Storage,724
+2024-09-02,SQL Database,436
+2024-09-02,Functions,344
+2024-09-02,Monitor,602
+2024-09-03,Virtual Machines,524
+2024-09-03,Blob Storage,401
+2024-09-03,SQL Database,550
+2024-09-03,Functions,667
+2024-09-03,Monitor,707
+2024-09-04,Virtual Machines,527
+2024-09-04,Blob Storage,664
+2024-09-04,SQL Database,300
+2024-09-04,Functions,316
+2024-09-04,Monitor,358
+2024-09-05,Virtual Machines,577
+2024-09-05,Blob Storage,1224
+2024-09-05,SQL Database,626
+2024-09-05,Functions,456
+2024-09-05,Monitor,531
+2024-09-06,Virtual Machines,447
+2024-09-06,Blob Storage,567
+2024-09-06,SQL Database,679
+2024-09-06,Functions,282
+2024-09-06,Monitor,466
+2024-09-07,Virtual Machines,315
+2024-09-07,Blob Storage,382
+2024-09-07,SQL Database,390
+2024-09-07,Functions,588
+2024-09-07,Monitor,594
+2024-09-08,Virtual Machines,415
+2024-09-08,Blob Storage,484
+2024-09-08,SQL Database,283
+2024-09-08,Functions,590
+2024-09-08,Monitor,366
+2024-09-09,Virtual Machines,695
+2024-09-09,Blob Storage,654
+2024-09-09,SQL Database,475
+2024-09-09,Functions,632
+2024-09-09,Monitor,276
+2024-09-10,Virtual Machines,674
+2024-09-10,Blob Storage,405
+2024-09-10,SQL Database,648
+2024-09-10,Functions,613
+2024-09-10,Monitor,353
+2024-09-11,Virtual Machines,549
+2024-09-11,Blob Storage,572
+2024-09-11,SQL Database,321
+2024-09-11,Functions,474
+2024-09-11,Monitor,500
+2024-09-12,Virtual Machines,724
+2024-09-12,Blob Storage,479
+2024-09-12,SQL Database,391
+2024-09-12,Functions,381
+2024-09-12,Monitor,523
+2024-09-13,Virtual Machines,1872
+2024-09-13,Blob Storage,511
+2024-09-13,SQL Database,707
+2024-09-13,Functions,484
+2024-09-13,Monitor,483
+2024-09-14,Virtual Machines,485
+2024-09-14,Blob Storage,650
+2024-09-14,SQL Database,810
+2024-09-14,Functions,442
+2024-09-14,Monitor,347
+2024-09-15,Virtual Machines,581
+2024-09-15,Blob Storage,330
+2024-09-15,SQL Database,631
+2024-09-15,Functions,647
+2024-09-15,Monitor,588
+2024-09-16,Virtual Machines,269
+2024-09-16,Blob Storage,775
+2024-09-16,SQL Database,554
+2024-09-16,Functions,1803
+2024-09-16,Monitor,724
+2024-09-17,Virtual Machines,520
+2024-09-17,Blob Storage,644
+2024-09-17,SQL Database,1452
+2024-09-17,Functions,440
+2024-09-17,Monitor,497
+2024-09-18,Virtual Machines,462
+2024-09-18,Blob Storage,771
+2024-09-18,SQL Database,273
+2024-09-18,Functions,627
+2024-09-18,Monitor,698
+2024-09-19,Virtual Machines,342
+2024-09-19,Blob Storage,390
+2024-09-19,SQL Database,433
+2024-09-19,Functions,557
+2024-09-19,Monitor,430
+2024-09-20,Virtual Machines,659
+2024-09-20,Blob Storage,461
+2024-09-20,SQL Database,535
+2024-09-20,Functions,406
+2024-09-20,Monitor,625
+2024-09-21,Virtual Machines,529
+2024-09-21,Blob Storage,452
+2024-09-21,SQL Database,363
+2024-09-21,Functions,718
+2024-09-21,Monitor,2133
+2024-09-22,Virtual Machines,321
+2024-09-22,Blob Storage,647
+2024-09-22,SQL Database,667
+2024-09-22,Functions,505
+2024-09-22,Monitor,674
+2024-09-23,Virtual Machines,493
+2024-09-23,Blob Storage,741
+2024-09-23,SQL Database,324
+2024-09-23,Functions,553
+2024-09-23,Monitor,794
+2024-09-24,Virtual Machines,584
+2024-09-24,Blob Storage,740
+2024-09-24,SQL Database,255
+2024-09-24,Functions,495
+2024-09-24,Monitor,357
+2024-09-25,Virtual Machines,440
+2024-09-25,Blob Storage,563
+2024-09-25,SQL Database,776
+2024-09-25,Functions,604
+2024-09-25,Monitor,278
+2024-09-26,Virtual Machines,616
+2024-09-26,Blob Storage,545
+2024-09-26,SQL Database,474
+2024-09-26,Functions,677
+2024-09-26,Monitor,1807
+2024-09-27,Virtual Machines,607
+2024-09-27,Blob Storage,631
+2024-09-27,SQL Database,277
+2024-09-27,Functions,261
+2024-09-27,Monitor,616
+2024-09-28,Virtual Machines,366
+2024-09-28,Blob Storage,479
+2024-09-28,SQL Database,653
+2024-09-28,Functions,595
+2024-09-28,Monitor,520
+2024-09-29,Virtual Machines,330
+2024-09-29,Blob Storage,606
+2024-09-29,SQL Database,712
+2024-09-29,Functions,333
+2024-09-29,Monitor,481
+2024-09-30,Virtual Machines,677
+2024-09-30,Blob Storage,612
+2024-09-30,SQL Database,420
+2024-09-30,Functions,351
+2024-09-30,Monitor,401
+2024-10-01,Virtual Machines,541
+2024-10-01,Blob Storage,667
+2024-10-01,SQL Database,615
+2024-10-01,Functions,415
+2024-10-01,Monitor,713
+2024-10-02,Virtual Machines,351
+2024-10-02,Blob Storage,1430
+2024-10-02,SQL Database,387
+2024-10-02,Functions,367
+2024-10-02,Monitor,603
+2024-10-03,Virtual Machines,359
+2024-10-03,Blob Storage,488
+2024-10-03,SQL Database,589
+2024-10-03,Functions,663
+2024-10-03,Monitor,318
+2024-10-04,Virtual Machines,885
+2024-10-04,Blob Storage,322
+2024-10-04,SQL Database,718
+2024-10-04,Functions,370
+2024-10-04,Monitor,626
+2024-10-05,Virtual Machines,424
+2024-10-05,Blob Storage,555
+2024-10-05,SQL Database,529
+2024-10-05,Functions,406
+2024-10-05,Monitor,578
+2024-10-06,Virtual Machines,376
+2024-10-06,Blob Storage,453
+2024-10-06,SQL Database,1845
+2024-10-06,Functions,523
+2024-10-06,Monitor,295
+2024-10-07,Virtual Machines,621
+2024-10-07,Blob Storage,441
+2024-10-07,SQL Database,324
+2024-10-07,Functions,382
+2024-10-07,Monitor,632
+2024-10-08,Virtual Machines,757
+2024-10-08,Blob Storage,515
+2024-10-08,SQL Database,568
+2024-10-08,Functions,806
+2024-10-08,Monitor,218
+2024-10-09,Virtual Machines,626
+2024-10-09,Blob Storage,718
+2024-10-09,SQL Database,423
+2024-10-09,Functions,2076
+2024-10-09,Monitor,397
+2024-10-10,Virtual Machines,581
+2024-10-10,Blob Storage,645
+2024-10-10,SQL Database,604
+2024-10-10,Functions,636
+2024-10-10,Monitor,490
+2024-10-11,Virtual Machines,591
+2024-10-11,Blob Storage,423
+2024-10-11,SQL Database,429
+2024-10-11,Functions,737
+2024-10-11,Monitor,559
+2024-10-12,Virtual Machines,677
+2024-10-12,Blob Storage,673
+2024-10-12,SQL Database,518
+2024-10-12,Functions,531
+2024-10-12,Monitor,380
+2024-10-13,Virtual Machines,577
+2024-10-13,Blob Storage,760
+2024-10-13,SQL Database,620
+2024-10-13,Functions,753
+2024-10-13,Monitor,533
+2024-10-14,Virtual Machines,637
+2024-10-14,Blob Storage,404
+2024-10-14,SQL Database,433
+2024-10-14,Functions,587
+2024-10-14,Monitor,517
+2024-10-15,Virtual Machines,682
+2024-10-15,Blob Storage,552
+2024-10-15,SQL Database,555
+2024-10-15,Functions,440
+2024-10-15,Monitor,1095
+2024-10-16,Virtual Machines,705
+2024-10-16,Blob Storage,1491
+2024-10-16,SQL Database,414
+2024-10-16,Functions,349
+2024-10-16,Monitor,269
+2024-10-17,Virtual Machines,388
+2024-10-17,Blob Storage,427
+2024-10-17,SQL Database,417
+2024-10-17,Functions,506
+2024-10-17,Monitor,462
+2024-10-18,Virtual Machines,500
+2024-10-18,Blob Storage,464
+2024-10-18,SQL Database,389
+2024-10-18,Functions,539
+2024-10-18,Monitor,371
+2024-10-19,Virtual Machines,604
+2024-10-19,Blob Storage,580
+2024-10-19,SQL Database,657
+2024-10-19,Functions,784
+2024-10-19,Monitor,587
+2024-10-20,Virtual Machines,616
+2024-10-20,Blob Storage,462
+2024-10-20,SQL Database,1906
+2024-10-20,Functions,628
+2024-10-20,Monitor,316
+2024-10-21,Virtual Machines,1436
+2024-10-21,Blob Storage,668
+2024-10-21,SQL Database,678
+2024-10-21,Functions,412
+2024-10-21,Monitor,493
+2024-10-22,Virtual Machines,302
+2024-10-22,Blob Storage,613
+2024-10-22,SQL Database,587
+2024-10-22,Functions,736
+2024-10-22,Monitor,341
+2024-10-23,Virtual Machines,382
+2024-10-23,Blob Storage,710
+2024-10-23,SQL Database,557
+2024-10-23,Functions,490
+2024-10-23,Monitor,376
+2024-10-24,Virtual Machines,470
+2024-10-24,Blob Storage,619
+2024-10-24,SQL Database,579
+2024-10-24,Functions,500
+2024-10-24,Monitor,452
+2024-10-25,Virtual Machines,597
+2024-10-25,Blob Storage,454
+2024-10-25,SQL Database,233
+2024-10-25,Functions,493
+2024-10-25,Monitor,466
+2024-10-26,Virtual Machines,647
+2024-10-26,Blob Storage,509
+2024-10-26,SQL Database,461
+2024-10-26,Functions,716
+2024-10-26,Monitor,428
+2024-10-27,Virtual Machines,736
+2024-10-27,Blob Storage,348
+2024-10-27,SQL Database,382
+2024-10-27,Functions,509
+2024-10-27,Monitor,589
+2024-10-28,Virtual Machines,383
+2024-10-28,Blob Storage,766
+2024-10-28,SQL Database,456
+2024-10-28,Functions,539
+2024-10-28,Monitor,1220
+2024-10-29,Virtual Machines,489
+2024-10-29,Blob Storage,411
+2024-10-29,SQL Database,466
+2024-10-29,Functions,656
+2024-10-29,Monitor,457
+2024-10-30,Virtual Machines,540
+2024-10-30,Blob Storage,434
+2024-10-30,SQL Database,438
+2024-10-30,Functions,349
+2024-10-30,Monitor,329
+2024-10-31,Virtual Machines,507
+2024-10-31,Blob Storage,529
+2024-10-31,SQL Database,604
+2024-10-31,Functions,408
+2024-10-31,Monitor,1240
+2024-11-01,Virtual Machines,642
+2024-11-01,Blob Storage,493
+2024-11-01,SQL Database,344
+2024-11-01,Functions,474
+2024-11-01,Monitor,813
+2024-11-02,Virtual Machines,327
+2024-11-02,Blob Storage,692
+2024-11-02,SQL Database,646
+2024-11-02,Functions,572
+2024-11-02,Monitor,486
+2024-11-03,Virtual Machines,322
+2024-11-03,Blob Storage,455
+2024-11-03,SQL Database,487
+2024-11-03,Functions,516
+2024-11-03,Monitor,768
+2024-11-04,Virtual Machines,719
+2024-11-04,Blob Storage,406
+2024-11-04,SQL Database,429
+2024-11-04,Functions,483
+2024-11-04,Monitor,381
+2024-11-05,Virtual Machines,506
+2024-11-05,Blob Storage,500
+2024-11-05,SQL Database,374
+2024-11-05,Functions,438
+2024-11-05,Monitor,1489
+2024-11-06,Virtual Machines,606
+2024-11-06,Blob Storage,418
+2024-11-06,SQL Database,778
+2024-11-06,Functions,688
+2024-11-06,Monitor,496
+2024-11-07,Virtual Machines,594
+2024-11-07,Blob Storage,519
+2024-11-07,SQL Database,368
+2024-11-07,Functions,587
+2024-11-07,Monitor,695
+2024-11-08,Virtual Machines,703
+2024-11-08,Blob Storage,474
+2024-11-08,SQL Database,1146
+2024-11-08,Functions,804
+2024-11-08,Monitor,349
+2024-11-09,Virtual Machines,565
+2024-11-09,Blob Storage,358
+2024-11-09,SQL Database,517
+2024-11-09,Functions,594
+2024-11-09,Monitor,512
+2024-11-10,Virtual Machines,588
+2024-11-10,Blob Storage,610
+2024-11-10,SQL Database,334
+2024-11-10,Functions,353
+2024-11-10,Monitor,510
+2024-11-11,Virtual Machines,1387
+2024-11-11,Blob Storage,1353
+2024-11-11,SQL Database,407
+2024-11-11,Functions,408
+2024-11-11,Monitor,425
+2024-11-12,Virtual Machines,461
+2024-11-12,Blob Storage,558
+2024-11-12,SQL Database,212
+2024-11-12,Functions,578
+2024-11-12,Monitor,609
+2024-11-13,Virtual Machines,540
+2024-11-13,Blob Storage,454
+2024-11-13,SQL Database,453
+2024-11-13,Functions,452
+2024-11-13,Monitor,503
+2024-11-14,Virtual Machines,200
+2024-11-14,Blob Storage,602
+2024-11-14,SQL Database,585
+2024-11-14,Functions,375
+2024-11-14,Monitor,697
+2024-11-15,Virtual Machines,1988
+2024-11-15,Blob Storage,406
+2024-11-15,SQL Database,436
+2024-11-15,Functions,364
+2024-11-15,Monitor,549
+2024-11-16,Virtual Machines,447
+2024-11-16,Blob Storage,537
+2024-11-16,SQL Database,562
+2024-11-16,Functions,427
+2024-11-16,Monitor,772
+2024-11-17,Virtual Machines,1294
+2024-11-17,Blob Storage,619
+2024-11-17,SQL Database,423
+2024-11-17,Functions,446
+2024-11-17,Monitor,510
+2024-11-18,Virtual Machines,604
+2024-11-18,Blob Storage,573
+2024-11-18,SQL Database,243
+2024-11-18,Functions,420
+2024-11-18,Monitor,795
+2024-11-19,Virtual Machines,541
+2024-11-19,Blob Storage,554
+2024-11-19,SQL Database,698
+2024-11-19,Functions,493
+2024-11-19,Monitor,429
+2024-11-20,Virtual Machines,559
+2024-11-20,Blob Storage,388
+2024-11-20,SQL Database,566
+2024-11-20,Functions,607
+2024-11-20,Monitor,414
+2024-11-21,Virtual Machines,409
+2024-11-21,Blob Storage,292
+2024-11-21,SQL Database,437
+2024-11-21,Functions,496
+2024-11-21,Monitor,272
+2024-11-22,Virtual Machines,343
+2024-11-22,Blob Storage,351
+2024-11-22,SQL Database,697
+2024-11-22,Functions,570
+2024-11-22,Monitor,379
+2024-11-23,Virtual Machines,648
+2024-11-23,Blob Storage,512
+2024-11-23,SQL Database,500
+2024-11-23,Functions,429
+2024-11-23,Monitor,484
+2024-11-24,Virtual Machines,492
+2024-11-24,Blob Storage,271
+2024-11-24,SQL Database,654
+2024-11-24,Functions,332
+2024-11-24,Monitor,275
+2024-11-25,Virtual Machines,637
+2024-11-25,Blob Storage,438
+2024-11-25,SQL Database,411
+2024-11-25,Functions,314
+2024-11-25,Monitor,681
+2024-11-26,Virtual Machines,434
+2024-11-26,Blob Storage,622
+2024-11-26,SQL Database,704
+2024-11-26,Functions,735
+2024-11-26,Monitor,559
+2024-11-27,Virtual Machines,449
+2024-11-27,Blob Storage,586
+2024-11-27,SQL Database,549
+2024-11-27,Functions,577
+2024-11-27,Monitor,619
+2024-11-28,Virtual Machines,322
+2024-11-28,Blob Storage,473
+2024-11-28,SQL Database,439
+2024-11-28,Functions,769
+2024-11-28,Monitor,365
+2024-11-29,Virtual Machines,751
+2024-11-29,Blob Storage,765
+2024-11-29,SQL Database,463
+2024-11-29,Functions,687
+2024-11-29,Monitor,430
+2024-11-30,Virtual Machines,383
+2024-11-30,Blob Storage,623
+2024-11-30,SQL Database,626
+2024-11-30,Functions,427
+2024-11-30,Monitor,449
+2024-12-01,Virtual Machines,418
+2024-12-01,Blob Storage,1180
+2024-12-01,SQL Database,488
+2024-12-01,Functions,460
+2024-12-01,Monitor,472
+2024-12-02,Virtual Machines,228
+2024-12-02,Blob Storage,752
+2024-12-02,SQL Database,625
+2024-12-02,Functions,369
+2024-12-02,Monitor,518
+2024-12-03,Virtual Machines,403
+2024-12-03,Blob Storage,783
+2024-12-03,SQL Database,366
+2024-12-03,Functions,380
+2024-12-03,Monitor,676
+2024-12-04,Virtual Machines,625
+2024-12-04,Blob Storage,656
+2024-12-04,SQL Database,540
+2024-12-04,Functions,644
+2024-12-04,Monitor,462
+2024-12-05,Virtual Machines,312
+2024-12-05,Blob Storage,550
+2024-12-05,SQL Database,346
+2024-12-05,Functions,383
+2024-12-05,Monitor,420
+2024-12-06,Virtual Machines,436
+2024-12-06,Blob Storage,495
+2024-12-06,SQL Database,467
+2024-12-06,Functions,689
+2024-12-06,Monitor,717
+2024-12-07,Virtual Machines,1668
+2024-12-07,Blob Storage,1169
+2024-12-07,SQL Database,529
+2024-12-07,Functions,679
+2024-12-07,Monitor,600
+2024-12-08,Virtual Machines,764
+2024-12-08,Blob Storage,649
+2024-12-08,SQL Database,732
+2024-12-08,Functions,331
+2024-12-08,Monitor,535
+2024-12-09,Virtual Machines,531
+2024-12-09,Blob Storage,486
+2024-12-09,SQL Database,716
+2024-12-09,Functions,819
+2024-12-09,Monitor,374
+2024-12-10,Virtual Machines,378
+2024-12-10,Blob Storage,434
+2024-12-10,SQL Database,1068
+2024-12-10,Functions,661
+2024-12-10,Monitor,531
+2024-12-11,Virtual Machines,617
+2024-12-11,Blob Storage,627
+2024-12-11,SQL Database,573
+2024-12-11,Functions,491
+2024-12-11,Monitor,750
+2024-12-12,Virtual Machines,416
+2024-12-12,Blob Storage,429
+2024-12-12,SQL Database,552
+2024-12-12,Functions,557
+2024-12-12,Monitor,585
+2024-12-13,Virtual Machines,251
+2024-12-13,Blob Storage,350
+2024-12-13,SQL Database,1429
+2024-12-13,Functions,363
+2024-12-13,Monitor,520
+2024-12-14,Virtual Machines,535
+2024-12-14,Blob Storage,457
+2024-12-14,SQL Database,708
+2024-12-14,Functions,412
+2024-12-14,Monitor,630
+2024-12-15,Virtual Machines,594
+2024-12-15,Blob Storage,575
+2024-12-15,SQL Database,344
+2024-12-15,Functions,683
+2024-12-15,Monitor,455
+2024-12-16,Virtual Machines,331
+2024-12-16,Blob Storage,233
+2024-12-16,SQL Database,434
+2024-12-16,Functions,503
+2024-12-16,Monitor,434
+2024-12-17,Virtual Machines,383
+2024-12-17,Blob Storage,695
+2024-12-17,SQL Database,488
+2024-12-17,Functions,345
+2024-12-17,Monitor,615
+2024-12-18,Virtual Machines,724
+2024-12-18,Blob Storage,571
+2024-12-18,SQL Database,735
+2024-12-18,Functions,393
+2024-12-18,Monitor,389
+2024-12-19,Virtual Machines,594
+2024-12-19,Blob Storage,306
+2024-12-19,SQL Database,523
+2024-12-19,Functions,379
+2024-12-19,Monitor,435
+2024-12-20,Virtual Machines,422
+2024-12-20,Blob Storage,451
+2024-12-20,SQL Database,434
+2024-12-20,Functions,420
+2024-12-20,Monitor,405
+2024-12-21,Virtual Machines,617
+2024-12-21,Blob Storage,624
+2024-12-21,SQL Database,714
+2024-12-21,Functions,532
+2024-12-21,Monitor,532
+2024-12-22,Virtual Machines,633
+2024-12-22,Blob Storage,542
+2024-12-22,SQL Database,595
+2024-12-22,Functions,628
+2024-12-22,Monitor,277
+2024-12-23,Virtual Machines,552
+2024-12-23,Blob Storage,506
+2024-12-23,SQL Database,321
+2024-12-23,Functions,603
+2024-12-23,Monitor,675
+2024-12-24,Virtual Machines,483
+2024-12-24,Blob Storage,461
+2024-12-24,SQL Database,332
+2024-12-24,Functions,553
+2024-12-24,Monitor,614
+2024-12-25,Virtual Machines,501
+2024-12-25,Blob Storage,384
+2024-12-25,SQL Database,518
+2024-12-25,Functions,629
+2024-12-25,Monitor,513
+2024-12-26,Virtual Machines,569
+2024-12-26,Blob Storage,1728
+2024-12-26,SQL Database,364
+2024-12-26,Functions,515
+2024-12-26,Monitor,649
+2024-12-27,Virtual Machines,367
+2024-12-27,Blob Storage,493
+2024-12-27,SQL Database,509
+2024-12-27,Functions,572
+2024-12-27,Monitor,422
+2024-12-28,Virtual Machines,484
+2024-12-28,Blob Storage,548
+2024-12-28,SQL Database,441
+2024-12-28,Functions,560
+2024-12-28,Monitor,533
+2024-12-29,Virtual Machines,624
+2024-12-29,Blob Storage,637
+2024-12-29,SQL Database,571
+2024-12-29,Functions,567
+2024-12-29,Monitor,349
+2024-12-30,Virtual Machines,328
+2024-12-30,Blob Storage,403
+2024-12-30,SQL Database,834
+2024-12-30,Functions,358
+2024-12-30,Monitor,672
+2024-12-31,Virtual Machines,336
+2024-12-31,Blob Storage,387
+2024-12-31,SQL Database,473
+2024-12-31,Functions,227
+2024-12-31,Monitor,369

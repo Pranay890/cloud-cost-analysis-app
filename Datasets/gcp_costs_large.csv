@@ -1,0 +1,5481 @@
+date,service_name,cost
+2022-01-01,Compute Engine,446
+2022-01-01,Cloud Storage,332
+2022-01-01,BigQuery,380
+2022-01-01,Cloud Functions,443
+2022-01-01,Operations,487
+2022-01-02,Compute Engine,301
+2022-01-02,Cloud Storage,387
+2022-01-02,BigQuery,381
+2022-01-02,Cloud Functions,514
+2022-01-02,Operations,296
+2022-01-03,Compute Engine,128
+2022-01-03,Cloud Storage,234
+2022-01-03,BigQuery,511
+2022-01-03,Cloud Functions,486
+2022-01-03,Operations,421
+2022-01-04,Compute Engine,320
+2022-01-04,Cloud Storage,539
+2022-01-04,BigQuery,416
+2022-01-04,Cloud Functions,309
+2022-01-04,Operations,499
+2022-01-05,Compute Engine,552
+2022-01-05,Cloud Storage,357
+2022-01-05,BigQuery,414
+2022-01-05,Cloud Functions,451
+2022-01-05,Operations,195
+2022-01-06,Compute Engine,213
+2022-01-06,Cloud Storage,501
+2022-01-06,BigQuery,259
+2022-01-06,Cloud Functions,309
+2022-01-06,Operations,254
+2022-01-07,Compute Engine,428
+2022-01-07,Cloud Storage,522
+2022-01-07,BigQuery,408
+2022-01-07,Cloud Functions,481
+2022-01-07,Operations,258
+2022-01-08,Compute Engine,81
+2022-01-08,Cloud Storage,566
+2022-01-08,BigQuery,447
+2022-01-08,Cloud Functions,370
+2022-01-08,Operations,539
+2022-01-09,Compute Engine,383
+2022-01-09,Cloud Storage,186
+2022-01-09,BigQuery,406
+2022-01-09,Cloud Functions,400
+2022-01-09,Operations,402
+2022-01-10,Compute Engine,450
+2022-01-10,Cloud Storage,349
+2022-01-10,BigQuery,228
+2022-01-10,Cloud Functions,237
+2022-01-10,Operations,368
+2022-01-11,Compute Engine,392
+2022-01-11,Cloud Storage,226
+2022-01-11,BigQuery,329
+2022-01-11,Cloud Functions,562
+2022-01-11,Operations,375
+2022-01-12,Compute Engine,435
+2022-01-12,Cloud Storage,375
+2022-01-12,BigQuery,298
+2022-01-12,Cloud Functions,382
+2022-01-12,Operations,955
+2022-01-13,Compute Engine,1249
+2022-01-13,Cloud Storage,1625
+2022-01-13,BigQuery,191
+2022-01-13,Cloud Functions,262
+2022-01-13,Operations,281
+2022-01-14,Compute Engine,178
+2022-01-14,Cloud Storage,194
+2022-01-14,BigQuery,251
+2022-01-14,Cloud Functions,140
+2022-01-14,Operations,510
+2022-01-15,Compute Engine,153
+2022-01-15,Cloud Storage,469
+2022-01-15,BigQuery,491
+2022-01-15,Cloud Functions,243
+2022-01-15,Operations,84
+2022-01-16,Compute Engine,133
+2022-01-16,Cloud Storage,383
+2022-01-16,BigQuery,499
+2022-01-16,Cloud Functions,356
+2022-01-16,Operations,1512
+2022-01-17,Compute Engine,177
+2022-01-17,Cloud Storage,228
+2022-01-17,BigQuery,418
+2022-01-17,Cloud Functions,427
+2022-01-17,Operations,185
+2022-01-18,Compute Engine,207
+2022-01-18,Cloud Storage,134
+2022-01-18,BigQuery,438
+2022-01-18,Cloud Functions,1488
+2022-01-18,Operations,383
+2022-01-19,Compute Engine,195
+2022-01-19,Cloud Storage,288
+2022-01-19,BigQuery,339
+2022-01-19,Cloud Functions,219
+2022-01-19,Operations,451
+2022-01-20,Compute Engine,389
+2022-01-20,Cloud Storage,143
+2022-01-20,BigQuery,423
+2022-01-20,Cloud Functions,100
+2022-01-20,Operations,423
+2022-01-21,Compute Engine,509
+2022-01-21,Cloud Storage,402
+2022-01-21,BigQuery,448
+2022-01-21,Cloud Functions,502
+2022-01-21,Operations,452
+2022-01-22,Compute Engine,445
+2022-01-22,Cloud Storage,104
+2022-01-22,BigQuery,392
+2022-01-22,Cloud Functions,411
+2022-01-22,Operations,347
+2022-01-23,Compute Engine,1585
+2022-01-23,Cloud Storage,256
+2022-01-23,BigQuery,300
+2022-01-23,Cloud Functions,512
+2022-01-23,Operations,377
+2022-01-24,Compute Engine,299
+2022-01-24,Cloud Storage,115
+2022-01-24,BigQuery,542
+2022-01-24,Cloud Functions,513
+2022-01-24,Operations,566
+2022-01-25,Compute Engine,501
+2022-01-25,Cloud Storage,177
+2022-01-25,BigQuery,270
+2022-01-25,Cloud Functions,138
+2022-01-25,Operations,217
+2022-01-26,Compute Engine,197
+2022-01-26,Cloud Storage,265
+2022-01-26,BigQuery,154
+2022-01-26,Cloud Functions,383
+2022-01-26,Operations,534
+2022-01-27,Compute Engine,424
+2022-01-27,Cloud Storage,198
+2022-01-27,BigQuery,272
+2022-01-27,Cloud Functions,176
+2022-01-27,Operations,411
+2022-01-28,Compute Engine,1527
+2022-01-28,Cloud Storage,355
+2022-01-28,BigQuery,425
+2022-01-28,Cloud Functions,335
+2022-01-28,Operations,284
+2022-01-29,Compute Engine,171
+2022-01-29,Cloud Storage,283
+2022-01-29,BigQuery,237
+2022-01-29,Cloud Functions,1058
+2022-01-29,Operations,469
+2022-01-30,Compute Engine,275
+2022-01-30,Cloud Storage,115
+2022-01-30,BigQuery,439
+2022-01-30,Cloud Functions,533
+2022-01-30,Operations,225
+2022-01-31,Compute Engine,300
+2022-01-31,Cloud Storage,319
+2022-01-31,BigQuery,742
+2022-01-31,Cloud Functions,152
+2022-01-31,Operations,258
+2022-02-01,Compute Engine,1654
+2022-02-01,Cloud Storage,322
+2022-02-01,BigQuery,199
+2022-02-01,Cloud Functions,262
+2022-02-01,Operations,435
+2022-02-02,Compute Engine,356
+2022-02-02,Cloud Storage,158
+2022-02-02,BigQuery,338
+2022-02-02,Cloud Functions,84
+2022-02-02,Operations,524
+2022-02-03,Compute Engine,193
+2022-02-03,Cloud Storage,166
+2022-02-03,BigQuery,421
+2022-02-03,Cloud Functions,243
+2022-02-03,Operations,515
+2022-02-04,Compute Engine,377
+2022-02-04,Cloud Storage,323
+2022-02-04,BigQuery,440
+2022-02-04,Cloud Functions,482
+2022-02-04,Operations,397
+2022-02-05,Compute Engine,504
+2022-02-05,Cloud Storage,413
+2022-02-05,BigQuery,420
+2022-02-05,Cloud Functions,200
+2022-02-05,Operations,533
+2022-02-06,Compute Engine,356
+2022-02-06,Cloud Storage,416
+2022-02-06,BigQuery,433
+2022-02-06,Cloud Functions,585
+2022-02-06,Operations,154
+2022-02-07,Compute Engine,149
+2022-02-07,Cloud Storage,164
+2022-02-07,BigQuery,394
+2022-02-07,Cloud Functions,120
+2022-02-07,Operations,490
+2022-02-08,Compute Engine,231
+2022-02-08,Cloud Storage,163
+2022-02-08,BigQuery,281
+2022-02-08,Cloud Functions,520
+2022-02-08,Operations,254
+2022-02-09,Compute Engine,402
+2022-02-09,Cloud Storage,335
+2022-02-09,BigQuery,417
+2022-02-09,Cloud Functions,389
+2022-02-09,Operations,189
+2022-02-10,Compute Engine,163
+2022-02-10,Cloud Storage,361
+2022-02-10,BigQuery,96
+2022-02-10,Cloud Functions,377
+2022-02-10,Operations,323
+2022-02-11,Compute Engine,326
+2022-02-11,Cloud Storage,333
+2022-02-11,BigQuery,1464
+2022-02-11,Cloud Functions,284
+2022-02-11,Operations,538
+2022-02-12,Compute Engine,229
+2022-02-12,Cloud Storage,190
+2022-02-12,BigQuery,232
+2022-02-12,Cloud Functions,422
+2022-02-12,Operations,179
+2022-02-13,Compute Engine,815
+2022-02-13,Cloud Storage,359
+2022-02-13,BigQuery,381
+2022-02-13,Cloud Functions,97
+2022-02-13,Operations,177
+2022-02-14,Compute Engine,457
+2022-02-14,Cloud Storage,160
+2022-02-14,BigQuery,95
+2022-02-14,Cloud Functions,426
+2022-02-14,Operations,400
+2022-02-15,Compute Engine,383
+2022-02-15,Cloud Storage,310
+2022-02-15,BigQuery,146
+2022-02-15,Cloud Functions,1710
+2022-02-15,Operations,490
+2022-02-16,Compute Engine,295
+2022-02-16,Cloud Storage,508
+2022-02-16,BigQuery,405
+2022-02-16,Cloud Functions,231
+2022-02-16,Operations,201
+2022-02-17,Compute Engine,376
+2022-02-17,Cloud Storage,423
+2022-02-17,BigQuery,437
+2022-02-17,Cloud Functions,152
+2022-02-17,Operations,156
+2022-02-18,Compute Engine,201
+2022-02-18,Cloud Storage,137
+2022-02-18,BigQuery,346
+2022-02-18,Cloud Functions,345
+2022-02-18,Operations,239
+2022-02-19,Compute Engine,431
+2022-02-19,Cloud Storage,225
+2022-02-19,BigQuery,427
+2022-02-19,Cloud Functions,385
+2022-02-19,Operations,329
+2022-02-20,Compute Engine,286
+2022-02-20,Cloud Storage,416
+2022-02-20,BigQuery,336
+2022-02-20,Cloud Functions,364
+2022-02-20,Operations,264
+2022-02-21,Compute Engine,393
+2022-02-21,Cloud Storage,220
+2022-02-21,BigQuery,316
+2022-02-21,Cloud Functions,472
+2022-02-21,Operations,282
+2022-02-22,Compute Engine,410
+2022-02-22,Cloud Storage,266
+2022-02-22,BigQuery,1367
+2022-02-22,Cloud Functions,324
+2022-02-22,Operations,412
+2022-02-23,Compute Engine,297
+2022-02-23,Cloud Storage,466
+2022-02-23,BigQuery,814
+2022-02-23,Cloud Functions,426
+2022-02-23,Operations,350
+2022-02-24,Compute Engine,327
+2022-02-24,Cloud Storage,347
+2022-02-24,BigQuery,372
+2022-02-24,Cloud Functions,184
+2022-02-24,Operations,293
+2022-02-25,Compute Engine,249
+2022-02-25,Cloud Storage,305
+2022-02-25,BigQuery,259
+2022-02-25,Cloud Functions,268
+2022-02-25,Operations,246
+2022-02-26,Compute Engine,358
+2022-02-26,Cloud Storage,435
+2022-02-26,BigQuery,1472
+2022-02-26,Cloud Functions,333
+2022-02-26,Operations,543
+2022-02-27,Compute Engine,216
+2022-02-27,Cloud Storage,261
+2022-02-27,BigQuery,236
+2022-02-27,Cloud Functions,286
+2022-02-27,Operations,538
+2022-02-28,Compute Engine,417
+2022-02-28,Cloud Storage,120
+2022-02-28,BigQuery,482
+2022-02-28,Cloud Functions,178
+2022-02-28,Operations,359
+2022-03-01,Compute Engine,444
+2022-03-01,Cloud Storage,489
+2022-03-01,BigQuery,305
+2022-03-01,Cloud Functions,158
+2022-03-01,Operations,469
+2022-03-02,Compute Engine,258
+2022-03-02,Cloud Storage,1000
+2022-03-02,BigQuery,242
+2022-03-02,Cloud Functions,220
+2022-03-02,Operations,412
+2022-03-03,Compute Engine,141
+2022-03-03,Cloud Storage,320
+2022-03-03,BigQuery,512
+2022-03-03,Cloud Functions,1218
+2022-03-03,Operations,207
+2022-03-04,Compute Engine,186
+2022-03-04,Cloud Storage,273
+2022-03-04,BigQuery,386
+2022-03-04,Cloud Functions,336
+2022-03-04,Operations,408
+2022-03-05,Compute Engine,425
+2022-03-05,Cloud Storage,179
+2022-03-05,BigQuery,441
+2022-03-05,Cloud Functions,227
+2022-03-05,Operations,203
+2022-03-06,Compute Engine,137
+2022-03-06,Cloud Storage,452
+2022-03-06,BigQuery,488
+2022-03-06,Cloud Functions,126
+2022-03-06,Operations,273
+2022-03-07,Compute Engine,1071
+2022-03-07,Cloud Storage,262
+2022-03-07,BigQuery,189
+2022-03-07,Cloud Functions,414
+2022-03-07,Operations,432
+2022-03-08,Compute Engine,198
+2022-03-08,Cloud Storage,141
+2022-03-08,BigQuery,396
+2022-03-08,Cloud Functions,298
+2022-03-08,Operations,168
+2022-03-09,Compute Engine,171
+2022-03-09,Cloud Storage,413
+2022-03-09,BigQuery,166
+2022-03-09,Cloud Functions,401
+2022-03-09,Operations,254
+2022-03-10,Compute Engine,338
+2022-03-10,Cloud Storage,333
+2022-03-10,BigQuery,269
+2022-03-10,Cloud Functions,434
+2022-03-10,Operations,535
+2022-03-11,Compute Engine,255
+2022-03-11,Cloud Storage,487
+2022-03-11,BigQuery,427
+2022-03-11,Cloud Functions,228
+2022-03-11,Operations,414
+2022-03-12,Compute Engine,184
+2022-03-12,Cloud Storage,216
+2022-03-12,BigQuery,348
+2022-03-12,Cloud Functions,418
+2022-03-12,Operations,254
+2022-03-13,Compute Engine,307
+2022-03-13,Cloud Storage,131
+2022-03-13,BigQuery,368
+2022-03-13,Cloud Functions,433
+2022-03-13,Operations,136
+2022-03-14,Compute Engine,392
+2022-03-14,Cloud Storage,419
+2022-03-14,BigQuery,1058
+2022-03-14,Cloud Functions,392
+2022-03-14,Operations,567
+2022-03-15,Compute Engine,255
+2022-03-15,Cloud Storage,297
+2022-03-15,BigQuery,215
+2022-03-15,Cloud Functions,347
+2022-03-15,Operations,199
+2022-03-16,Compute Engine,461
+2022-03-16,Cloud Storage,1226
+2022-03-16,BigQuery,491
+2022-03-16,Cloud Functions,468
+2022-03-16,Operations,385
+2022-03-17,Compute Engine,357
+2022-03-17,Cloud Storage,312
+2022-03-17,BigQuery,377
+2022-03-17,Cloud Functions,385
+2022-03-17,Operations,216
+2022-03-18,Compute Engine,581
+2022-03-18,Cloud Storage,198
+2022-03-18,BigQuery,246
+2022-03-18,Cloud Functions,225
+2022-03-18,Operations,220
+2022-03-19,Compute Engine,178
+2022-03-19,Cloud Storage,241
+2022-03-19,BigQuery,414
+2022-03-19,Cloud Functions,220
+2022-03-19,Operations,505
+2022-03-20,Compute Engine,411
+2022-03-20,Cloud Storage,266
+2022-03-20,BigQuery,176
+2022-03-20,Cloud Functions,1143
+2022-03-20,Operations,235
+2022-03-21,Compute Engine,380
+2022-03-21,Cloud Storage,142
+2022-03-21,BigQuery,146
+2022-03-21,Cloud Functions,297
+2022-03-21,Operations,374
+2022-03-22,Compute Engine,513
+2022-03-22,Cloud Storage,227
+2022-03-22,BigQuery,428
+2022-03-22,Cloud Functions,170
+2022-03-22,Operations,566
+2022-03-23,Compute Engine,454
+2022-03-23,Cloud Storage,369
+2022-03-23,BigQuery,1295
+2022-03-23,Cloud Functions,198
+2022-03-23,Operations,131
+2022-03-24,Compute Engine,476
+2022-03-24,Cloud Storage,281
+2022-03-24,BigQuery,416
+2022-03-24,Cloud Functions,512
+2022-03-24,Operations,500
+2022-03-25,Compute Engine,179
+2022-03-25,Cloud Storage,380
+2022-03-25,BigQuery,189
+2022-03-25,Cloud Functions,454
+2022-03-25,Operations,357
+2022-03-26,Compute Engine,514
+2022-03-26,Cloud Storage,1044
+2022-03-26,BigQuery,458
+2022-03-26,Cloud Functions,470
+2022-03-26,Operations,304
+2022-03-27,Compute Engine,151
+2022-03-27,Cloud Storage,153
+2022-03-27,BigQuery,186
+2022-03-27,Cloud Functions,570
+2022-03-27,Operations,258
+2022-03-28,Compute Engine,397
+2022-03-28,Cloud Storage,459
+2022-03-28,BigQuery,179
+2022-03-28,Cloud Functions,279
+2022-03-28,Operations,175
+2022-03-29,Compute Engine,522
+2022-03-29,Cloud Storage,212
+2022-03-29,BigQuery,437
+2022-03-29,Cloud Functions,118
+2022-03-29,Operations,392
+2022-03-30,Compute Engine,137
+2022-03-30,Cloud Storage,541
+2022-03-30,BigQuery,469
+2022-03-30,Cloud Functions,267
+2022-03-30,Operations,327
+2022-03-31,Compute Engine,280
+2022-03-31,Cloud Storage,454
+2022-03-31,BigQuery,162
+2022-03-31,Cloud Functions,344
+2022-03-31,Operations,337
+2022-04-01,Compute Engine,351
+2022-04-01,Cloud Storage,277
+2022-04-01,BigQuery,168
+2022-04-01,Cloud Functions,231
+2022-04-01,Operations,455
+2022-04-02,Compute Engine,221
+2022-04-02,Cloud Storage,214
+2022-04-02,BigQuery,248
+2022-04-02,Cloud Functions,268
+2022-04-02,Operations,501
+2022-04-03,Compute Engine,205
+2022-04-03,Cloud Storage,366
+2022-04-03,BigQuery,387
+2022-04-03,Cloud Functions,421
+2022-04-03,Operations,226
+2022-04-04,Compute Engine,334
+2022-04-04,Cloud Storage,130
+2022-04-04,BigQuery,309
+2022-04-04,Cloud Functions,277
+2022-04-04,Operations,207
+2022-04-05,Compute Engine,526
+2022-04-05,Cloud Storage,433
+2022-04-05,BigQuery,210
+2022-04-05,Cloud Functions,378
+2022-04-05,Operations,345
+2022-04-06,Compute Engine,261
+2022-04-06,Cloud Storage,300
+2022-04-06,BigQuery,66
+2022-04-06,Cloud Functions,217
+2022-04-06,Operations,321
+2022-04-07,Compute Engine,111
+2022-04-07,Cloud Storage,316
+2022-04-07,BigQuery,210
+2022-04-07,Cloud Functions,456
+2022-04-07,Operations,423
+2022-04-08,Compute Engine,246
+2022-04-08,Cloud Storage,204
+2022-04-08,BigQuery,456
+2022-04-08,Cloud Functions,591
+2022-04-08,Operations,328
+2022-04-09,Compute Engine,247
+2022-04-09,Cloud Storage,466
+2022-04-09,BigQuery,462
+2022-04-09,Cloud Functions,123
+2022-04-09,Operations,501
+2022-04-10,Compute Engine,480
+2022-04-10,Cloud Storage,1113
+2022-04-10,BigQuery,415
+2022-04-10,Cloud Functions,166
+2022-04-10,Operations,295
+2022-04-11,Compute Engine,172
+2022-04-11,Cloud Storage,430
+2022-04-11,BigQuery,237
+2022-04-11,Cloud Functions,386
+2022-04-11,Operations,196
+2022-04-12,Compute Engine,503
+2022-04-12,Cloud Storage,486
+2022-04-12,BigQuery,454
+2022-04-12,Cloud Functions,268
+2022-04-12,Operations,521
+2022-04-13,Compute Engine,305
+2022-04-13,Cloud Storage,475
+2022-04-13,BigQuery,218
+2022-04-13,Cloud Functions,377
+2022-04-13,Operations,539
+2022-04-14,Compute Engine,517
+2022-04-14,Cloud Storage,307
+2022-04-14,BigQuery,531
+2022-04-14,Cloud Functions,401
+2022-04-14,Operations,147
+2022-04-15,Compute Engine,1039
+2022-04-15,Cloud Storage,306
+2022-04-15,BigQuery,115
+2022-04-15,Cloud Functions,157
+2022-04-15,Operations,503
+2022-04-16,Compute Engine,197
+2022-04-16,Cloud Storage,436
+2022-04-16,BigQuery,362
+2022-04-16,Cloud Functions,361
+2022-04-16,Operations,161
+2022-04-17,Compute Engine,461
+2022-04-17,Cloud Storage,504
+2022-04-17,BigQuery,356
+2022-04-17,Cloud Functions,557
+2022-04-17,Operations,385
+2022-04-18,Compute Engine,283
+2022-04-18,Cloud Storage,222
+2022-04-18,BigQuery,360
+2022-04-18,Cloud Functions,392
+2022-04-18,Operations,410
+2022-04-19,Compute Engine,240
+2022-04-19,Cloud Storage,420
+2022-04-19,BigQuery,556
+2022-04-19,Cloud Functions,217
+2022-04-19,Operations,238
+2022-04-20,Compute Engine,335
+2022-04-20,Cloud Storage,508
+2022-04-20,BigQuery,272
+2022-04-20,Cloud Functions,439
+2022-04-20,Operations,405
+2022-04-21,Compute Engine,436
+2022-04-21,Cloud Storage,201
+2022-04-21,BigQuery,382
+2022-04-21,Cloud Functions,322
+2022-04-21,Operations,395
+2022-04-22,Compute Engine,296
+2022-04-22,Cloud Storage,206
+2022-04-22,BigQuery,1110
+2022-04-22,Cloud Functions,271
+2022-04-22,Operations,456
+2022-04-23,Compute Engine,224
+2022-04-23,Cloud Storage,206
+2022-04-23,BigQuery,207
+2022-04-23,Cloud Functions,192
+2022-04-23,Operations,298
+2022-04-24,Compute Engine,414
+2022-04-24,Cloud Storage,167
+2022-04-24,BigQuery,488
+2022-04-24,Cloud Functions,465
+2022-04-24,Operations,298
+2022-04-25,Compute Engine,214
+2022-04-25,Cloud Storage,536
+2022-04-25,BigQuery,177
+2022-04-25,Cloud Functions,230
+2022-04-25,Operations,177
+2022-04-26,Compute Engine,247
+2022-04-26,Cloud Storage,263
+2022-04-26,BigQuery,271
+2022-04-26,Cloud Functions,464
+2022-04-26,Operations,268
+2022-04-27,Compute Engine,65
+2022-04-27,Cloud Storage,526
+2022-04-27,BigQuery,430
+2022-04-27,Cloud Functions,413
+2022-04-27,Operations,1380
+2022-04-28,Compute Engine,301
+2022-04-28,Cloud Storage,179
+2022-04-28,BigQuery,301
+2022-04-28,Cloud Functions,306
+2022-04-28,Operations,382
+2022-04-29,Compute Engine,217
+2022-04-29,Cloud Storage,326
+2022-04-29,BigQuery,184
+2022-04-29,Cloud Functions,302
+2022-04-29,Operations,489
+2022-04-30,Compute Engine,441
+2022-04-30,Cloud Storage,318
+2022-04-30,BigQuery,1054
+2022-04-30,Cloud Functions,460
+2022-04-30,Operations,171
+2022-05-01,Compute Engine,182
+2022-05-01,Cloud Storage,315
+2022-05-01,BigQuery,418
+2022-05-01,Cloud Functions,337
+2022-05-01,Operations,395
+2022-05-02,Compute Engine,466
+2022-05-02,Cloud Storage,248
+2022-05-02,BigQuery,347
+2022-05-02,Cloud Functions,267
+2022-05-02,Operations,227
+2022-05-03,Compute Engine,268
+2022-05-03,Cloud Storage,342
+2022-05-03,BigQuery,454
+2022-05-03,Cloud Functions,545
+2022-05-03,Operations,357
+2022-05-04,Compute Engine,393
+2022-05-04,Cloud Storage,483
+2022-05-04,BigQuery,434
+2022-05-04,Cloud Functions,111
+2022-05-04,Operations,405
+2022-05-05,Compute Engine,338
+2022-05-05,Cloud Storage,355
+2022-05-05,BigQuery,367
+2022-05-05,Cloud Functions,500
+2022-05-05,Operations,435
+2022-05-06,Compute Engine,252
+2022-05-06,Cloud Storage,1945
+2022-05-06,BigQuery,147
+2022-05-06,Cloud Functions,343
+2022-05-06,Operations,232
+2022-05-07,Compute Engine,171
+2022-05-07,Cloud Storage,403
+2022-05-07,BigQuery,338
+2022-05-07,Cloud Functions,261
+2022-05-07,Operations,1379
+2022-05-08,Compute Engine,256
+2022-05-08,Cloud Storage,540
+2022-05-08,BigQuery,121
+2022-05-08,Cloud Functions,491
+2022-05-08,Operations,244
+2022-05-09,Compute Engine,289
+2022-05-09,Cloud Storage,1059
+2022-05-09,BigQuery,227
+2022-05-09,Cloud Functions,237
+2022-05-09,Operations,165
+2022-05-10,Compute Engine,466
+2022-05-10,Cloud Storage,533
+2022-05-10,BigQuery,1425
+2022-05-10,Cloud Functions,452
+2022-05-10,Operations,119
+2022-05-11,Compute Engine,270
+2022-05-11,Cloud Storage,346
+2022-05-11,BigQuery,162
+2022-05-11,Cloud Functions,413
+2022-05-11,Operations,469
+2022-05-12,Compute Engine,202
+2022-05-12,Cloud Storage,175
+2022-05-12,BigQuery,112
+2022-05-12,Cloud Functions,388
+2022-05-12,Operations,371
+2022-05-13,Compute Engine,233
+2022-05-13,Cloud Storage,403
+2022-05-13,BigQuery,179
+2022-05-13,Cloud Functions,443
+2022-05-13,Operations,174
+2022-05-14,Compute Engine,233
+2022-05-14,Cloud Storage,301
+2022-05-14,BigQuery,233
+2022-05-14,Cloud Functions,314
+2022-05-14,Operations,177
+2022-05-15,Compute Engine,348
+2022-05-15,Cloud Storage,228
+2022-05-15,BigQuery,519
+2022-05-15,Cloud Functions,277
+2022-05-15,Operations,523
+2022-05-16,Compute Engine,216
+2022-05-16,Cloud Storage,447
+2022-05-16,BigQuery,395
+2022-05-16,Cloud Functions,193
+2022-05-16,Operations,551
+2022-05-17,Compute Engine,468
+2022-05-17,Cloud Storage,287
+2022-05-17,BigQuery,497
+2022-05-17,Cloud Functions,184
+2022-05-17,Operations,166
+2022-05-18,Compute Engine,206
+2022-05-18,Cloud Storage,179
+2022-05-18,BigQuery,196
+2022-05-18,Cloud Functions,506
+2022-05-18,Operations,198
+2022-05-19,Compute Engine,224
+2022-05-19,Cloud Storage,343
+2022-05-19,BigQuery,401
+2022-05-19,Cloud Functions,258
+2022-05-19,Operations,523
+2022-05-20,Compute Engine,250
+2022-05-20,Cloud Storage,314
+2022-05-20,BigQuery,324
+2022-05-20,Cloud Functions,471
+2022-05-20,Operations,576
+2022-05-21,Compute Engine,511
+2022-05-21,Cloud Storage,549
+2022-05-21,BigQuery,408
+2022-05-21,Cloud Functions,553
+2022-05-21,Operations,206
+2022-05-22,Compute Engine,407
+2022-05-22,Cloud Storage,272
+2022-05-22,BigQuery,282
+2022-05-22,Cloud Functions,591
+2022-05-22,Operations,254
+2022-05-23,Compute Engine,156
+2022-05-23,Cloud Storage,287
+2022-05-23,BigQuery,376
+2022-05-23,Cloud Functions,250
+2022-05-23,Operations,368
+2022-05-24,Compute Engine,309
+2022-05-24,Cloud Storage,393
+2022-05-24,BigQuery,352
+2022-05-24,Cloud Functions,333
+2022-05-24,Operations,568
+2022-05-25,Compute Engine,1912
+2022-05-25,Cloud Storage,190
+2022-05-25,BigQuery,412
+2022-05-25,Cloud Functions,255
+2022-05-25,Operations,444
+2022-05-26,Compute Engine,257
+2022-05-26,Cloud Storage,154
+2022-05-26,BigQuery,480
+2022-05-26,Cloud Functions,1824
+2022-05-26,Operations,365
+2022-05-27,Compute Engine,545
+2022-05-27,Cloud Storage,101
+2022-05-27,BigQuery,233
+2022-05-27,Cloud Functions,338
+2022-05-27,Operations,409
+2022-05-28,Compute Engine,330
+2022-05-28,Cloud Storage,215
+2022-05-28,BigQuery,262
+2022-05-28,Cloud Functions,145
+2022-05-28,Operations,191
+2022-05-29,Compute Engine,374
+2022-05-29,Cloud Storage,428
+2022-05-29,BigQuery,257
+2022-05-29,Cloud Functions,399
+2022-05-29,Operations,467
+2022-05-30,Compute Engine,363
+2022-05-30,Cloud Storage,181
+2022-05-30,BigQuery,293
+2022-05-30,Cloud Functions,317
+2022-05-30,Operations,332
+2022-05-31,Compute Engine,119
+2022-05-31,Cloud Storage,160
+2022-05-31,BigQuery,458
+2022-05-31,Cloud Functions,485
+2022-05-31,Operations,481
+2022-06-01,Compute Engine,544
+2022-06-01,Cloud Storage,310
+2022-06-01,BigQuery,356
+2022-06-01,Cloud Functions,209
+2022-06-01,Operations,186
+2022-06-02,Compute Engine,467
+2022-06-02,Cloud Storage,516
+2022-06-02,BigQuery,378
+2022-06-02,Cloud Functions,137
+2022-06-02,Operations,558
+2022-06-03,Compute Engine,138
+2022-06-03,Cloud Storage,267
+2022-06-03,BigQuery,128
+2022-06-03,Cloud Functions,127
+2022-06-03,Operations,240
+2022-06-04,Compute Engine,494
+2022-06-04,Cloud Storage,419
+2022-06-04,BigQuery,252
+2022-06-04,Cloud Functions,249
+2022-06-04,Operations,342
+2022-06-05,Compute Engine,235
+2022-06-05,Cloud Storage,424
+2022-06-05,BigQuery,386
+2022-06-05,Cloud Functions,507
+2022-06-05,Operations,530
+2022-06-06,Compute Engine,1156
+2022-06-06,Cloud Storage,245
+2022-06-06,BigQuery,487
+2022-06-06,Cloud Functions,275
+2022-06-06,Operations,190
+2022-06-07,Compute Engine,113
+2022-06-07,Cloud Storage,117
+2022-06-07,BigQuery,210
+2022-06-07,Cloud Functions,228
+2022-06-07,Operations,211
+2022-06-08,Compute Engine,1444
+2022-06-08,Cloud Storage,523
+2022-06-08,BigQuery,99
+2022-06-08,Cloud Functions,173
+2022-06-08,Operations,180
+2022-06-09,Compute Engine,442
+2022-06-09,Cloud Storage,385
+2022-06-09,BigQuery,282
+2022-06-09,Cloud Functions,118
+2022-06-09,Operations,418
+2022-06-10,Compute Engine,446
+2022-06-10,Cloud Storage,302
+2022-06-10,BigQuery,372
+2022-06-10,Cloud Functions,296
+2022-06-10,Operations,1468
+2022-06-11,Compute Engine,308
+2022-06-11,Cloud Storage,345
+2022-06-11,BigQuery,244
+2022-06-11,Cloud Functions,548
+2022-06-11,Operations,113
+2022-06-12,Compute Engine,118
+2022-06-12,Cloud Storage,892
+2022-06-12,BigQuery,383
+2022-06-12,Cloud Functions,303
+2022-06-12,Operations,454
+2022-06-13,Compute Engine,440
+2022-06-13,Cloud Storage,503
+2022-06-13,BigQuery,439
+2022-06-13,Cloud Functions,328
+2022-06-13,Operations,311
+2022-06-14,Compute Engine,441
+2022-06-14,Cloud Storage,475
+2022-06-14,BigQuery,480
+2022-06-14,Cloud Functions,339
+2022-06-14,Operations,483
+2022-06-15,Compute Engine,318
+2022-06-15,Cloud Storage,370
+2022-06-15,BigQuery,339
+2022-06-15,Cloud Functions,203
+2022-06-15,Operations,513
+2022-06-16,Compute Engine,429
+2022-06-16,Cloud Storage,880
+2022-06-16,BigQuery,1279
+2022-06-16,Cloud Functions,351
+2022-06-16,Operations,473
+2022-06-17,Compute Engine,485
+2022-06-17,Cloud Storage,491
+2022-06-17,BigQuery,291
+2022-06-17,Cloud Functions,223
+2022-06-17,Operations,317
+2022-06-18,Compute Engine,406
+2022-06-18,Cloud Storage,350
+2022-06-18,BigQuery,177
+2022-06-18,Cloud Functions,532
+2022-06-18,Operations,173
+2022-06-19,Compute Engine,589
+2022-06-19,Cloud Storage,377
+2022-06-19,BigQuery,265
+2022-06-19,Cloud Functions,1731
+2022-06-19,Operations,284
+2022-06-20,Compute Engine,1548
+2022-06-20,Cloud Storage,795
+2022-06-20,BigQuery,215
+2022-06-20,Cloud Functions,422
+2022-06-20,Operations,372
+2022-06-21,Compute Engine,369
+2022-06-21,Cloud Storage,526
+2022-06-21,BigQuery,326
+2022-06-21,Cloud Functions,339
+2022-06-21,Operations,113
+2022-06-22,Compute Engine,53
+2022-06-22,Cloud Storage,1155
+2022-06-22,BigQuery,179
+2022-06-22,Cloud Functions,128
+2022-06-22,Operations,493
+2022-06-23,Compute Engine,540
+2022-06-23,Cloud Storage,168
+2022-06-23,BigQuery,306
+2022-06-23,Cloud Functions,339
+2022-06-23,Operations,358
+2022-06-24,Compute Engine,262
+2022-06-24,Cloud Storage,393
+2022-06-24,BigQuery,353
+2022-06-24,Cloud Functions,319
+2022-06-24,Operations,460
+2022-06-25,Compute Engine,422
+2022-06-25,Cloud Storage,355
+2022-06-25,BigQuery,100
+2022-06-25,Cloud Functions,287
+2022-06-25,Operations,436
+2022-06-26,Compute Engine,134
+2022-06-26,Cloud Storage,819
+2022-06-26,BigQuery,124
+2022-06-26,Cloud Functions,425
+2022-06-26,Operations,521
+2022-06-27,Compute Engine,454
+2022-06-27,Cloud Storage,213
+2022-06-27,BigQuery,208
+2022-06-27,Cloud Functions,416
+2022-06-27,Operations,285
+2022-06-28,Compute Engine,312
+2022-06-28,Cloud Storage,386
+2022-06-28,BigQuery,287
+2022-06-28,Cloud Functions,1698
+2022-06-28,Operations,125
+2022-06-29,Compute Engine,247
+2022-06-29,Cloud Storage,299
+2022-06-29,BigQuery,410
+2022-06-29,Cloud Functions,232
+2022-06-29,Operations,295
+2022-06-30,Compute Engine,249
+2022-06-30,Cloud Storage,325
+2022-06-30,BigQuery,359
+2022-06-30,Cloud Functions,446
+2022-06-30,Operations,334
+2022-07-01,Compute Engine,340
+2022-07-01,Cloud Storage,340
+2022-07-01,BigQuery,139
+2022-07-01,Cloud Functions,157
+2022-07-01,Operations,166
+2022-07-02,Compute Engine,156
+2022-07-02,Cloud Storage,233
+2022-07-02,BigQuery,182
+2022-07-02,Cloud Functions,487
+2022-07-02,Operations,484
+2022-07-03,Compute Engine,469
+2022-07-03,Cloud Storage,1279
+2022-07-03,BigQuery,531
+2022-07-03,Cloud Functions,533
+2022-07-03,Operations,68
+2022-07-04,Compute Engine,422
+2022-07-04,Cloud Storage,432
+2022-07-04,BigQuery,208
+2022-07-04,Cloud Functions,344
+2022-07-04,Operations,1408
+2022-07-05,Compute Engine,325
+2022-07-05,Cloud Storage,514
+2022-07-05,BigQuery,519
+2022-07-05,Cloud Functions,429
+2022-07-05,Operations,210
+2022-07-06,Compute Engine,402
+2022-07-06,Cloud Storage,557
+2022-07-06,BigQuery,274
+2022-07-06,Cloud Functions,343
+2022-07-06,Operations,304
+2022-07-07,Compute Engine,364
+2022-07-07,Cloud Storage,302
+2022-07-07,BigQuery,467
+2022-07-07,Cloud Functions,748
+2022-07-07,Operations,199
+2022-07-08,Compute Engine,417
+2022-07-08,Cloud Storage,481
+2022-07-08,BigQuery,1663
+2022-07-08,Cloud Functions,114
+2022-07-08,Operations,373
+2022-07-09,Compute Engine,467
+2022-07-09,Cloud Storage,406
+2022-07-09,BigQuery,535
+2022-07-09,Cloud Functions,513
+2022-07-09,Operations,201
+2022-07-10,Compute Engine,376
+2022-07-10,Cloud Storage,233
+2022-07-10,BigQuery,384
+2022-07-10,Cloud Functions,442
+2022-07-10,Operations,256
+2022-07-11,Compute Engine,243
+2022-07-11,Cloud Storage,314
+2022-07-11,BigQuery,497
+2022-07-11,Cloud Functions,288
+2022-07-11,Operations,314
+2022-07-12,Compute Engine,300
+2022-07-12,Cloud Storage,463
+2022-07-12,BigQuery,321
+2022-07-12,Cloud Functions,481
+2022-07-12,Operations,151
+2022-07-13,Compute Engine,274
+2022-07-13,Cloud Storage,400
+2022-07-13,BigQuery,292
+2022-07-13,Cloud Functions,458
+2022-07-13,Operations,245
+2022-07-14,Compute Engine,305
+2022-07-14,Cloud Storage,372
+2022-07-14,BigQuery,416
+2022-07-14,Cloud Functions,272
+2022-07-14,Operations,150
+2022-07-15,Compute Engine,180
+2022-07-15,Cloud Storage,519
+2022-07-15,BigQuery,256
+2022-07-15,Cloud Functions,1076
+2022-07-15,Operations,1367
+2022-07-16,Compute Engine,449
+2022-07-16,Cloud Storage,132
+2022-07-16,BigQuery,135
+2022-07-16,Cloud Functions,418
+2022-07-16,Operations,496
+2022-07-17,Compute Engine,398
+2022-07-17,Cloud Storage,441
+2022-07-17,BigQuery,198
+2022-07-17,Cloud Functions,397
+2022-07-17,Operations,141
+2022-07-18,Compute Engine,290
+2022-07-18,Cloud Storage,555
+2022-07-18,BigQuery,492
+2022-07-18,Cloud Functions,276
+2022-07-18,Operations,1282
+2022-07-19,Compute Engine,396
+2022-07-19,Cloud Storage,316
+2022-07-19,BigQuery,305
+2022-07-19,Cloud Functions,122
+2022-07-19,Operations,163
+2022-07-20,Compute Engine,258
+2022-07-20,Cloud Storage,145
+2022-07-20,BigQuery,146
+2022-07-20,Cloud Functions,190
+2022-07-20,Operations,146
+2022-07-21,Compute Engine,137
+2022-07-21,Cloud Storage,480
+2022-07-21,BigQuery,537
+2022-07-21,Cloud Functions,251
+2022-07-21,Operations,567
+2022-07-22,Compute Engine,316
+2022-07-22,Cloud Storage,517
+2022-07-22,BigQuery,384
+2022-07-22,Cloud Functions,494
+2022-07-22,Operations,330
+2022-07-23,Compute Engine,295
+2022-07-23,Cloud Storage,431
+2022-07-23,BigQuery,262
+2022-07-23,Cloud Functions,268
+2022-07-23,Operations,827
+2022-07-24,Compute Engine,510
+2022-07-24,Cloud Storage,418
+2022-07-24,BigQuery,127
+2022-07-24,Cloud Functions,332
+2022-07-24,Operations,451
+2022-07-25,Compute Engine,312
+2022-07-25,Cloud Storage,108
+2022-07-25,BigQuery,500
+2022-07-25,Cloud Functions,325
+2022-07-25,Operations,150
+2022-07-26,Compute Engine,336
+2022-07-26,Cloud Storage,371
+2022-07-26,BigQuery,199
+2022-07-26,Cloud Functions,433
+2022-07-26,Operations,1071
+2022-07-27,Compute Engine,89
+2022-07-27,Cloud Storage,266
+2022-07-27,BigQuery,197
+2022-07-27,Cloud Functions,292
+2022-07-27,Operations,231
+2022-07-28,Compute Engine,474
+2022-07-28,Cloud Storage,293
+2022-07-28,BigQuery,331
+2022-07-28,Cloud Functions,88
+2022-07-28,Operations,376
+2022-07-29,Compute Engine,168
+2022-07-29,Cloud Storage,438
+2022-07-29,BigQuery,339
+2022-07-29,Cloud Functions,293
+2022-07-29,Operations,428
+2022-07-30,Compute Engine,233
+2022-07-30,Cloud Storage,539
+2022-07-30,BigQuery,116
+2022-07-30,Cloud Functions,268
+2022-07-30,Operations,121
+2022-07-31,Compute Engine,1052
+2022-07-31,Cloud Storage,497
+2022-07-31,BigQuery,322
+2022-07-31,Cloud Functions,486
+2022-07-31,Operations,89
+2022-08-01,Compute Engine,334
+2022-08-01,Cloud Storage,497
+2022-08-01,BigQuery,341
+2022-08-01,Cloud Functions,242
+2022-08-01,Operations,512
+2022-08-02,Compute Engine,141
+2022-08-02,Cloud Storage,282
+2022-08-02,BigQuery,237
+2022-08-02,Cloud Functions,380
+2022-08-02,Operations,220
+2022-08-03,Compute Engine,1548
+2022-08-03,Cloud Storage,414
+2022-08-03,BigQuery,221
+2022-08-03,Cloud Functions,152
+2022-08-03,Operations,501
+2022-08-04,Compute Engine,456
+2022-08-04,Cloud Storage,171
+2022-08-04,BigQuery,76
+2022-08-04,Cloud Functions,396
+2022-08-04,Operations,166
+2022-08-05,Compute Engine,554
+2022-08-05,Cloud Storage,252
+2022-08-05,BigQuery,243
+2022-08-05,Cloud Functions,549
+2022-08-05,Operations,102
+2022-08-06,Compute Engine,299
+2022-08-06,Cloud Storage,371
+2022-08-06,BigQuery,500
+2022-08-06,Cloud Functions,322
+2022-08-06,Operations,1520
+2022-08-07,Compute Engine,1617
+2022-08-07,Cloud Storage,1689
+2022-08-07,BigQuery,359
+2022-08-07,Cloud Functions,418
+2022-08-07,Operations,196
+2022-08-08,Compute Engine,514
+2022-08-08,Cloud Storage,175
+2022-08-08,BigQuery,126
+2022-08-08,Cloud Functions,299
+2022-08-08,Operations,487
+2022-08-09,Compute Engine,171
+2022-08-09,Cloud Storage,251
+2022-08-09,BigQuery,465
+2022-08-09,Cloud Functions,350
+2022-08-09,Operations,356
+2022-08-10,Compute Engine,399
+2022-08-10,Cloud Storage,507
+2022-08-10,BigQuery,384
+2022-08-10,Cloud Functions,207
+2022-08-10,Operations,473
+2022-08-11,Compute Engine,441
+2022-08-11,Cloud Storage,264
+2022-08-11,BigQuery,344
+2022-08-11,Cloud Functions,376
+2022-08-11,Operations,223
+2022-08-12,Compute Engine,519
+2022-08-12,Cloud Storage,222
+2022-08-12,BigQuery,568
+2022-08-12,Cloud Functions,135
+2022-08-12,Operations,194
+2022-08-13,Compute Engine,457
+2022-08-13,Cloud Storage,266
+2022-08-13,BigQuery,177
+2022-08-13,Cloud Functions,287
+2022-08-13,Operations,1423
+2022-08-14,Compute Engine,166
+2022-08-14,Cloud Storage,483
+2022-08-14,BigQuery,268
+2022-08-14,Cloud Functions,256
+2022-08-14,Operations,372
+2022-08-15,Compute Engine,416
+2022-08-15,Cloud Storage,427
+2022-08-15,BigQuery,432
+2022-08-15,Cloud Functions,270
+2022-08-15,Operations,87
+2022-08-16,Compute Engine,290
+2022-08-16,Cloud Storage,217
+2022-08-16,BigQuery,306
+2022-08-16,Cloud Functions,166
+2022-08-16,Operations,192
+2022-08-17,Compute Engine,324
+2022-08-17,Cloud Storage,247
+2022-08-17,BigQuery,399
+2022-08-17,Cloud Functions,100
+2022-08-17,Operations,370
+2022-08-18,Compute Engine,341
+2022-08-18,Cloud Storage,444
+2022-08-18,BigQuery,206
+2022-08-18,Cloud Functions,453
+2022-08-18,Operations,554
+2022-08-19,Compute Engine,456
+2022-08-19,Cloud Storage,205
+2022-08-19,BigQuery,165
+2022-08-19,Cloud Functions,150
+2022-08-19,Operations,436
+2022-08-20,Compute Engine,487
+2022-08-20,Cloud Storage,212
+2022-08-20,BigQuery,352
+2022-08-20,Cloud Functions,196
+2022-08-20,Operations,351
+2022-08-21,Compute Engine,444
+2022-08-21,Cloud Storage,233
+2022-08-21,BigQuery,255
+2022-08-21,Cloud Functions,468
+2022-08-21,Operations,569
+2022-08-22,Compute Engine,343
+2022-08-22,Cloud Storage,129
+2022-08-22,BigQuery,249
+2022-08-22,Cloud Functions,254
+2022-08-22,Operations,476
+2022-08-23,Compute Engine,279
+2022-08-23,Cloud Storage,204
+2022-08-23,BigQuery,113
+2022-08-23,Cloud Functions,421
+2022-08-23,Operations,252
+2022-08-24,Compute Engine,217
+2022-08-24,Cloud Storage,250
+2022-08-24,BigQuery,363
+2022-08-24,Cloud Functions,222
+2022-08-24,Operations,262
+2022-08-25,Compute Engine,297
+2022-08-25,Cloud Storage,540
+2022-08-25,BigQuery,128
+2022-08-25,Cloud Functions,505
+2022-08-25,Operations,219
+2022-08-26,Compute Engine,350
+2022-08-26,Cloud Storage,344
+2022-08-26,BigQuery,325
+2022-08-26,Cloud Functions,318
+2022-08-26,Operations,413
+2022-08-27,Compute Engine,124
+2022-08-27,Cloud Storage,534
+2022-08-27,BigQuery,343
+2022-08-27,Cloud Functions,338
+2022-08-27,Operations,484
+2022-08-28,Compute Engine,243
+2022-08-28,Cloud Storage,246
+2022-08-28,BigQuery,243
+2022-08-28,Cloud Functions,252
+2022-08-28,Operations,278
+2022-08-29,Compute Engine,451
+2022-08-29,Cloud Storage,230
+2022-08-29,BigQuery,268
+2022-08-29,Cloud Functions,548
+2022-08-29,Operations,344
+2022-08-30,Compute Engine,237
+2022-08-30,Cloud Storage,148
+2022-08-30,BigQuery,397
+2022-08-30,Cloud Functions,545
+2022-08-30,Operations,357
+2022-08-31,Compute Engine,368
+2022-08-31,Cloud Storage,417
+2022-08-31,BigQuery,360
+2022-08-31,Cloud Functions,204
+2022-08-31,Operations,78
+2022-09-01,Compute Engine,277
+2022-09-01,Cloud Storage,187
+2022-09-01,BigQuery,220
+2022-09-01,Cloud Functions,488
+2022-09-01,Operations,294
+2022-09-02,Compute Engine,554
+2022-09-02,Cloud Storage,298
+2022-09-02,BigQuery,211
+2022-09-02,Cloud Functions,512
+2022-09-02,Operations,449
+2022-09-03,Compute Engine,98
+2022-09-03,Cloud Storage,385
+2022-09-03,BigQuery,387
+2022-09-03,Cloud Functions,293
+2022-09-03,Operations,402
+2022-09-04,Compute Engine,447
+2022-09-04,Cloud Storage,328
+2022-09-04,BigQuery,408
+2022-09-04,Cloud Functions,466
+2022-09-04,Operations,297
+2022-09-05,Compute Engine,330
+2022-09-05,Cloud Storage,404
+2022-09-05,BigQuery,286
+2022-09-05,Cloud Functions,364
+2022-09-05,Operations,488
+2022-09-06,Compute Engine,326
+2022-09-06,Cloud Storage,485
+2022-09-06,BigQuery,247
+2022-09-06,Cloud Functions,415
+2022-09-06,Operations,409
+2022-09-07,Compute Engine,419
+2022-09-07,Cloud Storage,155
+2022-09-07,BigQuery,156
+2022-09-07,Cloud Functions,330
+2022-09-07,Operations,454
+2022-09-08,Compute Engine,215
+2022-09-08,Cloud Storage,300
+2022-09-08,BigQuery,338
+2022-09-08,Cloud Functions,153
+2022-09-08,Operations,536
+2022-09-09,Compute Engine,250
+2022-09-09,Cloud Storage,278
+2022-09-09,BigQuery,448
+2022-09-09,Cloud Functions,345
+2022-09-09,Operations,387
+2022-09-10,Compute Engine,500
+2022-09-10,Cloud Storage,385
+2022-09-10,BigQuery,229
+2022-09-10,Cloud Functions,404
+2022-09-10,Operations,436
+2022-09-11,Compute Engine,276
+2022-09-11,Cloud Storage,454
+2022-09-11,BigQuery,542
+2022-09-11,Cloud Functions,282
+2022-09-11,Operations,425
+2022-09-12,Compute Engine,438
+2022-09-12,Cloud Storage,1595
+2022-09-12,BigQuery,462
+2022-09-12,Cloud Functions,206
+2022-09-12,Operations,1555
+2022-09-13,Compute Engine,546
+2022-09-13,Cloud Storage,346
+2022-09-13,BigQuery,165
+2022-09-13,Cloud Functions,366
+2022-09-13,Operations,720
+2022-09-14,Compute Engine,208
+2022-09-14,Cloud Storage,403
+2022-09-14,BigQuery,249
+2022-09-14,Cloud Functions,215
+2022-09-14,Operations,463
+2022-09-15,Compute Engine,197
+2022-09-15,Cloud Storage,179
+2022-09-15,BigQuery,503
+2022-09-15,Cloud Functions,346
+2022-09-15,Operations,463
+2022-09-16,Compute Engine,502
+2022-09-16,Cloud Storage,416
+2022-09-16,BigQuery,202
+2022-09-16,Cloud Functions,335
+2022-09-16,Operations,83
+2022-09-17,Compute Engine,175
+2022-09-17,Cloud Storage,381
+2022-09-17,BigQuery,202
+2022-09-17,Cloud Functions,364
+2022-09-17,Operations,141
+2022-09-18,Compute Engine,379
+2022-09-18,Cloud Storage,409
+2022-09-18,BigQuery,444
+2022-09-18,Cloud Functions,323
+2022-09-18,Operations,257
+2022-09-19,Compute Engine,297
+2022-09-19,Cloud Storage,323
+2022-09-19,BigQuery,522
+2022-09-19,Cloud Functions,500
+2022-09-19,Operations,289
+2022-09-20,Compute Engine,280
+2022-09-20,Cloud Storage,137
+2022-09-20,BigQuery,373
+2022-09-20,Cloud Functions,369
+2022-09-20,Operations,1458
+2022-09-21,Compute Engine,388
+2022-09-21,Cloud Storage,459
+2022-09-21,BigQuery,326
+2022-09-21,Cloud Functions,211
+2022-09-21,Operations,126
+2022-09-22,Compute Engine,293
+2022-09-22,Cloud Storage,176
+2022-09-22,BigQuery,181
+2022-09-22,Cloud Functions,379
+2022-09-22,Operations,493
+2022-09-23,Compute Engine,538
+2022-09-23,Cloud Storage,515
+2022-09-23,BigQuery,123
+2022-09-23,Cloud Functions,264
+2022-09-23,Operations,65
+2022-09-24,Compute Engine,205
+2022-09-24,Cloud Storage,418
+2022-09-24,BigQuery,142
+2022-09-24,Cloud Functions,402
+2022-09-24,Operations,416
+2022-09-25,Compute Engine,455
+2022-09-25,Cloud Storage,499
+2022-09-25,BigQuery,297
+2022-09-25,Cloud Functions,354
+2022-09-25,Operations,276
+2022-09-26,Compute Engine,512
+2022-09-26,Cloud Storage,521
+2022-09-26,BigQuery,201
+2022-09-26,Cloud Functions,1330
+2022-09-26,Operations,528
+2022-09-27,Compute Engine,521
+2022-09-27,Cloud Storage,172
+2022-09-27,BigQuery,468
+2022-09-27,Cloud Functions,270
+2022-09-27,Operations,181
+2022-09-28,Compute Engine,309
+2022-09-28,Cloud Storage,407
+2022-09-28,BigQuery,346
+2022-09-28,Cloud Functions,174
+2022-09-28,Operations,218
+2022-09-29,Compute Engine,162
+2022-09-29,Cloud Storage,117
+2022-09-29,BigQuery,1565
+2022-09-29,Cloud Functions,352
+2022-09-29,Operations,137
+2022-09-30,Compute Engine,336
+2022-09-30,Cloud Storage,394
+2022-09-30,BigQuery,172
+2022-09-30,Cloud Functions,447
+2022-09-30,Operations,125
+2022-10-01,Compute Engine,241
+2022-10-01,Cloud Storage,335
+2022-10-01,BigQuery,316
+2022-10-01,Cloud Functions,476
+2022-10-01,Operations,517
+2022-10-02,Compute Engine,82
+2022-10-02,Cloud Storage,319
+2022-10-02,BigQuery,477
+2022-10-02,Cloud Functions,100
+2022-10-02,Operations,257
+2022-10-03,Compute Engine,487
+2022-10-03,Cloud Storage,524
+2022-10-03,BigQuery,333
+2022-10-03,Cloud Functions,223
+2022-10-03,Operations,344
+2022-10-04,Compute Engine,162
+2022-10-04,Cloud Storage,337
+2022-10-04,BigQuery,452
+2022-10-04,Cloud Functions,1496
+2022-10-04,Operations,462
+2022-10-05,Compute Engine,280
+2022-10-05,Cloud Storage,487
+2022-10-05,BigQuery,123
+2022-10-05,Cloud Functions,323
+2022-10-05,Operations,179
+2022-10-06,Compute Engine,290
+2022-10-06,Cloud Storage,310
+2022-10-06,BigQuery,455
+2022-10-06,Cloud Functions,447
+2022-10-06,Operations,168
+2022-10-07,Compute Engine,375
+2022-10-07,Cloud Storage,467
+2022-10-07,BigQuery,265
+2022-10-07,Cloud Functions,72
+2022-10-07,Operations,177
+2022-10-08,Compute Engine,513
+2022-10-08,Cloud Storage,200
+2022-10-08,BigQuery,55
+2022-10-08,Cloud Functions,439
+2022-10-08,Operations,481
+2022-10-09,Compute Engine,344
+2022-10-09,Cloud Storage,284
+2022-10-09,BigQuery,360
+2022-10-09,Cloud Functions,251
+2022-10-09,Operations,548
+2022-10-10,Compute Engine,516
+2022-10-10,Cloud Storage,393
+2022-10-10,BigQuery,430
+2022-10-10,Cloud Functions,432
+2022-10-10,Operations,241
+2022-10-11,Compute Engine,388
+2022-10-11,Cloud Storage,298
+2022-10-11,BigQuery,229
+2022-10-11,Cloud Functions,209
+2022-10-11,Operations,236
+2022-10-12,Compute Engine,256
+2022-10-12,Cloud Storage,286
+2022-10-12,BigQuery,246
+2022-10-12,Cloud Functions,403
+2022-10-12,Operations,274
+2022-10-13,Compute Engine,440
+2022-10-13,Cloud Storage,271
+2022-10-13,BigQuery,269
+2022-10-13,Cloud Functions,179
+2022-10-13,Operations,442
+2022-10-14,Compute Engine,485
+2022-10-14,Cloud Storage,271
+2022-10-14,BigQuery,1340
+2022-10-14,Cloud Functions,442
+2022-10-14,Operations,81
+2022-10-15,Compute Engine,476
+2022-10-15,Cloud Storage,166
+2022-10-15,BigQuery,201
+2022-10-15,Cloud Functions,157
+2022-10-15,Operations,373
+2022-10-16,Compute Engine,143
+2022-10-16,Cloud Storage,399
+2022-10-16,BigQuery,225
+2022-10-16,Cloud Functions,202
+2022-10-16,Operations,121
+2022-10-17,Compute Engine,403
+2022-10-17,Cloud Storage,544
+2022-10-17,BigQuery,306
+2022-10-17,Cloud Functions,332
+2022-10-17,Operations,552
+2022-10-18,Compute Engine,273
+2022-10-18,Cloud Storage,456
+2022-10-18,BigQuery,367
+2022-10-18,Cloud Functions,217
+2022-10-18,Operations,556
+2022-10-19,Compute Engine,269
+2022-10-19,Cloud Storage,438
+2022-10-19,BigQuery,399
+2022-10-19,Cloud Functions,449
+2022-10-19,Operations,482
+2022-10-20,Compute Engine,249
+2022-10-20,Cloud Storage,455
+2022-10-20,BigQuery,1311
+2022-10-20,Cloud Functions,220
+2022-10-20,Operations,362
+2022-10-21,Compute Engine,333
+2022-10-21,Cloud Storage,418
+2022-10-21,BigQuery,159
+2022-10-21,Cloud Functions,446
+2022-10-21,Operations,551
+2022-10-22,Compute Engine,205
+2022-10-22,Cloud Storage,531
+2022-10-22,BigQuery,418
+2022-10-22,Cloud Functions,531
+2022-10-22,Operations,232
+2022-10-23,Compute Engine,430
+2022-10-23,Cloud Storage,223
+2022-10-23,BigQuery,186
+2022-10-23,Cloud Functions,193
+2022-10-23,Operations,375
+2022-10-24,Compute Engine,238
+2022-10-24,Cloud Storage,278
+2022-10-24,BigQuery,207
+2022-10-24,Cloud Functions,159
+2022-10-24,Operations,180
+2022-10-25,Compute Engine,209
+2022-10-25,Cloud Storage,143
+2022-10-25,BigQuery,495
+2022-10-25,Cloud Functions,253
+2022-10-25,Operations,493
+2022-10-26,Compute Engine,366
+2022-10-26,Cloud Storage,240
+2022-10-26,BigQuery,460
+2022-10-26,Cloud Functions,378
+2022-10-26,Operations,242
+2022-10-27,Compute Engine,475
+2022-10-27,Cloud Storage,536
+2022-10-27,BigQuery,420
+2022-10-27,Cloud Functions,637
+2022-10-27,Operations,342
+2022-10-28,Compute Engine,293
+2022-10-28,Cloud Storage,464
+2022-10-28,BigQuery,189
+2022-10-28,Cloud Functions,306
+2022-10-28,Operations,311
+2022-10-29,Compute Engine,233
+2022-10-29,Cloud Storage,514
+2022-10-29,BigQuery,569
+2022-10-29,Cloud Functions,387
+2022-10-29,Operations,963
+2022-10-30,Compute Engine,271
+2022-10-30,Cloud Storage,316
+2022-10-30,BigQuery,452
+2022-10-30,Cloud Functions,249
+2022-10-30,Operations,367
+2022-10-31,Compute Engine,390
+2022-10-31,Cloud Storage,502
+2022-10-31,BigQuery,259
+2022-10-31,Cloud Functions,477
+2022-10-31,Operations,255
+2022-11-01,Compute Engine,344
+2022-11-01,Cloud Storage,145
+2022-11-01,BigQuery,282
+2022-11-01,Cloud Functions,416
+2022-11-01,Operations,334
+2022-11-02,Compute Engine,560
+2022-11-02,Cloud Storage,268
+2022-11-02,BigQuery,285
+2022-11-02,Cloud Functions,193
+2022-11-02,Operations,1434
+2022-11-03,Compute Engine,344
+2022-11-03,Cloud Storage,374
+2022-11-03,BigQuery,325
+2022-11-03,Cloud Functions,259
+2022-11-03,Operations,450
+2022-11-04,Compute Engine,199
+2022-11-04,Cloud Storage,349
+2022-11-04,BigQuery,216
+2022-11-04,Cloud Functions,397
+2022-11-04,Operations,469
+2022-11-05,Compute Engine,514
+2022-11-05,Cloud Storage,409
+2022-11-05,BigQuery,176
+2022-11-05,Cloud Functions,114
+2022-11-05,Operations,233
+2022-11-06,Compute Engine,404
+2022-11-06,Cloud Storage,177
+2022-11-06,BigQuery,310
+2022-11-06,Cloud Functions,92
+2022-11-06,Operations,551
+2022-11-07,Compute Engine,502
+2022-11-07,Cloud Storage,489
+2022-11-07,BigQuery,221
+2022-11-07,Cloud Functions,502
+2022-11-07,Operations,180
+2022-11-08,Compute Engine,461
+2022-11-08,Cloud Storage,174
+2022-11-08,BigQuery,401
+2022-11-08,Cloud Functions,566
+2022-11-08,Operations,436
+2022-11-09,Compute Engine,255
+2022-11-09,Cloud Storage,457
+2022-11-09,BigQuery,237
+2022-11-09,Cloud Functions,336
+2022-11-09,Operations,97
+2022-11-10,Compute Engine,491
+2022-11-10,Cloud Storage,1154
+2022-11-10,BigQuery,136
+2022-11-10,Cloud Functions,465
+2022-11-10,Operations,266
+2022-11-11,Compute Engine,303
+2022-11-11,Cloud Storage,451
+2022-11-11,BigQuery,1196
+2022-11-11,Cloud Functions,114
+2022-11-11,Operations,1564
+2022-11-12,Compute Engine,936
+2022-11-12,Cloud Storage,330
+2022-11-12,BigQuery,121
+2022-11-12,Cloud Functions,470
+2022-11-12,Operations,1308
+2022-11-13,Compute Engine,381
+2022-11-13,Cloud Storage,459
+2022-11-13,BigQuery,197
+2022-11-13,Cloud Functions,460
+2022-11-13,Operations,539
+2022-11-14,Compute Engine,110
+2022-11-14,Cloud Storage,139
+2022-11-14,BigQuery,211
+2022-11-14,Cloud Functions,63
+2022-11-14,Operations,575
+2022-11-15,Compute Engine,447
+2022-11-15,Cloud Storage,177
+2022-11-15,BigQuery,335
+2022-11-15,Cloud Functions,272
+2022-11-15,Operations,1254
+2022-11-16,Compute Engine,276
+2022-11-16,Cloud Storage,330
+2022-11-16,BigQuery,508
+2022-11-16,Cloud Functions,336
+2022-11-16,Operations,269
+2022-11-17,Compute Engine,469
+2022-11-17,Cloud Storage,265
+2022-11-17,BigQuery,183
+2022-11-17,Cloud Functions,141
+2022-11-17,Operations,299
+2022-11-18,Compute Engine,466
+2022-11-18,Cloud Storage,222
+2022-11-18,BigQuery,250
+2022-11-18,Cloud Functions,397
+2022-11-18,Operations,309
+2022-11-19,Compute Engine,364
+2022-11-19,Cloud Storage,543
+2022-11-19,BigQuery,378
+2022-11-19,Cloud Functions,266
+2022-11-19,Operations,481
+2022-11-20,Compute Engine,466
+2022-11-20,Cloud Storage,244
+2022-11-20,BigQuery,305
+2022-11-20,Cloud Functions,581
+2022-11-20,Operations,349
+2022-11-21,Compute Engine,109
+2022-11-21,Cloud Storage,217
+2022-11-21,BigQuery,458
+2022-11-21,Cloud Functions,482
+2022-11-21,Operations,307
+2022-11-22,Compute Engine,395
+2022-11-22,Cloud Storage,217
+2022-11-22,BigQuery,207
+2022-11-22,Cloud Functions,230
+2022-11-22,Operations,214
+2022-11-23,Compute Engine,164
+2022-11-23,Cloud Storage,361
+2022-11-23,BigQuery,382
+2022-11-23,Cloud Functions,217
+2022-11-23,Operations,374
+2022-11-24,Compute Engine,560
+2022-11-24,Cloud Storage,318
+2022-11-24,BigQuery,298
+2022-11-24,Cloud Functions,253
+2022-11-24,Operations,436
+2022-11-25,Compute Engine,361
+2022-11-25,Cloud Storage,432
+2022-11-25,BigQuery,242
+2022-11-25,Cloud Functions,243
+2022-11-25,Operations,257
+2022-11-26,Compute Engine,464
+2022-11-26,Cloud Storage,516
+2022-11-26,BigQuery,210
+2022-11-26,Cloud Functions,179
+2022-11-26,Operations,446
+2022-11-27,Compute Engine,311
+2022-11-27,Cloud Storage,1424
+2022-11-27,BigQuery,831
+2022-11-27,Cloud Functions,156
+2022-11-27,Operations,402
+2022-11-28,Compute Engine,889
+2022-11-28,Cloud Storage,429
+2022-11-28,BigQuery,197
+2022-11-28,Cloud Functions,267
+2022-11-28,Operations,388
+2022-11-29,Compute Engine,214
+2022-11-29,Cloud Storage,1132
+2022-11-29,BigQuery,178
+2022-11-29,Cloud Functions,176
+2022-11-29,Operations,518
+2022-11-30,Compute Engine,1414
+2022-11-30,Cloud Storage,302
+2022-11-30,BigQuery,242
+2022-11-30,Cloud Functions,193
+2022-11-30,Operations,282
+2022-12-01,Compute Engine,257
+2022-12-01,Cloud Storage,1317
+2022-12-01,BigQuery,532
+2022-12-01,Cloud Functions,490
+2022-12-01,Operations,477
+2022-12-02,Compute Engine,288
+2022-12-02,Cloud Storage,160
+2022-12-02,BigQuery,479
+2022-12-02,Cloud Functions,384
+2022-12-02,Operations,123
+2022-12-03,Compute Engine,375
+2022-12-03,Cloud Storage,200
+2022-12-03,BigQuery,115
+2022-12-03,Cloud Functions,222
+2022-12-03,Operations,402
+2022-12-04,Compute Engine,158
+2022-12-04,Cloud Storage,287
+2022-12-04,BigQuery,495
+2022-12-04,Cloud Functions,253
+2022-12-04,Operations,547
+2022-12-05,Compute Engine,522
+2022-12-05,Cloud Storage,204
+2022-12-05,BigQuery,199
+2022-12-05,Cloud Functions,169
+2022-12-05,Operations,103
+2022-12-06,Compute Engine,278
+2022-12-06,Cloud Storage,318
+2022-12-06,BigQuery,230
+2022-12-06,Cloud Functions,199
+2022-12-06,Operations,394
+2022-12-07,Compute Engine,262
+2022-12-07,Cloud Storage,284
+2022-12-07,BigQuery,503
+2022-12-07,Cloud Functions,388
+2022-12-07,Operations,1005
+2022-12-08,Compute Engine,353
+2022-12-08,Cloud Storage,397
+2022-12-08,BigQuery,480
+2022-12-08,Cloud Functions,166
+2022-12-08,Operations,426
+2022-12-09,Compute Engine,1157
+2022-12-09,Cloud Storage,536
+2022-12-09,BigQuery,360
+2022-12-09,Cloud Functions,293
+2022-12-09,Operations,511
+2022-12-10,Compute Engine,230
+2022-12-10,Cloud Storage,986
+2022-12-10,BigQuery,1338
+2022-12-10,Cloud Functions,357
+2022-12-10,Operations,423
+2022-12-11,Compute Engine,424
+2022-12-11,Cloud Storage,285
+2022-12-11,BigQuery,231
+2022-12-11,Cloud Functions,118
+2022-12-11,Operations,147
+2022-12-12,Compute Engine,395
+2022-12-12,Cloud Storage,242
+2022-12-12,BigQuery,365
+2022-12-12,Cloud Functions,388
+2022-12-12,Operations,427
+2022-12-13,Compute Engine,255
+2022-12-13,Cloud Storage,446
+2022-12-13,BigQuery,1468
+2022-12-13,Cloud Functions,557
+2022-12-13,Operations,364
+2022-12-14,Compute Engine,259
+2022-12-14,Cloud Storage,280
+2022-12-14,BigQuery,355
+2022-12-14,Cloud Functions,688
+2022-12-14,Operations,275
+2022-12-15,Compute Engine,357
+2022-12-15,Cloud Storage,447
+2022-12-15,BigQuery,336
+2022-12-15,Cloud Functions,341
+2022-12-15,Operations,345
+2022-12-16,Compute Engine,332
+2022-12-16,Cloud Storage,238
+2022-12-16,BigQuery,198
+2022-12-16,Cloud Functions,433
+2022-12-16,Operations,406
+2022-12-17,Compute Engine,470
+2022-12-17,Cloud Storage,568
+2022-12-17,BigQuery,1952
+2022-12-17,Cloud Functions,378
+2022-12-17,Operations,456
+2022-12-18,Compute Engine,246
+2022-12-18,Cloud Storage,1620
+2022-12-18,BigQuery,208
+2022-12-18,Cloud Functions,346
+2022-12-18,Operations,452
+2022-12-19,Compute Engine,158
+2022-12-19,Cloud Storage,141
+2022-12-19,BigQuery,391
+2022-12-19,Cloud Functions,261
+2022-12-19,Operations,289
+2022-12-20,Compute Engine,472
+2022-12-20,Cloud Storage,174
+2022-12-20,BigQuery,112
+2022-12-20,Cloud Functions,146
+2022-12-20,Operations,552
+2022-12-21,Compute Engine,176
+2022-12-21,Cloud Storage,312
+2022-12-21,BigQuery,223
+2022-12-21,Cloud Functions,569
+2022-12-21,Operations,512
+2022-12-22,Compute Engine,155
+2022-12-22,Cloud Storage,251
+2022-12-22,BigQuery,583
+2022-12-22,Cloud Functions,380
+2022-12-22,Operations,1643
+2022-12-23,Compute Engine,102
+2022-12-23,Cloud Storage,308
+2022-12-23,BigQuery,390
+2022-12-23,Cloud Functions,475
+2022-12-23,Operations,324
+2022-12-24,Compute Engine,453
+2022-12-24,Cloud Storage,291
+2022-12-24,BigQuery,343
+2022-12-24,Cloud Functions,369
+2022-12-24,Operations,436
+2022-12-25,Compute Engine,380
+2022-12-25,Cloud Storage,291
+2022-12-25,BigQuery,436
+2022-12-25,Cloud Functions,1322
+2022-12-25,Operations,930
+2022-12-26,Compute Engine,452
+2022-12-26,Cloud Storage,462
+2022-12-26,BigQuery,159
+2022-12-26,Cloud Functions,382
+2022-12-26,Operations,221
+2022-12-27,Compute Engine,575
+2022-12-27,Cloud Storage,417
+2022-12-27,BigQuery,299
+2022-12-27,Cloud Functions,364
+2022-12-27,Operations,249
+2022-12-28,Compute Engine,327
+2022-12-28,Cloud Storage,216
+2022-12-28,BigQuery,527
+2022-12-28,Cloud Functions,1146
+2022-12-28,Operations,431
+2022-12-29,Compute Engine,277
+2022-12-29,Cloud Storage,223
+2022-12-29,BigQuery,249
+2022-12-29,Cloud Functions,188
+2022-12-29,Operations,125
+2022-12-30,Compute Engine,191
+2022-12-30,Cloud Storage,207
+2022-12-30,BigQuery,420
+2022-12-30,Cloud Functions,165
+2022-12-30,Operations,479
+2022-12-31,Compute Engine,504
+2022-12-31,Cloud Storage,488
+2022-12-31,BigQuery,281
+2022-12-31,Cloud Functions,1713
+2022-12-31,Operations,73
+2023-01-01,Compute Engine,345
+2023-01-01,Cloud Storage,315
+2023-01-01,BigQuery,322
+2023-01-01,Cloud Functions,305
+2023-01-01,Operations,568
+2023-01-02,Compute Engine,393
+2023-01-02,Cloud Storage,170
+2023-01-02,BigQuery,341
+2023-01-02,Cloud Functions,276
+2023-01-02,Operations,391
+2023-01-03,Compute Engine,482
+2023-01-03,Cloud Storage,346
+2023-01-03,BigQuery,265
+2023-01-03,Cloud Functions,547
+2023-01-03,Operations,329
+2023-01-04,Compute Engine,369
+2023-01-04,Cloud Storage,346
+2023-01-04,BigQuery,313
+2023-01-04,Cloud Functions,466
+2023-01-04,Operations,406
+2023-01-05,Compute Engine,172
+2023-01-05,Cloud Storage,387
+2023-01-05,BigQuery,315
+2023-01-05,Cloud Functions,539
+2023-01-05,Operations,490
+2023-01-06,Compute Engine,512
+2023-01-06,Cloud Storage,430
+2023-01-06,BigQuery,190
+2023-01-06,Cloud Functions,490
+2023-01-06,Operations,589
+2023-01-07,Compute Engine,366
+2023-01-07,Cloud Storage,507
+2023-01-07,BigQuery,556
+2023-01-07,Cloud Functions,585
+2023-01-07,Operations,531
+2023-01-08,Compute Engine,571
+2023-01-08,Cloud Storage,513
+2023-01-08,BigQuery,446
+2023-01-08,Cloud Functions,593
+2023-01-08,Operations,189
+2023-01-09,Compute Engine,322
+2023-01-09,Cloud Storage,704
+2023-01-09,BigQuery,395
+2023-01-09,Cloud Functions,517
+2023-01-09,Operations,579
+2023-01-10,Compute Engine,491
+2023-01-10,Cloud Storage,526
+2023-01-10,BigQuery,497
+2023-01-10,Cloud Functions,316
+2023-01-10,Operations,532
+2023-01-11,Compute Engine,289
+2023-01-11,Cloud Storage,427
+2023-01-11,BigQuery,642
+2023-01-11,Cloud Functions,376
+2023-01-11,Operations,445
+2023-01-12,Compute Engine,338
+2023-01-12,Cloud Storage,318
+2023-01-12,BigQuery,272
+2023-01-12,Cloud Functions,295
+2023-01-12,Operations,437
+2023-01-13,Compute Engine,519
+2023-01-13,Cloud Storage,410
+2023-01-13,BigQuery,476
+2023-01-13,Cloud Functions,435
+2023-01-13,Operations,566
+2023-01-14,Compute Engine,456
+2023-01-14,Cloud Storage,551
+2023-01-14,BigQuery,348
+2023-01-14,Cloud Functions,453
+2023-01-14,Operations,427
+2023-01-15,Compute Engine,344
+2023-01-15,Cloud Storage,389
+2023-01-15,BigQuery,184
+2023-01-15,Cloud Functions,1621
+2023-01-15,Operations,436
+2023-01-16,Compute Engine,477
+2023-01-16,Cloud Storage,285
+2023-01-16,BigQuery,464
+2023-01-16,Cloud Functions,440
+2023-01-16,Operations,606
+2023-01-17,Compute Engine,517
+2023-01-17,Cloud Storage,469
+2023-01-17,BigQuery,319
+2023-01-17,Cloud Functions,462
+2023-01-17,Operations,195
+2023-01-18,Compute Engine,1686
+2023-01-18,Cloud Storage,579
+2023-01-18,BigQuery,260
+2023-01-18,Cloud Functions,506
+2023-01-18,Operations,467
+2023-01-19,Compute Engine,435
+2023-01-19,Cloud Storage,302
+2023-01-19,BigQuery,272
+2023-01-19,Cloud Functions,412
+2023-01-19,Operations,479
+2023-01-20,Compute Engine,619
+2023-01-20,Cloud Storage,288
+2023-01-20,BigQuery,306
+2023-01-20,Cloud Functions,277
+2023-01-20,Operations,415
+2023-01-21,Compute Engine,337
+2023-01-21,Cloud Storage,469
+2023-01-21,BigQuery,325
+2023-01-21,Cloud Functions,310
+2023-01-21,Operations,261
+2023-01-22,Compute Engine,550
+2023-01-22,Cloud Storage,290
+2023-01-22,BigQuery,353
+2023-01-22,Cloud Functions,406
+2023-01-22,Operations,330
+2023-01-23,Compute Engine,475
+2023-01-23,Cloud Storage,1684
+2023-01-23,BigQuery,465
+2023-01-23,Cloud Functions,177
+2023-01-23,Operations,546
+2023-01-24,Compute Engine,401
+2023-01-24,Cloud Storage,121
+2023-01-24,BigQuery,287
+2023-01-24,Cloud Functions,357
+2023-01-24,Operations,460
+2023-01-25,Compute Engine,284
+2023-01-25,Cloud Storage,281
+2023-01-25,BigQuery,182
+2023-01-25,Cloud Functions,549
+2023-01-25,Operations,558
+2023-01-26,Compute Engine,545
+2023-01-26,Cloud Storage,454
+2023-01-26,BigQuery,577
+2023-01-26,Cloud Functions,368
+2023-01-26,Operations,293
+2023-01-27,Compute Engine,465
+2023-01-27,Cloud Storage,558
+2023-01-27,BigQuery,462
+2023-01-27,Cloud Functions,404
+2023-01-27,Operations,387
+2023-01-28,Compute Engine,1048
+2023-01-28,Cloud Storage,619
+2023-01-28,BigQuery,247
+2023-01-28,Cloud Functions,380
+2023-01-28,Operations,563
+2023-01-29,Compute Engine,163
+2023-01-29,Cloud Storage,400
+2023-01-29,BigQuery,516
+2023-01-29,Cloud Functions,347
+2023-01-29,Operations,228
+2023-01-30,Compute Engine,530
+2023-01-30,Cloud Storage,158
+2023-01-30,BigQuery,302
+2023-01-30,Cloud Functions,242
+2023-01-30,Operations,631
+2023-01-31,Compute Engine,515
+2023-01-31,Cloud Storage,618
+2023-01-31,BigQuery,355
+2023-01-31,Cloud Functions,439
+2023-01-31,Operations,561
+2023-02-01,Compute Engine,446
+2023-02-01,Cloud Storage,355
+2023-02-01,BigQuery,731
+2023-02-01,Cloud Functions,280
+2023-02-01,Operations,320
+2023-02-02,Compute Engine,462
+2023-02-02,Cloud Storage,587
+2023-02-02,BigQuery,416
+2023-02-02,Cloud Functions,502
+2023-02-02,Operations,472
+2023-02-03,Compute Engine,533
+2023-02-03,Cloud Storage,396
+2023-02-03,BigQuery,1918
+2023-02-03,Cloud Functions,410
+2023-02-03,Operations,534
+2023-02-04,Compute Engine,568
+2023-02-04,Cloud Storage,585
+2023-02-04,BigQuery,526
+2023-02-04,Cloud Functions,155
+2023-02-04,Operations,416
+2023-02-05,Compute Engine,735
+2023-02-05,Cloud Storage,469
+2023-02-05,BigQuery,260
+2023-02-05,Cloud Functions,599
+2023-02-05,Operations,364
+2023-02-06,Compute Engine,487
+2023-02-06,Cloud Storage,316
+2023-02-06,BigQuery,589
+2023-02-06,Cloud Functions,433
+2023-02-06,Operations,595
+2023-02-07,Compute Engine,297
+2023-02-07,Cloud Storage,304
+2023-02-07,BigQuery,501
+2023-02-07,Cloud Functions,502
+2023-02-07,Operations,320
+2023-02-08,Compute Engine,575
+2023-02-08,Cloud Storage,635
+2023-02-08,BigQuery,221
+2023-02-08,Cloud Functions,292
+2023-02-08,Operations,255
+2023-02-09,Compute Engine,311
+2023-02-09,Cloud Storage,624
+2023-02-09,BigQuery,571
+2023-02-09,Cloud Functions,371
+2023-02-09,Operations,290
+2023-02-10,Compute Engine,691
+2023-02-10,Cloud Storage,1696
+2023-02-10,BigQuery,623
+2023-02-10,Cloud Functions,357
+2023-02-10,Operations,1164
+2023-02-11,Compute Engine,509
+2023-02-11,Cloud Storage,485
+2023-02-11,BigQuery,249
+2023-02-11,Cloud Functions,671
+2023-02-11,Operations,276
+2023-02-12,Compute Engine,565
+2023-02-12,Cloud Storage,667
+2023-02-12,BigQuery,370
+2023-02-12,Cloud Functions,511
+2023-02-12,Operations,545
+2023-02-13,Compute Engine,562
+2023-02-13,Cloud Storage,447
+2023-02-13,BigQuery,422
+2023-02-13,Cloud Functions,322
+2023-02-13,Operations,508
+2023-02-14,Compute Engine,464
+2023-02-14,Cloud Storage,234
+2023-02-14,BigQuery,622
+2023-02-14,Cloud Functions,505
+2023-02-14,Operations,556
+2023-02-15,Compute Engine,555
+2023-02-15,Cloud Storage,562
+2023-02-15,BigQuery,525
+2023-02-15,Cloud Functions,494
+2023-02-15,Operations,620
+2023-02-16,Compute Engine,436
+2023-02-16,Cloud Storage,380
+2023-02-16,BigQuery,504
+2023-02-16,Cloud Functions,360
+2023-02-16,Operations,311
+2023-02-17,Compute Engine,462
+2023-02-17,Cloud Storage,495
+2023-02-17,BigQuery,374
+2023-02-17,Cloud Functions,182
+2023-02-17,Operations,425
+2023-02-18,Compute Engine,577
+2023-02-18,Cloud Storage,469
+2023-02-18,BigQuery,604
+2023-02-18,Cloud Functions,665
+2023-02-18,Operations,529
+2023-02-19,Compute Engine,341
+2023-02-19,Cloud Storage,520
+2023-02-19,BigQuery,1025
+2023-02-19,Cloud Functions,1168
+2023-02-19,Operations,465
+2023-02-20,Compute Engine,526
+2023-02-20,Cloud Storage,202
+2023-02-20,BigQuery,425
+2023-02-20,Cloud Functions,487
+2023-02-20,Operations,403
+2023-02-21,Compute Engine,350
+2023-02-21,Cloud Storage,386
+2023-02-21,BigQuery,340
+2023-02-21,Cloud Functions,266
+2023-02-21,Operations,260
+2023-02-22,Compute Engine,227
+2023-02-22,Cloud Storage,466
+2023-02-22,BigQuery,551
+2023-02-22,Cloud Functions,273
+2023-02-22,Operations,462
+2023-02-23,Compute Engine,246
+2023-02-23,Cloud Storage,471
+2023-02-23,BigQuery,1527
+2023-02-23,Cloud Functions,363
+2023-02-23,Operations,308
+2023-02-24,Compute Engine,461
+2023-02-24,Cloud Storage,695
+2023-02-24,BigQuery,391
+2023-02-24,Cloud Functions,599
+2023-02-24,Operations,502
+2023-02-25,Compute Engine,208
+2023-02-25,Cloud Storage,321
+2023-02-25,BigQuery,497
+2023-02-25,Cloud Functions,220
+2023-02-25,Operations,324
+2023-02-26,Compute Engine,485
+2023-02-26,Cloud Storage,1404
+2023-02-26,BigQuery,349
+2023-02-26,Cloud Functions,436
+2023-02-26,Operations,357
+2023-02-27,Compute Engine,530
+2023-02-27,Cloud Storage,567
+2023-02-27,BigQuery,568
+2023-02-27,Cloud Functions,283
+2023-02-27,Operations,277
+2023-02-28,Compute Engine,491
+2023-02-28,Cloud Storage,582
+2023-02-28,BigQuery,430
+2023-02-28,Cloud Functions,250
+2023-02-28,Operations,505
+2023-03-01,Compute Engine,462
+2023-03-01,Cloud Storage,558
+2023-03-01,BigQuery,441
+2023-03-01,Cloud Functions,443
+2023-03-01,Operations,626
+2023-03-02,Compute Engine,184
+2023-03-02,Cloud Storage,468
+2023-03-02,BigQuery,338
+2023-03-02,Cloud Functions,1311
+2023-03-02,Operations,297
+2023-03-03,Compute Engine,515
+2023-03-03,Cloud Storage,463
+2023-03-03,BigQuery,489
+2023-03-03,Cloud Functions,368
+2023-03-03,Operations,320
+2023-03-04,Compute Engine,375
+2023-03-04,Cloud Storage,480
+2023-03-04,BigQuery,191
+2023-03-04,Cloud Functions,235
+2023-03-04,Operations,1423
+2023-03-05,Compute Engine,353
+2023-03-05,Cloud Storage,669
+2023-03-05,BigQuery,227
+2023-03-05,Cloud Functions,331
+2023-03-05,Operations,507
+2023-03-06,Compute Engine,486
+2023-03-06,Cloud Storage,359
+2023-03-06,BigQuery,241
+2023-03-06,Cloud Functions,226
+2023-03-06,Operations,271
+2023-03-07,Compute Engine,344
+2023-03-07,Cloud Storage,336
+2023-03-07,BigQuery,245
+2023-03-07,Cloud Functions,697
+2023-03-07,Operations,598
+2023-03-08,Compute Engine,400
+2023-03-08,Cloud Storage,488
+2023-03-08,BigQuery,587
+2023-03-08,Cloud Functions,413
+2023-03-08,Operations,307
+2023-03-09,Compute Engine,558
+2023-03-09,Cloud Storage,516
+2023-03-09,BigQuery,328
+2023-03-09,Cloud Functions,1337
+2023-03-09,Operations,1187
+2023-03-10,Compute Engine,444
+2023-03-10,Cloud Storage,364
+2023-03-10,BigQuery,505
+2023-03-10,Cloud Functions,591
+2023-03-10,Operations,281
+2023-03-11,Compute Engine,505
+2023-03-11,Cloud Storage,252
+2023-03-11,BigQuery,417
+2023-03-11,Cloud Functions,330
+2023-03-11,Operations,295
+2023-03-12,Compute Engine,213
+2023-03-12,Cloud Storage,415
+2023-03-12,BigQuery,418
+2023-03-12,Cloud Functions,325
+2023-03-12,Operations,687
+2023-03-13,Compute Engine,286
+2023-03-13,Cloud Storage,242
+2023-03-13,BigQuery,490
+2023-03-13,Cloud Functions,268
+2023-03-13,Operations,562
+2023-03-14,Compute Engine,265
+2023-03-14,Cloud Storage,413
+2023-03-14,BigQuery,366
+2023-03-14,Cloud Functions,387
+2023-03-14,Operations,411
+2023-03-15,Compute Engine,455
+2023-03-15,Cloud Storage,282
+2023-03-15,BigQuery,363
+2023-03-15,Cloud Functions,232
+2023-03-15,Operations,582
+2023-03-16,Compute Engine,366
+2023-03-16,Cloud Storage,599
+2023-03-16,BigQuery,337
+2023-03-16,Cloud Functions,536
+2023-03-16,Operations,272
+2023-03-17,Compute Engine,254
+2023-03-17,Cloud Storage,239
+2023-03-17,BigQuery,320
+2023-03-17,Cloud Functions,448
+2023-03-17,Operations,505
+2023-03-18,Compute Engine,322
+2023-03-18,Cloud Storage,425
+2023-03-18,BigQuery,642
+2023-03-18,Cloud Functions,621
+2023-03-18,Operations,301
+2023-03-19,Compute Engine,215
+2023-03-19,Cloud Storage,383
+2023-03-19,BigQuery,471
+2023-03-19,Cloud Functions,406
+2023-03-19,Operations,300
+2023-03-20,Compute Engine,298
+2023-03-20,Cloud Storage,447
+2023-03-20,BigQuery,528
+2023-03-20,Cloud Functions,230
+2023-03-20,Operations,519
+2023-03-21,Compute Engine,571
+2023-03-21,Cloud Storage,365
+2023-03-21,BigQuery,542
+2023-03-21,Cloud Functions,522
+2023-03-21,Operations,449
+2023-03-22,Compute Engine,179
+2023-03-22,Cloud Storage,443
+2023-03-22,BigQuery,468
+2023-03-22,Cloud Functions,358
+2023-03-22,Operations,305
+2023-03-23,Compute Engine,441
+2023-03-23,Cloud Storage,655
+2023-03-23,BigQuery,715
+2023-03-23,Cloud Functions,411
+2023-03-23,Operations,593
+2023-03-24,Compute Engine,315
+2023-03-24,Cloud Storage,346
+2023-03-24,BigQuery,1701
+2023-03-24,Cloud Functions,577
+2023-03-24,Operations,578
+2023-03-25,Compute Engine,482
+2023-03-25,Cloud Storage,581
+2023-03-25,BigQuery,511
+2023-03-25,Cloud Functions,593
+2023-03-25,Operations,247
+2023-03-26,Compute Engine,599
+2023-03-26,Cloud Storage,268
+2023-03-26,BigQuery,412
+2023-03-26,Cloud Functions,330
+2023-03-26,Operations,445
+2023-03-27,Compute Engine,428
+2023-03-27,Cloud Storage,463
+2023-03-27,BigQuery,217
+2023-03-27,Cloud Functions,560
+2023-03-27,Operations,402
+2023-03-28,Compute Engine,584
+2023-03-28,Cloud Storage,309
+2023-03-28,BigQuery,1354
+2023-03-28,Cloud Functions,494
+2023-03-28,Operations,653
+2023-03-29,Compute Engine,228
+2023-03-29,Cloud Storage,307
+2023-03-29,BigQuery,313
+2023-03-29,Cloud Functions,271
+2023-03-29,Operations,465
+2023-03-30,Compute Engine,469
+2023-03-30,Cloud Storage,278
+2023-03-30,BigQuery,546
+2023-03-30,Cloud Functions,324
+2023-03-30,Operations,496
+2023-03-31,Compute Engine,278
+2023-03-31,Cloud Storage,505
+2023-03-31,BigQuery,486
+2023-03-31,Cloud Functions,696
+2023-03-31,Operations,291
+2023-04-01,Compute Engine,317
+2023-04-01,Cloud Storage,281
+2023-04-01,BigQuery,481
+2023-04-01,Cloud Functions,423
+2023-04-01,Operations,440
+2023-04-02,Compute Engine,545
+2023-04-02,Cloud Storage,626
+2023-04-02,BigQuery,621
+2023-04-02,Cloud Functions,481
+2023-04-02,Operations,494
+2023-04-03,Compute Engine,485
+2023-04-03,Cloud Storage,383
+2023-04-03,BigQuery,333
+2023-04-03,Cloud Functions,607
+2023-04-03,Operations,277
+2023-04-04,Compute Engine,314
+2023-04-04,Cloud Storage,361
+2023-04-04,BigQuery,209
+2023-04-04,Cloud Functions,562
+2023-04-04,Operations,230
+2023-04-05,Compute Engine,373
+2023-04-05,Cloud Storage,255
+2023-04-05,BigQuery,435
+2023-04-05,Cloud Functions,489
+2023-04-05,Operations,379
+2023-04-06,Compute Engine,401
+2023-04-06,Cloud Storage,154
+2023-04-06,BigQuery,274
+2023-04-06,Cloud Functions,396
+2023-04-06,Operations,545
+2023-04-07,Compute Engine,601
+2023-04-07,Cloud Storage,265
+2023-04-07,BigQuery,349
+2023-04-07,Cloud Functions,591
+2023-04-07,Operations,327
+2023-04-08,Compute Engine,452
+2023-04-08,Cloud Storage,483
+2023-04-08,BigQuery,326
+2023-04-08,Cloud Functions,525
+2023-04-08,Operations,410
+2023-04-09,Compute Engine,422
+2023-04-09,Cloud Storage,492
+2023-04-09,BigQuery,368
+2023-04-09,Cloud Functions,1658
+2023-04-09,Operations,485
+2023-04-10,Compute Engine,532
+2023-04-10,Cloud Storage,564
+2023-04-10,BigQuery,354
+2023-04-10,Cloud Functions,432
+2023-04-10,Operations,395
+2023-04-11,Compute Engine,573
+2023-04-11,Cloud Storage,564
+2023-04-11,BigQuery,278
+2023-04-11,Cloud Functions,547
+2023-04-11,Operations,449
+2023-04-12,Compute Engine,346
+2023-04-12,Cloud Storage,942
+2023-04-12,BigQuery,337
+2023-04-12,Cloud Functions,342
+2023-04-12,Operations,307
+2023-04-13,Compute Engine,247
+2023-04-13,Cloud Storage,650
+2023-04-13,BigQuery,282
+2023-04-13,Cloud Functions,497
+2023-04-13,Operations,485
+2023-04-14,Compute Engine,598
+2023-04-14,Cloud Storage,599
+2023-04-14,BigQuery,621
+2023-04-14,Cloud Functions,642
+2023-04-14,Operations,446
+2023-04-15,Compute Engine,1536
+2023-04-15,Cloud Storage,584
+2023-04-15,BigQuery,360
+2023-04-15,Cloud Functions,243
+2023-04-15,Operations,170
+2023-04-16,Compute Engine,341
+2023-04-16,Cloud Storage,330
+2023-04-16,BigQuery,288
+2023-04-16,Cloud Functions,671
+2023-04-16,Operations,270
+2023-04-17,Compute Engine,604
+2023-04-17,Cloud Storage,446
+2023-04-17,BigQuery,503
+2023-04-17,Cloud Functions,1218
+2023-04-17,Operations,314
+2023-04-18,Compute Engine,434
+2023-04-18,Cloud Storage,565
+2023-04-18,BigQuery,448
+2023-04-18,Cloud Functions,208
+2023-04-18,Operations,295
+2023-04-19,Compute Engine,355
+2023-04-19,Cloud Storage,259
+2023-04-19,BigQuery,620
+2023-04-19,Cloud Functions,1226
+2023-04-19,Operations,428
+2023-04-20,Compute Engine,368
+2023-04-20,Cloud Storage,1252
+2023-04-20,BigQuery,492
+2023-04-20,Cloud Functions,163
+2023-04-20,Operations,413
+2023-04-21,Compute Engine,388
+2023-04-21,Cloud Storage,396
+2023-04-21,BigQuery,540
+2023-04-21,Cloud Functions,473
+2023-04-21,Operations,325
+2023-04-22,Compute Engine,586
+2023-04-22,Cloud Storage,506
+2023-04-22,BigQuery,552
+2023-04-22,Cloud Functions,248
+2023-04-22,Operations,1727
+2023-04-23,Compute Engine,191
+2023-04-23,Cloud Storage,388
+2023-04-23,BigQuery,465
+2023-04-23,Cloud Functions,307
+2023-04-23,Operations,644
+2023-04-24,Compute Engine,452
+2023-04-24,Cloud Storage,437
+2023-04-24,BigQuery,586
+2023-04-24,Cloud Functions,566
+2023-04-24,Operations,639
+2023-04-25,Compute Engine,594
+2023-04-25,Cloud Storage,540
+2023-04-25,BigQuery,257
+2023-04-25,Cloud Functions,632
+2023-04-25,Operations,500
+2023-04-26,Compute Engine,519
+2023-04-26,Cloud Storage,593
+2023-04-26,BigQuery,466
+2023-04-26,Cloud Functions,537
+2023-04-26,Operations,380
+2023-04-27,Compute Engine,457
+2023-04-27,Cloud Storage,380
+2023-04-27,BigQuery,453
+2023-04-27,Cloud Functions,154
+2023-04-27,Operations,486
+2023-04-28,Compute Engine,415
+2023-04-28,Cloud Storage,327
+2023-04-28,BigQuery,532
+2023-04-28,Cloud Functions,528
+2023-04-28,Operations,469
+2023-04-29,Compute Engine,679
+2023-04-29,Cloud Storage,1220
+2023-04-29,BigQuery,280
+2023-04-29,Cloud Functions,366
+2023-04-29,Operations,472
+2023-04-30,Compute Engine,625
+2023-04-30,Cloud Storage,452
+2023-04-30,BigQuery,610
+2023-04-30,Cloud Functions,613
+2023-04-30,Operations,370
+2023-05-01,Compute Engine,370
+2023-05-01,Cloud Storage,583
+2023-05-01,BigQuery,474
+2023-05-01,Cloud Functions,398
+2023-05-01,Operations,371
+2023-05-02,Compute Engine,540
+2023-05-02,Cloud Storage,608
+2023-05-02,BigQuery,429
+2023-05-02,Cloud Functions,264
+2023-05-02,Operations,572
+2023-05-03,Compute Engine,218
+2023-05-03,Cloud Storage,698
+2023-05-03,BigQuery,249
+2023-05-03,Cloud Functions,626
+2023-05-03,Operations,447
+2023-05-04,Compute Engine,410
+2023-05-04,Cloud Storage,380
+2023-05-04,BigQuery,604
+2023-05-04,Cloud Functions,358
+2023-05-04,Operations,345
+2023-05-05,Compute Engine,694
+2023-05-05,Cloud Storage,460
+2023-05-05,BigQuery,543
+2023-05-05,Cloud Functions,502
+2023-05-05,Operations,302
+2023-05-06,Compute Engine,459
+2023-05-06,Cloud Storage,633
+2023-05-06,BigQuery,212
+2023-05-06,Cloud Functions,426
+2023-05-06,Operations,1533
+2023-05-07,Compute Engine,570
+2023-05-07,Cloud Storage,255
+2023-05-07,BigQuery,383
+2023-05-07,Cloud Functions,577
+2023-05-07,Operations,399
+2023-05-08,Compute Engine,364
+2023-05-08,Cloud Storage,369
+2023-05-08,BigQuery,648
+2023-05-08,Cloud Functions,377
+2023-05-08,Operations,497
+2023-05-09,Compute Engine,505
+2023-05-09,Cloud Storage,348
+2023-05-09,BigQuery,496
+2023-05-09,Cloud Functions,203
+2023-05-09,Operations,548
+2023-05-10,Compute Engine,459
+2023-05-10,Cloud Storage,505
+2023-05-10,BigQuery,529
+2023-05-10,Cloud Functions,346
+2023-05-10,Operations,270
+2023-05-11,Compute Engine,202
+2023-05-11,Cloud Storage,553
+2023-05-11,BigQuery,230
+2023-05-11,Cloud Functions,556
+2023-05-11,Operations,327
+2023-05-12,Compute Engine,449
+2023-05-12,Cloud Storage,330
+2023-05-12,BigQuery,261
+2023-05-12,Cloud Functions,675
+2023-05-12,Operations,350
+2023-05-13,Compute Engine,1156
+2023-05-13,Cloud Storage,490
+2023-05-13,BigQuery,397
+2023-05-13,Cloud Functions,349
+2023-05-13,Operations,327
+2023-05-14,Compute Engine,992
+2023-05-14,Cloud Storage,405
+2023-05-14,BigQuery,577
+2023-05-14,Cloud Functions,230
+2023-05-14,Operations,235
+2023-05-15,Compute Engine,668
+2023-05-15,Cloud Storage,355
+2023-05-15,BigQuery,572
+2023-05-15,Cloud Functions,476
+2023-05-15,Operations,616
+2023-05-16,Compute Engine,465
+2023-05-16,Cloud Storage,110
+2023-05-16,BigQuery,1805
+2023-05-16,Cloud Functions,436
+2023-05-16,Operations,348
+2023-05-17,Compute Engine,494
+2023-05-17,Cloud Storage,252
+2023-05-17,BigQuery,465
+2023-05-17,Cloud Functions,323
+2023-05-17,Operations,316
+2023-05-18,Compute Engine,345
+2023-05-18,Cloud Storage,486
+2023-05-18,BigQuery,549
+2023-05-18,Cloud Functions,302
+2023-05-18,Operations,586
+2023-05-19,Compute Engine,332
+2023-05-19,Cloud Storage,264
+2023-05-19,BigQuery,535
+2023-05-19,Cloud Functions,419
+2023-05-19,Operations,279
+2023-05-20,Compute Engine,602
+2023-05-20,Cloud Storage,340
+2023-05-20,BigQuery,533
+2023-05-20,Cloud Functions,1630
+2023-05-20,Operations,360
+2023-05-21,Compute Engine,341
+2023-05-21,Cloud Storage,384
+2023-05-21,BigQuery,677
+2023-05-21,Cloud Functions,520
+2023-05-21,Operations,452
+2023-05-22,Compute Engine,214
+2023-05-22,Cloud Storage,1267
+2023-05-22,BigQuery,387
+2023-05-22,Cloud Functions,545
+2023-05-22,Operations,629
+2023-05-23,Compute Engine,412
+2023-05-23,Cloud Storage,581
+2023-05-23,BigQuery,243
+2023-05-23,Cloud Functions,456
+2023-05-23,Operations,409
+2023-05-24,Compute Engine,406
+2023-05-24,Cloud Storage,460
+2023-05-24,BigQuery,601
+2023-05-24,Cloud Functions,610
+2023-05-24,Operations,376
+2023-05-25,Compute Engine,533
+2023-05-25,Cloud Storage,376
+2023-05-25,BigQuery,622
+2023-05-25,Cloud Functions,414
+2023-05-25,Operations,302
+2023-05-26,Compute Engine,580
+2023-05-26,Cloud Storage,434
+2023-05-26,BigQuery,493
+2023-05-26,Cloud Functions,287
+2023-05-26,Operations,499
+2023-05-27,Compute Engine,454
+2023-05-27,Cloud Storage,448
+2023-05-27,BigQuery,463
+2023-05-27,Cloud Functions,672
+2023-05-27,Operations,535
+2023-05-28,Compute Engine,413
+2023-05-28,Cloud Storage,611
+2023-05-28,BigQuery,219
+2023-05-28,Cloud Functions,568
+2023-05-28,Operations,474
+2023-05-29,Compute Engine,439
+2023-05-29,Cloud Storage,484
+2023-05-29,BigQuery,430
+2023-05-29,Cloud Functions,472
+2023-05-29,Operations,263
+2023-05-30,Compute Engine,231
+2023-05-30,Cloud Storage,473
+2023-05-30,BigQuery,501
+2023-05-30,Cloud Functions,577
+2023-05-30,Operations,350
+2023-05-31,Compute Engine,449
+2023-05-31,Cloud Storage,667
+2023-05-31,BigQuery,1917
+2023-05-31,Cloud Functions,477
+2023-05-31,Operations,645
+2023-06-01,Compute Engine,669
+2023-06-01,Cloud Storage,466
+2023-06-01,BigQuery,401
+2023-06-01,Cloud Functions,602
+2023-06-01,Operations,279
+2023-06-02,Compute Engine,568
+2023-06-02,Cloud Storage,519
+2023-06-02,BigQuery,277
+2023-06-02,Cloud Functions,527
+2023-06-02,Operations,515
+2023-06-03,Compute Engine,281
+2023-06-03,Cloud Storage,208
+2023-06-03,BigQuery,1252
+2023-06-03,Cloud Functions,1252
+2023-06-03,Operations,482
+2023-06-04,Compute Engine,525
+2023-06-04,Cloud Storage,1682
+2023-06-04,BigQuery,395
+2023-06-04,Cloud Functions,450
+2023-06-04,Operations,268
+2023-06-05,Compute Engine,380
+2023-06-05,Cloud Storage,564
+2023-06-05,BigQuery,633
+2023-06-05,Cloud Functions,272
+2023-06-05,Operations,497
+2023-06-06,Compute Engine,423
+2023-06-06,Cloud Storage,371
+2023-06-06,BigQuery,394
+2023-06-06,Cloud Functions,679
+2023-06-06,Operations,285
+2023-06-07,Compute Engine,391
+2023-06-07,Cloud Storage,212
+2023-06-07,BigQuery,251
+2023-06-07,Cloud Functions,332
+2023-06-07,Operations,555
+2023-06-08,Compute Engine,496
+2023-06-08,Cloud Storage,473
+2023-06-08,BigQuery,426
+2023-06-08,Cloud Functions,410
+2023-06-08,Operations,620
+2023-06-09,Compute Engine,243
+2023-06-09,Cloud Storage,187
+2023-06-09,BigQuery,407
+2023-06-09,Cloud Functions,655
+2023-06-09,Operations,217
+2023-06-10,Compute Engine,282
+2023-06-10,Cloud Storage,552
+2023-06-10,BigQuery,453
+2023-06-10,Cloud Functions,335
+2023-06-10,Operations,323
+2023-06-11,Compute Engine,172
+2023-06-11,Cloud Storage,288
+2023-06-11,BigQuery,336
+2023-06-11,Cloud Functions,264
+2023-06-11,Operations,299
+2023-06-12,Compute Engine,544
+2023-06-12,Cloud Storage,568
+2023-06-12,BigQuery,573
+2023-06-12,Cloud Functions,311
+2023-06-12,Operations,365
+2023-06-13,Compute Engine,433
+2023-06-13,Cloud Storage,446
+2023-06-13,BigQuery,278
+2023-06-13,Cloud Functions,524
+2023-06-13,Operations,326
+2023-06-14,Compute Engine,354
+2023-06-14,Cloud Storage,480
+2023-06-14,BigQuery,301
+2023-06-14,Cloud Functions,303
+2023-06-14,Operations,467
+2023-06-15,Compute Engine,408
+2023-06-15,Cloud Storage,444
+2023-06-15,BigQuery,665
+2023-06-15,Cloud Functions,559
+2023-06-15,Operations,486
+2023-06-16,Compute Engine,293
+2023-06-16,Cloud Storage,463
+2023-06-16,BigQuery,660
+2023-06-16,Cloud Functions,590
+2023-06-16,Operations,416
+2023-06-17,Compute Engine,503
+2023-06-17,Cloud Storage,531
+2023-06-17,BigQuery,322
+2023-06-17,Cloud Functions,1354
+2023-06-17,Operations,469
+2023-06-18,Compute Engine,384
+2023-06-18,Cloud Storage,398
+2023-06-18,BigQuery,471
+2023-06-18,Cloud Functions,581
+2023-06-18,Operations,305
+2023-06-19,Compute Engine,545
+2023-06-19,Cloud Storage,298
+2023-06-19,BigQuery,478
+2023-06-19,Cloud Functions,428
+2023-06-19,Operations,265
+2023-06-20,Compute Engine,401
+2023-06-20,Cloud Storage,308
+2023-06-20,BigQuery,289
+2023-06-20,Cloud Functions,550
+2023-06-20,Operations,205
+2023-06-21,Compute Engine,296
+2023-06-21,Cloud Storage,432
+2023-06-21,BigQuery,454
+2023-06-21,Cloud Functions,1482
+2023-06-21,Operations,592
+2023-06-22,Compute Engine,519
+2023-06-22,Cloud Storage,371
+2023-06-22,BigQuery,269
+2023-06-22,Cloud Functions,415
+2023-06-22,Operations,264
+2023-06-23,Compute Engine,524
+2023-06-23,Cloud Storage,481
+2023-06-23,BigQuery,383
+2023-06-23,Cloud Functions,521
+2023-06-23,Operations,557
+2023-06-24,Compute Engine,409
+2023-06-24,Cloud Storage,414
+2023-06-24,BigQuery,609
+2023-06-24,Cloud Functions,360
+2023-06-24,Operations,375
+2023-06-25,Compute Engine,417
+2023-06-25,Cloud Storage,237
+2023-06-25,BigQuery,565
+2023-06-25,Cloud Functions,1458
+2023-06-25,Operations,528
+2023-06-26,Compute Engine,558
+2023-06-26,Cloud Storage,515
+2023-06-26,BigQuery,600
+2023-06-26,Cloud Functions,488
+2023-06-26,Operations,438
+2023-06-27,Compute Engine,390
+2023-06-27,Cloud Storage,542
+2023-06-27,BigQuery,633
+2023-06-27,Cloud Functions,401
+2023-06-27,Operations,374
+2023-06-28,Compute Engine,261
+2023-06-28,Cloud Storage,267
+2023-06-28,BigQuery,536
+2023-06-28,Cloud Functions,548
+2023-06-28,Operations,513
+2023-06-29,Compute Engine,345
+2023-06-29,Cloud Storage,427
+2023-06-29,BigQuery,631
+2023-06-29,Cloud Functions,521
+2023-06-29,Operations,382
+2023-06-30,Compute Engine,250
+2023-06-30,Cloud Storage,1783
+2023-06-30,BigQuery,575
+2023-06-30,Cloud Functions,600
+2023-06-30,Operations,321
+2023-07-01,Compute Engine,545
+2023-07-01,Cloud Storage,319
+2023-07-01,BigQuery,380
+2023-07-01,Cloud Functions,474
+2023-07-01,Operations,683
+2023-07-02,Compute Engine,382
+2023-07-02,Cloud Storage,521
+2023-07-02,BigQuery,404
+2023-07-02,Cloud Functions,514
+2023-07-02,Operations,493
+2023-07-03,Compute Engine,474
+2023-07-03,Cloud Storage,379
+2023-07-03,BigQuery,418
+2023-07-03,Cloud Functions,317
+2023-07-03,Operations,425
+2023-07-04,Compute Engine,439
+2023-07-04,Cloud Storage,321
+2023-07-04,BigQuery,487
+2023-07-04,Cloud Functions,272
+2023-07-04,Operations,495
+2023-07-05,Compute Engine,619
+2023-07-05,Cloud Storage,328
+2023-07-05,BigQuery,252
+2023-07-05,Cloud Functions,229
+2023-07-05,Operations,1216
+2023-07-06,Compute Engine,344
+2023-07-06,Cloud Storage,263
+2023-07-06,BigQuery,343
+2023-07-06,Cloud Functions,462
+2023-07-06,Operations,451
+2023-07-07,Compute Engine,548
+2023-07-07,Cloud Storage,513
+2023-07-07,BigQuery,313
+2023-07-07,Cloud Functions,417
+2023-07-07,Operations,410
+2023-07-08,Compute Engine,512
+2023-07-08,Cloud Storage,290
+2023-07-08,BigQuery,344
+2023-07-08,Cloud Functions,572
+2023-07-08,Operations,478
+2023-07-09,Compute Engine,468
+2023-07-09,Cloud Storage,631
+2023-07-09,BigQuery,332
+2023-07-09,Cloud Functions,696
+2023-07-09,Operations,258
+2023-07-10,Compute Engine,436
+2023-07-10,Cloud Storage,287
+2023-07-10,BigQuery,450
+2023-07-10,Cloud Functions,394
+2023-07-10,Operations,334
+2023-07-11,Compute Engine,483
+2023-07-11,Cloud Storage,425
+2023-07-11,BigQuery,295
+2023-07-11,Cloud Functions,1807
+2023-07-11,Operations,399
+2023-07-12,Compute Engine,228
+2023-07-12,Cloud Storage,620
+2023-07-12,BigQuery,478
+2023-07-12,Cloud Functions,169
+2023-07-12,Operations,216
+2023-07-13,Compute Engine,661
+2023-07-13,Cloud Storage,615
+2023-07-13,BigQuery,1595
+2023-07-13,Cloud Functions,426
+2023-07-13,Operations,518
+2023-07-14,Compute Engine,490
+2023-07-14,Cloud Storage,470
+2023-07-14,BigQuery,606
+2023-07-14,Cloud Functions,409
+2023-07-14,Operations,262
+2023-07-15,Compute Engine,408
+2023-07-15,Cloud Storage,337
+2023-07-15,BigQuery,362
+2023-07-15,Cloud Functions,478
+2023-07-15,Operations,575
+2023-07-16,Compute Engine,322
+2023-07-16,Cloud Storage,698
+2023-07-16,BigQuery,499
+2023-07-16,Cloud Functions,535
+2023-07-16,Operations,533
+2023-07-17,Compute Engine,509
+2023-07-17,Cloud Storage,316
+2023-07-17,BigQuery,467
+2023-07-17,Cloud Functions,428
+2023-07-17,Operations,461
+2023-07-18,Compute Engine,1211
+2023-07-18,Cloud Storage,474
+2023-07-18,BigQuery,600
+2023-07-18,Cloud Functions,541
+2023-07-18,Operations,315
+2023-07-19,Compute Engine,317
+2023-07-19,Cloud Storage,319
+2023-07-19,BigQuery,547
+2023-07-19,Cloud Functions,467
+2023-07-19,Operations,191
+2023-07-20,Compute Engine,620
+2023-07-20,Cloud Storage,157
+2023-07-20,BigQuery,485
+2023-07-20,Cloud Functions,467
+2023-07-20,Operations,309
+2023-07-21,Compute Engine,683
+2023-07-21,Cloud Storage,204
+2023-07-21,BigQuery,1897
+2023-07-21,Cloud Functions,795
+2023-07-21,Operations,350
+2023-07-22,Compute Engine,516
+2023-07-22,Cloud Storage,492
+2023-07-22,BigQuery,299
+2023-07-22,Cloud Functions,206
+2023-07-22,Operations,635
+2023-07-23,Compute Engine,1766
+2023-07-23,Cloud Storage,433
+2023-07-23,BigQuery,1081
+2023-07-23,Cloud Functions,226
+2023-07-23,Operations,261
+2023-07-24,Compute Engine,644
+2023-07-24,Cloud Storage,539
+2023-07-24,BigQuery,644
+2023-07-24,Cloud Functions,297
+2023-07-24,Operations,224
+2023-07-25,Compute Engine,604
+2023-07-25,Cloud Storage,544
+2023-07-25,BigQuery,691
+2023-07-25,Cloud Functions,514
+2023-07-25,Operations,384
+2023-07-26,Compute Engine,320
+2023-07-26,Cloud Storage,460
+2023-07-26,BigQuery,279
+2023-07-26,Cloud Functions,349
+2023-07-26,Operations,373
+2023-07-27,Compute Engine,308
+2023-07-27,Cloud Storage,659
+2023-07-27,BigQuery,537
+2023-07-27,Cloud Functions,560
+2023-07-27,Operations,536
+2023-07-28,Compute Engine,665
+2023-07-28,Cloud Storage,432
+2023-07-28,BigQuery,1455
+2023-07-28,Cloud Functions,367
+2023-07-28,Operations,548
+2023-07-29,Compute Engine,468
+2023-07-29,Cloud Storage,470
+2023-07-29,BigQuery,639
+2023-07-29,Cloud Functions,324
+2023-07-29,Operations,463
+2023-07-30,Compute Engine,342
+2023-07-30,Cloud Storage,569
+2023-07-30,BigQuery,184
+2023-07-30,Cloud Functions,602
+2023-07-30,Operations,386
+2023-07-31,Compute Engine,203
+2023-07-31,Cloud Storage,405
+2023-07-31,BigQuery,332
+2023-07-31,Cloud Functions,421
+2023-07-31,Operations,265
+2023-08-01,Compute Engine,2009
+2023-08-01,Cloud Storage,410
+2023-08-01,BigQuery,416
+2023-08-01,Cloud Functions,498
+2023-08-01,Operations,434
+2023-08-02,Compute Engine,391
+2023-08-02,Cloud Storage,593
+2023-08-02,BigQuery,342
+2023-08-02,Cloud Functions,310
+2023-08-02,Operations,556
+2023-08-03,Compute Engine,353
+2023-08-03,Cloud Storage,508
+2023-08-03,BigQuery,549
+2023-08-03,Cloud Functions,275
+2023-08-03,Operations,359
+2023-08-04,Compute Engine,495
+2023-08-04,Cloud Storage,333
+2023-08-04,BigQuery,604
+2023-08-04,Cloud Functions,528
+2023-08-04,Operations,576
+2023-08-05,Compute Engine,463
+2023-08-05,Cloud Storage,440
+2023-08-05,BigQuery,442
+2023-08-05,Cloud Functions,246
+2023-08-05,Operations,342
+2023-08-06,Compute Engine,429
+2023-08-06,Cloud Storage,490
+2023-08-06,BigQuery,311
+2023-08-06,Cloud Functions,577
+2023-08-06,Operations,191
+2023-08-07,Compute Engine,382
+2023-08-07,Cloud Storage,394
+2023-08-07,BigQuery,550
+2023-08-07,Cloud Functions,494
+2023-08-07,Operations,542
+2023-08-08,Compute Engine,1266
+2023-08-08,Cloud Storage,359
+2023-08-08,BigQuery,665
+2023-08-08,Cloud Functions,350
+2023-08-08,Operations,457
+2023-08-09,Compute Engine,480
+2023-08-09,Cloud Storage,422
+2023-08-09,BigQuery,600
+2023-08-09,Cloud Functions,383
+2023-08-09,Operations,519
+2023-08-10,Compute Engine,554
+2023-08-10,Cloud Storage,456
+2023-08-10,BigQuery,245
+2023-08-10,Cloud Functions,365
+2023-08-10,Operations,653
+2023-08-11,Compute Engine,599
+2023-08-11,Cloud Storage,544
+2023-08-11,BigQuery,936
+2023-08-11,Cloud Functions,632
+2023-08-11,Operations,309
+2023-08-12,Compute Engine,501
+2023-08-12,Cloud Storage,331
+2023-08-12,BigQuery,295
+2023-08-12,Cloud Functions,206
+2023-08-12,Operations,568
+2023-08-13,Compute Engine,571
+2023-08-13,Cloud Storage,563
+2023-08-13,BigQuery,339
+2023-08-13,Cloud Functions,701
+2023-08-13,Operations,579
+2023-08-14,Compute Engine,272
+2023-08-14,Cloud Storage,588
+2023-08-14,BigQuery,255
+2023-08-14,Cloud Functions,599
+2023-08-14,Operations,544
+2023-08-15,Compute Engine,583
+2023-08-15,Cloud Storage,276
+2023-08-15,BigQuery,424
+2023-08-15,Cloud Functions,542
+2023-08-15,Operations,700
+2023-08-16,Compute Engine,614
+2023-08-16,Cloud Storage,480
+2023-08-16,BigQuery,281
+2023-08-16,Cloud Functions,463
+2023-08-16,Operations,548
+2023-08-17,Compute Engine,409
+2023-08-17,Cloud Storage,493
+2023-08-17,BigQuery,318
+2023-08-17,Cloud Functions,1068
+2023-08-17,Operations,432
+2023-08-18,Compute Engine,430
+2023-08-18,Cloud Storage,2023
+2023-08-18,BigQuery,153
+2023-08-18,Cloud Functions,526
+2023-08-18,Operations,276
+2023-08-19,Compute Engine,370
+2023-08-19,Cloud Storage,327
+2023-08-19,BigQuery,468
+2023-08-19,Cloud Functions,1272
+2023-08-19,Operations,548
+2023-08-20,Compute Engine,616
+2023-08-20,Cloud Storage,598
+2023-08-20,BigQuery,335
+2023-08-20,Cloud Functions,270
+2023-08-20,Operations,438
+2023-08-21,Compute Engine,535
+2023-08-21,Cloud Storage,539
+2023-08-21,BigQuery,512
+2023-08-21,Cloud Functions,197
+2023-08-21,Operations,544
+2023-08-22,Compute Engine,559
+2023-08-22,Cloud Storage,636
+2023-08-22,BigQuery,551
+2023-08-22,Cloud Functions,528
+2023-08-22,Operations,2023
+2023-08-23,Compute Engine,525
+2023-08-23,Cloud Storage,333
+2023-08-23,BigQuery,501
+2023-08-23,Cloud Functions,484
+2023-08-23,Operations,584
+2023-08-24,Compute Engine,630
+2023-08-24,Cloud Storage,532
+2023-08-24,BigQuery,613
+2023-08-24,Cloud Functions,346
+2023-08-24,Operations,614
+2023-08-25,Compute Engine,442
+2023-08-25,Cloud Storage,468
+2023-08-25,BigQuery,374
+2023-08-25,Cloud Functions,450
+2023-08-25,Operations,429
+2023-08-26,Compute Engine,406
+2023-08-26,Cloud Storage,534
+2023-08-26,BigQuery,341
+2023-08-26,Cloud Functions,294
+2023-08-26,Operations,511
+2023-08-27,Compute Engine,214
+2023-08-27,Cloud Storage,372
+2023-08-27,BigQuery,440
+2023-08-27,Cloud Functions,349
+2023-08-27,Operations,485
+2023-08-28,Compute Engine,466
+2023-08-28,Cloud Storage,396
+2023-08-28,BigQuery,394
+2023-08-28,Cloud Functions,408
+2023-08-28,Operations,294
+2023-08-29,Compute Engine,392
+2023-08-29,Cloud Storage,618
+2023-08-29,BigQuery,390
+2023-08-29,Cloud Functions,631
+2023-08-29,Operations,492
+2023-08-30,Compute Engine,622
+2023-08-30,Cloud Storage,313
+2023-08-30,BigQuery,481
+2023-08-30,Cloud Functions,275
+2023-08-30,Operations,328
+2023-08-31,Compute Engine,444
+2023-08-31,Cloud Storage,625
+2023-08-31,BigQuery,1482
+2023-08-31,Cloud Functions,403
+2023-08-31,Operations,585
+2023-09-01,Compute Engine,445
+2023-09-01,Cloud Storage,240
+2023-09-01,BigQuery,327
+2023-09-01,Cloud Functions,268
+2023-09-01,Operations,395
+2023-09-02,Compute Engine,706
+2023-09-02,Cloud Storage,494
+2023-09-02,BigQuery,575
+2023-09-02,Cloud Functions,429
+2023-09-02,Operations,411
+2023-09-03,Compute Engine,321
+2023-09-03,Cloud Storage,271
+2023-09-03,BigQuery,1940
+2023-09-03,Cloud Functions,569
+2023-09-03,Operations,622
+2023-09-04,Compute Engine,416
+2023-09-04,Cloud Storage,426
+2023-09-04,BigQuery,583
+2023-09-04,Cloud Functions,282
+2023-09-04,Operations,424
+2023-09-05,Compute Engine,383
+2023-09-05,Cloud Storage,573
+2023-09-05,BigQuery,561
+2023-09-05,Cloud Functions,443
+2023-09-05,Operations,473
+2023-09-06,Compute Engine,699
+2023-09-06,Cloud Storage,534
+2023-09-06,BigQuery,661
+2023-09-06,Cloud Functions,298
+2023-09-06,Operations,559
+2023-09-07,Compute Engine,403
+2023-09-07,Cloud Storage,447
+2023-09-07,BigQuery,381
+2023-09-07,Cloud Functions,338
+2023-09-07,Operations,553
+2023-09-08,Compute Engine,343
+2023-09-08,Cloud Storage,294
+2023-09-08,BigQuery,415
+2023-09-08,Cloud Functions,304
+2023-09-08,Operations,400
+2023-09-09,Compute Engine,202
+2023-09-09,Cloud Storage,1668
+2023-09-09,BigQuery,459
+2023-09-09,Cloud Functions,1575
+2023-09-09,Operations,374
+2023-09-10,Compute Engine,458
+2023-09-10,Cloud Storage,391
+2023-09-10,BigQuery,407
+2023-09-10,Cloud Functions,405
+2023-09-10,Operations,252
+2023-09-11,Compute Engine,326
+2023-09-11,Cloud Storage,351
+2023-09-11,BigQuery,497
+2023-09-11,Cloud Functions,535
+2023-09-11,Operations,465
+2023-09-12,Compute Engine,266
+2023-09-12,Cloud Storage,471
+2023-09-12,BigQuery,545
+2023-09-12,Cloud Functions,367
+2023-09-12,Operations,403
+2023-09-13,Compute Engine,304
+2023-09-13,Cloud Storage,141
+2023-09-13,BigQuery,272
+2023-09-13,Cloud Functions,604
+2023-09-13,Operations,443
+2023-09-14,Compute Engine,335
+2023-09-14,Cloud Storage,357
+2023-09-14,BigQuery,343
+2023-09-14,Cloud Functions,529
+2023-09-14,Operations,255
+2023-09-15,Compute Engine,434
+2023-09-15,Cloud Storage,509
+2023-09-15,BigQuery,244
+2023-09-15,Cloud Functions,568
+2023-09-15,Operations,406
+2023-09-16,Compute Engine,273
+2023-09-16,Cloud Storage,519
+2023-09-16,BigQuery,438
+2023-09-16,Cloud Functions,518
+2023-09-16,Operations,600
+2023-09-17,Compute Engine,429
+2023-09-17,Cloud Storage,291
+2023-09-17,BigQuery,495
+2023-09-17,Cloud Functions,202
+2023-09-17,Operations,551
+2023-09-18,Compute Engine,452
+2023-09-18,Cloud Storage,530
+2023-09-18,BigQuery,468
+2023-09-18,Cloud Functions,461
+2023-09-18,Operations,390
+2023-09-19,Compute Engine,363
+2023-09-19,Cloud Storage,423
+2023-09-19,BigQuery,246
+2023-09-19,Cloud Functions,431
+2023-09-19,Operations,634
+2023-09-20,Compute Engine,657
+2023-09-20,Cloud Storage,474
+2023-09-20,BigQuery,521
+2023-09-20,Cloud Functions,542
+2023-09-20,Operations,205
+2023-09-21,Compute Engine,301
+2023-09-21,Cloud Storage,700
+2023-09-21,BigQuery,634
+2023-09-21,Cloud Functions,260
+2023-09-21,Operations,514
+2023-09-22,Compute Engine,364
+2023-09-22,Cloud Storage,276
+2023-09-22,BigQuery,451
+2023-09-22,Cloud Functions,385
+2023-09-22,Operations,710
+2023-09-23,Compute Engine,717
+2023-09-23,Cloud Storage,317
+2023-09-23,BigQuery,265
+2023-09-23,Cloud Functions,321
+2023-09-23,Operations,565
+2023-09-24,Compute Engine,335
+2023-09-24,Cloud Storage,351
+2023-09-24,BigQuery,540
+2023-09-24,Cloud Functions,256
+2023-09-24,Operations,248
+2023-09-25,Compute Engine,349
+2023-09-25,Cloud Storage,327
+2023-09-25,BigQuery,439
+2023-09-25,Cloud Functions,470
+2023-09-25,Operations,502
+2023-09-26,Compute Engine,201
+2023-09-26,Cloud Storage,397
+2023-09-26,BigQuery,554
+2023-09-26,Cloud Functions,348
+2023-09-26,Operations,487
+2023-09-27,Compute Engine,596
+2023-09-27,Cloud Storage,338
+2023-09-27,BigQuery,393
+2023-09-27,Cloud Functions,357
+2023-09-27,Operations,633
+2023-09-28,Compute Engine,575
+2023-09-28,Cloud Storage,464
+2023-09-28,BigQuery,434
+2023-09-28,Cloud Functions,636
+2023-09-28,Operations,280
+2023-09-29,Compute Engine,636
+2023-09-29,Cloud Storage,355
+2023-09-29,BigQuery,589
+2023-09-29,Cloud Functions,378
+2023-09-29,Operations,353
+2023-09-30,Compute Engine,354
+2023-09-30,Cloud Storage,326
+2023-09-30,BigQuery,516
+2023-09-30,Cloud Functions,407
+2023-09-30,Operations,467
+2023-10-01,Compute Engine,1258
+2023-10-01,Cloud Storage,627
+2023-10-01,BigQuery,458
+2023-10-01,Cloud Functions,329
+2023-10-01,Operations,329
+2023-10-02,Compute Engine,428
+2023-10-02,Cloud Storage,417
+2023-10-02,BigQuery,1214
+2023-10-02,Cloud Functions,282
+2023-10-02,Operations,391
+2023-10-03,Compute Engine,416
+2023-10-03,Cloud Storage,558
+2023-10-03,BigQuery,579
+2023-10-03,Cloud Functions,366
+2023-10-03,Operations,369
+2023-10-04,Compute Engine,437
+2023-10-04,Cloud Storage,292
+2023-10-04,BigQuery,251
+2023-10-04,Cloud Functions,253
+2023-10-04,Operations,753
+2023-10-05,Compute Engine,444
+2023-10-05,Cloud Storage,362
+2023-10-05,BigQuery,608
+2023-10-05,Cloud Functions,421
+2023-10-05,Operations,568
+2023-10-06,Compute Engine,512
+2023-10-06,Cloud Storage,254
+2023-10-06,BigQuery,476
+2023-10-06,Cloud Functions,484
+2023-10-06,Operations,556
+2023-10-07,Compute Engine,310
+2023-10-07,Cloud Storage,645
+2023-10-07,BigQuery,516
+2023-10-07,Cloud Functions,605
+2023-10-07,Operations,445
+2023-10-08,Compute Engine,445
+2023-10-08,Cloud Storage,240
+2023-10-08,BigQuery,293
+2023-10-08,Cloud Functions,426
+2023-10-08,Operations,728
+2023-10-09,Compute Engine,607
+2023-10-09,Cloud Storage,642
+2023-10-09,BigQuery,389
+2023-10-09,Cloud Functions,590
+2023-10-09,Operations,506
+2023-10-10,Compute Engine,451
+2023-10-10,Cloud Storage,454
+2023-10-10,BigQuery,420
+2023-10-10,Cloud Functions,1426
+2023-10-10,Operations,444
+2023-10-11,Compute Engine,560
+2023-10-11,Cloud Storage,440
+2023-10-11,BigQuery,256
+2023-10-11,Cloud Functions,483
+2023-10-11,Operations,339
+2023-10-12,Compute Engine,377
+2023-10-12,Cloud Storage,237
+2023-10-12,BigQuery,556
+2023-10-12,Cloud Functions,472
+2023-10-12,Operations,463
+2023-10-13,Compute Engine,565
+2023-10-13,Cloud Storage,490
+2023-10-13,BigQuery,271
+2023-10-13,Cloud Functions,487
+2023-10-13,Operations,572
+2023-10-14,Compute Engine,525
+2023-10-14,Cloud Storage,523
+2023-10-14,BigQuery,416
+2023-10-14,Cloud Functions,469
+2023-10-14,Operations,661
+2023-10-15,Compute Engine,329
+2023-10-15,Cloud Storage,629
+2023-10-15,BigQuery,526
+2023-10-15,Cloud Functions,952
+2023-10-15,Operations,1175
+2023-10-16,Compute Engine,291
+2023-10-16,Cloud Storage,1598
+2023-10-16,BigQuery,611
+2023-10-16,Cloud Functions,434
+2023-10-16,Operations,282
+2023-10-17,Compute Engine,367
+2023-10-17,Cloud Storage,633
+2023-10-17,BigQuery,419
+2023-10-17,Cloud Functions,326
+2023-10-17,Operations,533
+2023-10-18,Compute Engine,587
+2023-10-18,Cloud Storage,523
+2023-10-18,BigQuery,355
+2023-10-18,Cloud Functions,232
+2023-10-18,Operations,271
+2023-10-19,Compute Engine,379
+2023-10-19,Cloud Storage,527
+2023-10-19,BigQuery,523
+2023-10-19,Cloud Functions,396
+2023-10-19,Operations,349
+2023-10-20,Compute Engine,403
+2023-10-20,Cloud Storage,562
+2023-10-20,BigQuery,603
+2023-10-20,Cloud Functions,395
+2023-10-20,Operations,1810
+2023-10-21,Compute Engine,225
+2023-10-21,Cloud Storage,421
+2023-10-21,BigQuery,362
+2023-10-21,Cloud Functions,408
+2023-10-21,Operations,600
+2023-10-22,Compute Engine,369
+2023-10-22,Cloud Storage,531
+2023-10-22,BigQuery,387
+2023-10-22,Cloud Functions,435
+2023-10-22,Operations,1095
+2023-10-23,Compute Engine,305
+2023-10-23,Cloud Storage,251
+2023-10-23,BigQuery,477
+2023-10-23,Cloud Functions,605
+2023-10-23,Operations,429
+2023-10-24,Compute Engine,353
+2023-10-24,Cloud Storage,404
+2023-10-24,BigQuery,523
+2023-10-24,Cloud Functions,507
+2023-10-24,Operations,184
+2023-10-25,Compute Engine,455
+2023-10-25,Cloud Storage,200
+2023-10-25,BigQuery,322
+2023-10-25,Cloud Functions,310
+2023-10-25,Operations,248
+2023-10-26,Compute Engine,546
+2023-10-26,Cloud Storage,655
+2023-10-26,BigQuery,406
+2023-10-26,Cloud Functions,260
+2023-10-26,Operations,486
+2023-10-27,Compute Engine,470
+2023-10-27,Cloud Storage,1090
+2023-10-27,BigQuery,473
+2023-10-27,Cloud Functions,361
+2023-10-27,Operations,298
+2023-10-28,Compute Engine,460
+2023-10-28,Cloud Storage,429
+2023-10-28,BigQuery,464
+2023-10-28,Cloud Functions,604
+2023-10-28,Operations,350
+2023-10-29,Compute Engine,459
+2023-10-29,Cloud Storage,642
+2023-10-29,BigQuery,442
+2023-10-29,Cloud Functions,256
+2023-10-29,Operations,408
+2023-10-30,Compute Engine,224
+2023-10-30,Cloud Storage,295
+2023-10-30,BigQuery,540
+2023-10-30,Cloud Functions,227
+2023-10-30,Operations,281
+2023-10-31,Compute Engine,523
+2023-10-31,Cloud Storage,513
+2023-10-31,BigQuery,274
+2023-10-31,Cloud Functions,184
+2023-10-31,Operations,561
+2023-11-01,Compute Engine,502
+2023-11-01,Cloud Storage,535
+2023-11-01,BigQuery,469
+2023-11-01,Cloud Functions,529
+2023-11-01,Operations,274
+2023-11-02,Compute Engine,546
+2023-11-02,Cloud Storage,547
+2023-11-02,BigQuery,193
+2023-11-02,Cloud Functions,471
+2023-11-02,Operations,417
+2023-11-03,Compute Engine,545
+2023-11-03,Cloud Storage,424
+2023-11-03,BigQuery,579
+2023-11-03,Cloud Functions,410
+2023-11-03,Operations,557
+2023-11-04,Compute Engine,465
+2023-11-04,Cloud Storage,510
+2023-11-04,BigQuery,344
+2023-11-04,Cloud Functions,441
+2023-11-04,Operations,483
+2023-11-05,Compute Engine,276
+2023-11-05,Cloud Storage,443
+2023-11-05,BigQuery,388
+2023-11-05,Cloud Functions,445
+2023-11-05,Operations,618
+2023-11-06,Compute Engine,490
+2023-11-06,Cloud Storage,466
+2023-11-06,BigQuery,607
+2023-11-06,Cloud Functions,490
+2023-11-06,Operations,425
+2023-11-07,Compute Engine,374
+2023-11-07,Cloud Storage,576
+2023-11-07,BigQuery,516
+2023-11-07,Cloud Functions,555
+2023-11-07,Operations,330
+2023-11-08,Compute Engine,469
+2023-11-08,Cloud Storage,224
+2023-11-08,BigQuery,425
+2023-11-08,Cloud Functions,321
+2023-11-08,Operations,316
+2023-11-09,Compute Engine,528
+2023-11-09,Cloud Storage,1337
+2023-11-09,BigQuery,586
+2023-11-09,Cloud Functions,1710
+2023-11-09,Operations,469
+2023-11-10,Compute Engine,1629
+2023-11-10,Cloud Storage,638
+2023-11-10,BigQuery,363
+2023-11-10,Cloud Functions,535
+2023-11-10,Operations,439
+2023-11-11,Compute Engine,538
+2023-11-11,Cloud Storage,487
+2023-11-11,BigQuery,374
+2023-11-11,Cloud Functions,351
+2023-11-11,Operations,370
+2023-11-12,Compute Engine,223
+2023-11-12,Cloud Storage,557
+2023-11-12,BigQuery,241
+2023-11-12,Cloud Functions,168
+2023-11-12,Operations,366
+2023-11-13,Compute Engine,475
+2023-11-13,Cloud Storage,269
+2023-11-13,BigQuery,359
+2023-11-13,Cloud Functions,546
+2023-11-13,Operations,267
+2023-11-14,Compute Engine,392
+2023-11-14,Cloud Storage,688
+2023-11-14,BigQuery,650
+2023-11-14,Cloud Functions,414
+2023-11-14,Operations,376
+2023-11-15,Compute Engine,272
+2023-11-15,Cloud Storage,534
+2023-11-15,BigQuery,498
+2023-11-15,Cloud Functions,540
+2023-11-15,Operations,556
+2023-11-16,Compute Engine,608
+2023-11-16,Cloud Storage,579
+2023-11-16,BigQuery,414
+2023-11-16,Cloud Functions,204
+2023-11-16,Operations,1060
+2023-11-17,Compute Engine,323
+2023-11-17,Cloud Storage,354
+2023-11-17,BigQuery,438
+2023-11-17,Cloud Functions,221
+2023-11-17,Operations,353
+2023-11-18,Compute Engine,655
+2023-11-18,Cloud Storage,434
+2023-11-18,BigQuery,1603
+2023-11-18,Cloud Functions,547
+2023-11-18,Operations,231
+2023-11-19,Compute Engine,223
+2023-11-19,Cloud Storage,182
+2023-11-19,BigQuery,396
+2023-11-19,Cloud Functions,373
+2023-11-19,Operations,320
+2023-11-20,Compute Engine,637
+2023-11-20,Cloud Storage,561
+2023-11-20,BigQuery,401
+2023-11-20,Cloud Functions,429
+2023-11-20,Operations,460
+2023-11-21,Compute Engine,626
+2023-11-21,Cloud Storage,494
+2023-11-21,BigQuery,240
+2023-11-21,Cloud Functions,313
+2023-11-21,Operations,451
+2023-11-22,Compute Engine,350
+2023-11-22,Cloud Storage,370
+2023-11-22,BigQuery,640
+2023-11-22,Cloud Functions,601
+2023-11-22,Operations,1290
+2023-11-23,Compute Engine,196
+2023-11-23,Cloud Storage,251
+2023-11-23,BigQuery,314
+2023-11-23,Cloud Functions,611
+2023-11-23,Operations,454
+2023-11-24,Compute Engine,1558
+2023-11-24,Cloud Storage,373
+2023-11-24,BigQuery,240
+2023-11-24,Cloud Functions,519
+2023-11-24,Operations,633
+2023-11-25,Compute Engine,405
+2023-11-25,Cloud Storage,1613
+2023-11-25,BigQuery,500
+2023-11-25,Cloud Functions,441
+2023-11-25,Operations,250
+2023-11-26,Compute Engine,161
+2023-11-26,Cloud Storage,586
+2023-11-26,BigQuery,647
+2023-11-26,Cloud Functions,331
+2023-11-26,Operations,357
+2023-11-27,Compute Engine,497
+2023-11-27,Cloud Storage,282
+2023-11-27,BigQuery,396
+2023-11-27,Cloud Functions,281
+2023-11-27,Operations,298
+2023-11-28,Compute Engine,502
+2023-11-28,Cloud Storage,552
+2023-11-28,BigQuery,485
+2023-11-28,Cloud Functions,265
+2023-11-28,Operations,357
+2023-11-29,Compute Engine,277
+2023-11-29,Cloud Storage,637
+2023-11-29,BigQuery,290
+2023-11-29,Cloud Functions,335
+2023-11-29,Operations,414
+2023-11-30,Compute Engine,390
+2023-11-30,Cloud Storage,481
+2023-11-30,BigQuery,309
+2023-11-30,Cloud Functions,361
+2023-11-30,Operations,362
+2023-12-01,Compute Engine,475
+2023-12-01,Cloud Storage,516
+2023-12-01,BigQuery,391
+2023-12-01,Cloud Functions,266
+2023-12-01,Operations,591
+2023-12-02,Compute Engine,300
+2023-12-02,Cloud Storage,257
+2023-12-02,BigQuery,475
+2023-12-02,Cloud Functions,271
+2023-12-02,Operations,424
+2023-12-03,Compute Engine,311
+2023-12-03,Cloud Storage,482
+2023-12-03,BigQuery,1702
+2023-12-03,Cloud Functions,442
+2023-12-03,Operations,478
+2023-12-04,Compute Engine,273
+2023-12-04,Cloud Storage,578
+2023-12-04,BigQuery,392
+2023-12-04,Cloud Functions,468
+2023-12-04,Operations,524
+2023-12-05,Compute Engine,323
+2023-12-05,Cloud Storage,423
+2023-12-05,BigQuery,1512
+2023-12-05,Cloud Functions,370
+2023-12-05,Operations,346
+2023-12-06,Compute Engine,512
+2023-12-06,Cloud Storage,374
+2023-12-06,BigQuery,316
+2023-12-06,Cloud Functions,431
+2023-12-06,Operations,483
+2023-12-07,Compute Engine,451
+2023-12-07,Cloud Storage,603
+2023-12-07,BigQuery,629
+2023-12-07,Cloud Functions,508
+2023-12-07,Operations,620
+2023-12-08,Compute Engine,578
+2023-12-08,Cloud Storage,351
+2023-12-08,BigQuery,428
+2023-12-08,Cloud Functions,487
+2023-12-08,Operations,602
+2023-12-09,Compute Engine,306
+2023-12-09,Cloud Storage,391
+2023-12-09,BigQuery,1503
+2023-12-09,Cloud Functions,356
+2023-12-09,Operations,556
+2023-12-10,Compute Engine,521
+2023-12-10,Cloud Storage,650
+2023-12-10,BigQuery,363
+2023-12-10,Cloud Functions,379
+2023-12-10,Operations,350
+2023-12-11,Compute Engine,602
+2023-12-11,Cloud Storage,413
+2023-12-11,BigQuery,402
+2023-12-11,Cloud Functions,268
+2023-12-11,Operations,341
+2023-12-12,Compute Engine,243
+2023-12-12,Cloud Storage,223
+2023-12-12,BigQuery,349
+2023-12-12,Cloud Functions,323
+2023-12-12,Operations,463
+2023-12-13,Compute Engine,210
+2023-12-13,Cloud Storage,239
+2023-12-13,BigQuery,303
+2023-12-13,Cloud Functions,532
+2023-12-13,Operations,479
+2023-12-14,Compute Engine,272
+2023-12-14,Cloud Storage,629
+2023-12-14,BigQuery,515
+2023-12-14,Cloud Functions,635
+2023-12-14,Operations,255
+2023-12-15,Compute Engine,502
+2023-12-15,Cloud Storage,375
+2023-12-15,BigQuery,432
+2023-12-15,Cloud Functions,391
+2023-12-15,Operations,412
+2023-12-16,Compute Engine,539
+2023-12-16,Cloud Storage,457
+2023-12-16,BigQuery,402
+2023-12-16,Cloud Functions,130
+2023-12-16,Operations,560
+2023-12-17,Compute Engine,198
+2023-12-17,Cloud Storage,313
+2023-12-17,BigQuery,575
+2023-12-17,Cloud Functions,443
+2023-12-17,Operations,665
+2023-12-18,Compute Engine,325
+2023-12-18,Cloud Storage,349
+2023-12-18,BigQuery,242
+2023-12-18,Cloud Functions,543
+2023-12-18,Operations,547
+2023-12-19,Compute Engine,577
+2023-12-19,Cloud Storage,526
+2023-12-19,BigQuery,225
+2023-12-19,Cloud Functions,230
+2023-12-19,Operations,399
+2023-12-20,Compute Engine,472
+2023-12-20,Cloud Storage,265
+2023-12-20,BigQuery,1150
+2023-12-20,Cloud Functions,219
+2023-12-20,Operations,324
+2023-12-21,Compute Engine,384
+2023-12-21,Cloud Storage,516
+2023-12-21,BigQuery,528
+2023-12-21,Cloud Functions,883
+2023-12-21,Operations,675
+2023-12-22,Compute Engine,193
+2023-12-22,Cloud Storage,267
+2023-12-22,BigQuery,564
+2023-12-22,Cloud Functions,433
+2023-12-22,Operations,518
+2023-12-23,Compute Engine,515
+2023-12-23,Cloud Storage,1640
+2023-12-23,BigQuery,340
+2023-12-23,Cloud Functions,248
+2023-12-23,Operations,352
+2023-12-24,Compute Engine,561
+2023-12-24,Cloud Storage,1040
+2023-12-24,BigQuery,1947
+2023-12-24,Cloud Functions,347
+2023-12-24,Operations,473
+2023-12-25,Compute Engine,219
+2023-12-25,Cloud Storage,249
+2023-12-25,BigQuery,456
+2023-12-25,Cloud Functions,1065
+2023-12-25,Operations,251
+2023-12-26,Compute Engine,281
+2023-12-26,Cloud Storage,597
+2023-12-26,BigQuery,386
+2023-12-26,Cloud Functions,558
+2023-12-26,Operations,257
+2023-12-27,Compute Engine,376
+2023-12-27,Cloud Storage,573
+2023-12-27,BigQuery,592
+2023-12-27,Cloud Functions,353
+2023-12-27,Operations,395
+2023-12-28,Compute Engine,220
+2023-12-28,Cloud Storage,575
+2023-12-28,BigQuery,538
+2023-12-28,Cloud Functions,1658
+2023-12-28,Operations,439
+2023-12-29,Compute Engine,549
+2023-12-29,Cloud Storage,363
+2023-12-29,BigQuery,651
+2023-12-29,Cloud Functions,531
+2023-12-29,Operations,196
+2023-12-30,Compute Engine,491
+2023-12-30,Cloud Storage,257
+2023-12-30,BigQuery,382
+2023-12-30,Cloud Functions,351
+2023-12-30,Operations,349
+2023-12-31,Compute Engine,603
+2023-12-31,Cloud Storage,560
+2023-12-31,BigQuery,428
+2023-12-31,Cloud Functions,367
+2023-12-31,Operations,154
+2024-01-01,Compute Engine,658
+2024-01-01,Cloud Storage,383
+2024-01-01,BigQuery,386
+2024-01-01,Cloud Functions,705
+2024-01-01,Operations,384
+2024-01-02,Compute Engine,372
+2024-01-02,Cloud Storage,350
+2024-01-02,BigQuery,672
+2024-01-02,Cloud Functions,624
+2024-01-02,Operations,538
+2024-01-03,Compute Engine,760
+2024-01-03,Cloud Storage,537
+2024-01-03,BigQuery,604
+2024-01-03,Cloud Functions,563
+2024-01-03,Operations,260
+2024-01-04,Compute Engine,777
+2024-01-04,Cloud Storage,692
+2024-01-04,BigQuery,596
+2024-01-04,Cloud Functions,356
+2024-01-04,Operations,556
+2024-01-05,Compute Engine,494
+2024-01-05,Cloud Storage,692
+2024-01-05,BigQuery,452
+2024-01-05,Cloud Functions,723
+2024-01-05,Operations,417
+2024-01-06,Compute Engine,638
+2024-01-06,Cloud Storage,830
+2024-01-06,BigQuery,654
+2024-01-06,Cloud Functions,741
+2024-01-06,Operations,463
+2024-01-07,Compute Engine,708
+2024-01-07,Cloud Storage,520
+2024-01-07,BigQuery,271
+2024-01-07,Cloud Functions,416
+2024-01-07,Operations,206
+2024-01-08,Compute Engine,348
+2024-01-08,Cloud Storage,332
+2024-01-08,BigQuery,631
+2024-01-08,Cloud Functions,312
+2024-01-08,Operations,1785
+2024-01-09,Compute Engine,609
+2024-01-09,Cloud Storage,425
+2024-01-09,BigQuery,362
+2024-01-09,Cloud Functions,670
+2024-01-09,Operations,696
+2024-01-10,Compute Engine,595
+2024-01-10,Cloud Storage,484
+2024-01-10,BigQuery,575
+2024-01-10,Cloud Functions,533
+2024-01-10,Operations,1332
+2024-01-11,Compute Engine,571
+2024-01-11,Cloud Storage,1383
+2024-01-11,BigQuery,353
+2024-01-11,Cloud Functions,567
+2024-01-11,Operations,678
+2024-01-12,Compute Engine,259
+2024-01-12,Cloud Storage,537
+2024-01-12,BigQuery,385
+2024-01-12,Cloud Functions,565
+2024-01-12,Operations,333
+2024-01-13,Compute Engine,378
+2024-01-13,Cloud Storage,468
+2024-01-13,BigQuery,539
+2024-01-13,Cloud Functions,342
+2024-01-13,Operations,1240
+2024-01-14,Compute Engine,591
+2024-01-14,Cloud Storage,598
+2024-01-14,BigQuery,401
+2024-01-14,Cloud Functions,490
+2024-01-14,Operations,352
+2024-01-15,Compute Engine,615
+2024-01-15,Cloud Storage,395
+2024-01-15,BigQuery,507
+2024-01-15,Cloud Functions,333
+2024-01-15,Operations,1232
+2024-01-16,Compute Engine,403
+2024-01-16,Cloud Storage,364
+2024-01-16,BigQuery,735
+2024-01-16,Cloud Functions,615
+2024-01-16,Operations,540
+2024-01-17,Compute Engine,556
+2024-01-17,Cloud Storage,1131
+2024-01-17,BigQuery,427
+2024-01-17,Cloud Functions,584
+2024-01-17,Operations,375
+2024-01-18,Compute Engine,419
+2024-01-18,Cloud Storage,1775
+2024-01-18,BigQuery,563
+2024-01-18,Cloud Functions,647
+2024-01-18,Operations,644
+2024-01-19,Compute Engine,394
+2024-01-19,Cloud Storage,427
+2024-01-19,BigQuery,593
+2024-01-19,Cloud Functions,596
+2024-01-19,Operations,564
+2024-01-20,Compute Engine,314
+2024-01-20,Cloud Storage,325
+2024-01-20,BigQuery,251
+2024-01-20,Cloud Functions,574
+2024-01-20,Operations,325
+2024-01-21,Compute Engine,576
+2024-01-21,Cloud Storage,719
+2024-01-21,BigQuery,538
+2024-01-21,Cloud Functions,357
+2024-01-21,Operations,386
+2024-01-22,Compute Engine,616
+2024-01-22,Cloud Storage,626
+2024-01-22,BigQuery,638
+2024-01-22,Cloud Functions,569
+2024-01-22,Operations,493
+2024-01-23,Compute Engine,546
+2024-01-23,Cloud Storage,625
+2024-01-23,BigQuery,309
+2024-01-23,Cloud Functions,412
+2024-01-23,Operations,644
+2024-01-24,Compute Engine,373
+2024-01-24,Cloud Storage,486
+2024-01-24,BigQuery,386
+2024-01-24,Cloud Functions,670
+2024-01-24,Operations,705
+2024-01-25,Compute Engine,314
+2024-01-25,Cloud Storage,323
+2024-01-25,BigQuery,503
+2024-01-25,Cloud Functions,544
+2024-01-25,Operations,1091
+2024-01-26,Compute Engine,437
+2024-01-26,Cloud Storage,378
+2024-01-26,BigQuery,663
+2024-01-26,Cloud Functions,620
+2024-01-26,Operations,1192
+2024-01-27,Compute Engine,497
+2024-01-27,Cloud Storage,709
+2024-01-27,BigQuery,573
+2024-01-27,Cloud Functions,508
+2024-01-27,Operations,721
+2024-01-28,Compute Engine,662
+2024-01-28,Cloud Storage,319
+2024-01-28,BigQuery,658
+2024-01-28,Cloud Functions,721
+2024-01-28,Operations,459
+2024-01-29,Compute Engine,601
+2024-01-29,Cloud Storage,519
+2024-01-29,BigQuery,1746
+2024-01-29,Cloud Functions,504
+2024-01-29,Operations,494
+2024-01-30,Compute Engine,681
+2024-01-30,Cloud Storage,601
+2024-01-30,BigQuery,607
+2024-01-30,Cloud Functions,613
+2024-01-30,Operations,736
+2024-01-31,Compute Engine,555
+2024-01-31,Cloud Storage,538
+2024-01-31,BigQuery,693
+2024-01-31,Cloud Functions,295
+2024-01-31,Operations,424
+2024-02-01,Compute Engine,402
+2024-02-01,Cloud Storage,398
+2024-02-01,BigQuery,618
+2024-02-01,Cloud Functions,415
+2024-02-01,Operations,474
+2024-02-02,Compute Engine,453
+2024-02-02,Cloud Storage,369
+2024-02-02,BigQuery,625
+2024-02-02,Cloud Functions,294
+2024-02-02,Operations,526
+2024-02-03,Compute Engine,557
+2024-02-03,Cloud Storage,667
+2024-02-03,BigQuery,582
+2024-02-03,Cloud Functions,473
+2024-02-03,Operations,702
+2024-02-04,Compute Engine,552
+2024-02-04,Cloud Storage,508
+2024-02-04,BigQuery,758
+2024-02-04,Cloud Functions,379
+2024-02-04,Operations,1528
+2024-02-05,Compute Engine,786
+2024-02-05,Cloud Storage,589
+2024-02-05,BigQuery,480
+2024-02-05,Cloud Functions,440
+2024-02-05,Operations,449
+2024-02-06,Compute Engine,679
+2024-02-06,Cloud Storage,399
+2024-02-06,BigQuery,350
+2024-02-06,Cloud Functions,679
+2024-02-06,Operations,336
+2024-02-07,Compute Engine,452
+2024-02-07,Cloud Storage,763
+2024-02-07,BigQuery,750
+2024-02-07,Cloud Functions,348
+2024-02-07,Operations,580
+2024-02-08,Compute Engine,531
+2024-02-08,Cloud Storage,473
+2024-02-08,BigQuery,384
+2024-02-08,Cloud Functions,542
+2024-02-08,Operations,549
+2024-02-09,Compute Engine,358
+2024-02-09,Cloud Storage,588
+2024-02-09,BigQuery,408
+2024-02-09,Cloud Functions,405
+2024-02-09,Operations,562
+2024-02-10,Compute Engine,701
+2024-02-10,Cloud Storage,1514
+2024-02-10,BigQuery,2140
+2024-02-10,Cloud Functions,444
+2024-02-10,Operations,572
+2024-02-11,Compute Engine,201
+2024-02-11,Cloud Storage,1831
+2024-02-11,BigQuery,397
+2024-02-11,Cloud Functions,510
+2024-02-11,Operations,395
+2024-02-12,Compute Engine,492
+2024-02-12,Cloud Storage,638
+2024-02-12,BigQuery,585
+2024-02-12,Cloud Functions,312
+2024-02-12,Operations,650
+2024-02-13,Compute Engine,1389
+2024-02-13,Cloud Storage,432
+2024-02-13,BigQuery,401
+2024-02-13,Cloud Functions,300
+2024-02-13,Operations,530
+2024-02-14,Compute Engine,583
+2024-02-14,Cloud Storage,379
+2024-02-14,BigQuery,233
+2024-02-14,Cloud Functions,463
+2024-02-14,Operations,752
+2024-02-15,Compute Engine,466
+2024-02-15,Cloud Storage,627
+2024-02-15,BigQuery,633
+2024-02-15,Cloud Functions,690
+2024-02-15,Operations,753
+2024-02-16,Compute Engine,543
+2024-02-16,Cloud Storage,456
+2024-02-16,BigQuery,281
+2024-02-16,Cloud Functions,949
+2024-02-16,Operations,492
+2024-02-17,Compute Engine,438
+2024-02-17,Cloud Storage,433
+2024-02-17,BigQuery,270
+2024-02-17,Cloud Functions,1091
+2024-02-17,Operations,436
+2024-02-18,Compute Engine,626
+2024-02-18,Cloud Storage,497
+2024-02-18,BigQuery,215
+2024-02-18,Cloud Functions,555
+2024-02-18,Operations,344
+2024-02-19,Compute Engine,398
+2024-02-19,Cloud Storage,418
+2024-02-19,BigQuery,271
+2024-02-19,Cloud Functions,560
+2024-02-19,Operations,454
+2024-02-20,Compute Engine,699
+2024-02-20,Cloud Storage,466
+2024-02-20,BigQuery,503
+2024-02-20,Cloud Functions,523
+2024-02-20,Operations,564
+2024-02-21,Compute Engine,530
+2024-02-21,Cloud Storage,502
+2024-02-21,BigQuery,614
+2024-02-21,Cloud Functions,656
+2024-02-21,Operations,338
+2024-02-22,Compute Engine,385
+2024-02-22,Cloud Storage,480
+2024-02-22,BigQuery,325
+2024-02-22,Cloud Functions,1487
+2024-02-22,Operations,257
+2024-02-23,Compute Engine,491
+2024-02-23,Cloud Storage,563
+2024-02-23,BigQuery,747
+2024-02-23,Cloud Functions,349
+2024-02-23,Operations,616
+2024-02-24,Compute Engine,546
+2024-02-24,Cloud Storage,287
+2024-02-24,BigQuery,533
+2024-02-24,Cloud Functions,609
+2024-02-24,Operations,722
+2024-02-25,Compute Engine,411
+2024-02-25,Cloud Storage,683
+2024-02-25,BigQuery,491
+2024-02-25,Cloud Functions,501
+2024-02-25,Operations,499
+2024-02-26,Compute Engine,612
+2024-02-26,Cloud Storage,513
+2024-02-26,BigQuery,483
+2024-02-26,Cloud Functions,729
+2024-02-26,Operations,426
+2024-02-27,Compute Engine,491
+2024-02-27,Cloud Storage,549
+2024-02-27,BigQuery,728
+2024-02-27,Cloud Functions,276
+2024-02-27,Operations,215
+2024-02-28,Compute Engine,331
+2024-02-28,Cloud Storage,705
+2024-02-28,BigQuery,724
+2024-02-28,Cloud Functions,378
+2024-02-28,Operations,384
+2024-02-29,Compute Engine,459
+2024-02-29,Cloud Storage,610
+2024-02-29,BigQuery,1726
+2024-02-29,Cloud Functions,544
+2024-02-29,Operations,741
+2024-03-01,Compute Engine,610
+2024-03-01,Cloud Storage,285
+2024-03-01,BigQuery,222
+2024-03-01,Cloud Functions,532
+2024-03-01,Operations,471
+2024-03-02,Compute Engine,557
+2024-03-02,Cloud Storage,494
+2024-03-02,BigQuery,1317
+2024-03-02,Cloud Functions,300
+2024-03-02,Operations,530
+2024-03-03,Compute Engine,395
+2024-03-03,Cloud Storage,372
+2024-03-03,BigQuery,634
+2024-03-03,Cloud Functions,449
+2024-03-03,Operations,663
+2024-03-04,Compute Engine,492
+2024-03-04,Cloud Storage,456
+2024-03-04,BigQuery,1584
+2024-03-04,Cloud Functions,507
+2024-03-04,Operations,287
+2024-03-05,Compute Engine,520
+2024-03-05,Cloud Storage,1369
+2024-03-05,BigQuery,351
+2024-03-05,Cloud Functions,512
+2024-03-05,Operations,408
+2024-03-06,Compute Engine,447
+2024-03-06,Cloud Storage,477
+2024-03-06,BigQuery,565
+2024-03-06,Cloud Functions,545
+2024-03-06,Operations,605
+2024-03-07,Compute Engine,426
+2024-03-07,Cloud Storage,644
+2024-03-07,BigQuery,1755
+2024-03-07,Cloud Functions,437
+2024-03-07,Operations,552
+2024-03-08,Compute Engine,546
+2024-03-08,Cloud Storage,415
+2024-03-08,BigQuery,360
+2024-03-08,Cloud Functions,586
+2024-03-08,Operations,492
+2024-03-09,Compute Engine,648
+2024-03-09,Cloud Storage,392
+2024-03-09,BigQuery,610
+2024-03-09,Cloud Functions,328
+2024-03-09,Operations,362
+2024-03-10,Compute Engine,498
+2024-03-10,Cloud Storage,496
+2024-03-10,BigQuery,462
+2024-03-10,Cloud Functions,478
+2024-03-10,Operations,482
+2024-03-11,Compute Engine,611
+2024-03-11,Cloud Storage,538
+2024-03-11,BigQuery,527
+2024-03-11,Cloud Functions,620
+2024-03-11,Operations,593
+2024-03-12,Compute Engine,1799
+2024-03-12,Cloud Storage,387
+2024-03-12,BigQuery,710
+2024-03-12,Cloud Functions,435
+2024-03-12,Operations,560
+2024-03-13,Compute Engine,666
+2024-03-13,Cloud Storage,590
+2024-03-13,BigQuery,290
+2024-03-13,Cloud Functions,576
+2024-03-13,Operations,669
+2024-03-14,Compute Engine,489
+2024-03-14,Cloud Storage,252
+2024-03-14,BigQuery,680
+2024-03-14,Cloud Functions,456
+2024-03-14,Operations,355
+2024-03-15,Compute Engine,505
+2024-03-15,Cloud Storage,699
+2024-03-15,BigQuery,705
+2024-03-15,Cloud Functions,1791
+2024-03-15,Operations,571
+2024-03-16,Compute Engine,409
+2024-03-16,Cloud Storage,489
+2024-03-16,BigQuery,644
+2024-03-16,Cloud Functions,443
+2024-03-16,Operations,453
+2024-03-17,Compute Engine,631
+2024-03-17,Cloud Storage,388
+2024-03-17,BigQuery,433
+2024-03-17,Cloud Functions,535
+2024-03-17,Operations,248
+2024-03-18,Compute Engine,626
+2024-03-18,Cloud Storage,417
+2024-03-18,BigQuery,397
+2024-03-18,Cloud Functions,390
+2024-03-18,Operations,760
+2024-03-19,Compute Engine,426
+2024-03-19,Cloud Storage,491
+2024-03-19,BigQuery,386
+2024-03-19,Cloud Functions,782
+2024-03-19,Operations,486
+2024-03-20,Compute Engine,698
+2024-03-20,Cloud Storage,289
+2024-03-20,BigQuery,373
+2024-03-20,Cloud Functions,471
+2024-03-20,Operations,479
+2024-03-21,Compute Engine,746
+2024-03-21,Cloud Storage,756
+2024-03-21,BigQuery,403
+2024-03-21,Cloud Functions,419
+2024-03-21,Operations,752
+2024-03-22,Compute Engine,710
+2024-03-22,Cloud Storage,365
+2024-03-22,BigQuery,1310
+2024-03-22,Cloud Functions,508
+2024-03-22,Operations,606
+2024-03-23,Compute Engine,566
+2024-03-23,Cloud Storage,350
+2024-03-23,BigQuery,654
+2024-03-23,Cloud Functions,668
+2024-03-23,Operations,558
+2024-03-24,Compute Engine,362
+2024-03-24,Cloud Storage,546
+2024-03-24,BigQuery,1872
+2024-03-24,Cloud Functions,584
+2024-03-24,Operations,460
+2024-03-25,Compute Engine,629
+2024-03-25,Cloud Storage,481
+2024-03-25,BigQuery,358
+2024-03-25,Cloud Functions,325
+2024-03-25,Operations,470
+2024-03-26,Compute Engine,536
+2024-03-26,Cloud Storage,448
+2024-03-26,BigQuery,568
+2024-03-26,Cloud Functions,471
+2024-03-26,Operations,641
+2024-03-27,Compute Engine,796
+2024-03-27,Cloud Storage,510
+2024-03-27,BigQuery,520
+2024-03-27,Cloud Functions,704
+2024-03-27,Operations,434
+2024-03-28,Compute Engine,479
+2024-03-28,Cloud Storage,1871
+2024-03-28,BigQuery,354
+2024-03-28,Cloud Functions,561
+2024-03-28,Operations,295
+2024-03-29,Compute Engine,507
+2024-03-29,Cloud Storage,417
+2024-03-29,BigQuery,498
+2024-03-29,Cloud Functions,743
+2024-03-29,Operations,449
+2024-03-30,Compute Engine,587
+2024-03-30,Cloud Storage,670
+2024-03-30,BigQuery,485
+2024-03-30,Cloud Functions,621
+2024-03-30,Operations,508
+2024-03-31,Compute Engine,675
+2024-03-31,Cloud Storage,466
+2024-03-31,BigQuery,549
+2024-03-31,Cloud Functions,1909
+2024-03-31,Operations,425
+2024-04-01,Compute Engine,541
+2024-04-01,Cloud Storage,335
+2024-04-01,BigQuery,592
+2024-04-01,Cloud Functions,305
+2024-04-01,Operations,630
+2024-04-02,Compute Engine,547
+2024-04-02,Cloud Storage,512
+2024-04-02,BigQuery,502
+2024-04-02,Cloud Functions,326
+2024-04-02,Operations,468
+2024-04-03,Compute Engine,533
+2024-04-03,Cloud Storage,518
+2024-04-03,BigQuery,605
+2024-04-03,Cloud Functions,1864
+2024-04-03,Operations,613
+2024-04-04,Compute Engine,232
+2024-04-04,Cloud Storage,661
+2024-04-04,BigQuery,619
+2024-04-04,Cloud Functions,481
+2024-04-04,Operations,706
+2024-04-05,Compute Engine,333
+2024-04-05,Cloud Storage,288
+2024-04-05,BigQuery,543
+2024-04-05,Cloud Functions,513
+2024-04-05,Operations,432
+2024-04-06,Compute Engine,705
+2024-04-06,Cloud Storage,581
+2024-04-06,BigQuery,418
+2024-04-06,Cloud Functions,506
+2024-04-06,Operations,595
+2024-04-07,Compute Engine,562
+2024-04-07,Cloud Storage,634
+2024-04-07,BigQuery,625
+2024-04-07,Cloud Functions,307
+2024-04-07,Operations,433
+2024-04-08,Compute Engine,525
+2024-04-08,Cloud Storage,318
+2024-04-08,BigQuery,657
+2024-04-08,Cloud Functions,648
+2024-04-08,Operations,429
+2024-04-09,Compute Engine,575
+2024-04-09,Cloud Storage,389
+2024-04-09,BigQuery,1612
+2024-04-09,Cloud Functions,944
+2024-04-09,Operations,585
+2024-04-10,Compute Engine,312
+2024-04-10,Cloud Storage,550
+2024-04-10,BigQuery,609
+2024-04-10,Cloud Functions,561
+2024-04-10,Operations,414
+2024-04-11,Compute Engine,663
+2024-04-11,Cloud Storage,548
+2024-04-11,BigQuery,623
+2024-04-11,Cloud Functions,531
+2024-04-11,Operations,334
+2024-04-12,Compute Engine,682
+2024-04-12,Cloud Storage,1510
+2024-04-12,BigQuery,513
+2024-04-12,Cloud Functions,648
+2024-04-12,Operations,425
+2024-04-13,Compute Engine,471
+2024-04-13,Cloud Storage,611
+2024-04-13,BigQuery,616
+2024-04-13,Cloud Functions,717
+2024-04-13,Operations,639
+2024-04-14,Compute Engine,730
+2024-04-14,Cloud Storage,183
+2024-04-14,BigQuery,1059
+2024-04-14,Cloud Functions,346
+2024-04-14,Operations,429
+2024-04-15,Compute Engine,395
+2024-04-15,Cloud Storage,439
+2024-04-15,BigQuery,517
+2024-04-15,Cloud Functions,441
+2024-04-15,Operations,546
+2024-04-16,Compute Engine,613
+2024-04-16,Cloud Storage,1403
+2024-04-16,BigQuery,434
+2024-04-16,Cloud Functions,246
+2024-04-16,Operations,439
+2024-04-17,Compute Engine,331
+2024-04-17,Cloud Storage,741
+2024-04-17,BigQuery,1477
+2024-04-17,Cloud Functions,628
+2024-04-17,Operations,741
+2024-04-18,Compute Engine,557
+2024-04-18,Cloud Storage,363
+2024-04-18,BigQuery,576
+2024-04-18,Cloud Functions,406
+2024-04-18,Operations,542
+2024-04-19,Compute Engine,624
+2024-04-19,Cloud Storage,548
+2024-04-19,BigQuery,704
+2024-04-19,Cloud Functions,450
+2024-04-19,Operations,314
+2024-04-20,Compute Engine,584
+2024-04-20,Cloud Storage,623
+2024-04-20,BigQuery,452
+2024-04-20,Cloud Functions,490
+2024-04-20,Operations,580
+2024-04-21,Compute Engine,518
+2024-04-21,Cloud Storage,690
+2024-04-21,BigQuery,641
+2024-04-21,Cloud Functions,368
+2024-04-21,Operations,684
+2024-04-22,Compute Engine,583
+2024-04-22,Cloud Storage,492
+2024-04-22,BigQuery,623
+2024-04-22,Cloud Functions,297
+2024-04-22,Operations,735
+2024-04-23,Compute Engine,562
+2024-04-23,Cloud Storage,320
+2024-04-23,BigQuery,396
+2024-04-23,Cloud Functions,506
+2024-04-23,Operations,285
+2024-04-24,Compute Engine,1798
+2024-04-24,Cloud Storage,614
+2024-04-24,BigQuery,700
+2024-04-24,Cloud Functions,725
+2024-04-24,Operations,415
+2024-04-25,Compute Engine,364
+2024-04-25,Cloud Storage,413
+2024-04-25,BigQuery,455
+2024-04-25,Cloud Functions,711
+2024-04-25,Operations,460
+2024-04-26,Compute Engine,424
+2024-04-26,Cloud Storage,551
+2024-04-26,BigQuery,591
+2024-04-26,Cloud Functions,355
+2024-04-26,Operations,384
+2024-04-27,Compute Engine,467
+2024-04-27,Cloud Storage,429
+2024-04-27,BigQuery,255
+2024-04-27,Cloud Functions,629
+2024-04-27,Operations,479
+2024-04-28,Compute Engine,482
+2024-04-28,Cloud Storage,434
+2024-04-28,BigQuery,487
+2024-04-28,Cloud Functions,463
+2024-04-28,Operations,544
+2024-04-29,Compute Engine,631
+2024-04-29,Cloud Storage,557
+2024-04-29,BigQuery,1507
+2024-04-29,Cloud Functions,534
+2024-04-29,Operations,371
+2024-04-30,Compute Engine,670
+2024-04-30,Cloud Storage,686
+2024-04-30,BigQuery,319
+2024-04-30,Cloud Functions,726
+2024-04-30,Operations,380
+2024-05-01,Compute Engine,618
+2024-05-01,Cloud Storage,365
+2024-05-01,BigQuery,422
+2024-05-01,Cloud Functions,385
+2024-05-01,Operations,399
+2024-05-02,Compute Engine,700
+2024-05-02,Cloud Storage,634
+2024-05-02,BigQuery,748
+2024-05-02,Cloud Functions,614
+2024-05-02,Operations,762
+2024-05-03,Compute Engine,793
+2024-05-03,Cloud Storage,517
+2024-05-03,BigQuery,441
+2024-05-03,Cloud Functions,604
+2024-05-03,Operations,336
+2024-05-04,Compute Engine,449
+2024-05-04,Cloud Storage,601
+2024-05-04,BigQuery,451
+2024-05-04,Cloud Functions,284
+2024-05-04,Operations,512
+2024-05-05,Compute Engine,341
+2024-05-05,Cloud Storage,593
+2024-05-05,BigQuery,434
+2024-05-05,Cloud Functions,554
+2024-05-05,Operations,485
+2024-05-06,Compute Engine,454
+2024-05-06,Cloud Storage,663
+2024-05-06,BigQuery,567
+2024-05-06,Cloud Functions,575
+2024-05-06,Operations,433
+2024-05-07,Compute Engine,703
+2024-05-07,Cloud Storage,641
+2024-05-07,BigQuery,496
+2024-05-07,Cloud Functions,2016
+2024-05-07,Operations,804
+2024-05-08,Compute Engine,302
+2024-05-08,Cloud Storage,571
+2024-05-08,BigQuery,544
+2024-05-08,Cloud Functions,358
+2024-05-08,Operations,539
+2024-05-09,Compute Engine,735
+2024-05-09,Cloud Storage,617
+2024-05-09,BigQuery,485
+2024-05-09,Cloud Functions,377
+2024-05-09,Operations,665
+2024-05-10,Compute Engine,371
+2024-05-10,Cloud Storage,569
+2024-05-10,BigQuery,367
+2024-05-10,Cloud Functions,619
+2024-05-10,Operations,635
+2024-05-11,Compute Engine,519
+2024-05-11,Cloud Storage,639
+2024-05-11,BigQuery,760
+2024-05-11,Cloud Functions,577
+2024-05-11,Operations,453
+2024-05-12,Compute Engine,481
+2024-05-12,Cloud Storage,326
+2024-05-12,BigQuery,464
+2024-05-12,Cloud Functions,589
+2024-05-12,Operations,509
+2024-05-13,Compute Engine,778
+2024-05-13,Cloud Storage,708
+2024-05-13,BigQuery,544
+2024-05-13,Cloud Functions,600
+2024-05-13,Operations,645
+2024-05-14,Compute Engine,1300
+2024-05-14,Cloud Storage,461
+2024-05-14,BigQuery,488
+2024-05-14,Cloud Functions,1262
+2024-05-14,Operations,423
+2024-05-15,Compute Engine,697
+2024-05-15,Cloud Storage,399
+2024-05-15,BigQuery,1691
+2024-05-15,Cloud Functions,622
+2024-05-15,Operations,311
+2024-05-16,Compute Engine,659
+2024-05-16,Cloud Storage,359
+2024-05-16,BigQuery,2134
+2024-05-16,Cloud Functions,617
+2024-05-16,Operations,414
+2024-05-17,Compute Engine,668
+2024-05-17,Cloud Storage,497
+2024-05-17,BigQuery,629
+2024-05-17,Cloud Functions,771
+2024-05-17,Operations,658
+2024-05-18,Compute Engine,782
+2024-05-18,Cloud Storage,340
+2024-05-18,BigQuery,388
+2024-05-18,Cloud Functions,441
+2024-05-18,Operations,630
+2024-05-19,Compute Engine,702
+2024-05-19,Cloud Storage,502
+2024-05-19,BigQuery,413
+2024-05-19,Cloud Functions,662
+2024-05-19,Operations,534
+2024-05-20,Compute Engine,561
+2024-05-20,Cloud Storage,360
+2024-05-20,BigQuery,659
+2024-05-20,Cloud Functions,568
+2024-05-20,Operations,726
+2024-05-21,Compute Engine,569
+2024-05-21,Cloud Storage,716
+2024-05-21,BigQuery,441
+2024-05-21,Cloud Functions,337
+2024-05-21,Operations,573
+2024-05-22,Compute Engine,651
+2024-05-22,Cloud Storage,351
+2024-05-22,BigQuery,674
+2024-05-22,Cloud Functions,817
+2024-05-22,Operations,329
+2024-05-23,Compute Engine,624
+2024-05-23,Cloud Storage,431
+2024-05-23,BigQuery,428
+2024-05-23,Cloud Functions,449
+2024-05-23,Operations,694
+2024-05-24,Compute Engine,738
+2024-05-24,Cloud Storage,681
+2024-05-24,BigQuery,651
+2024-05-24,Cloud Functions,603
+2024-05-24,Operations,602
+2024-05-25,Compute Engine,635
+2024-05-25,Cloud Storage,676
+2024-05-25,BigQuery,556
+2024-05-25,Cloud Functions,477
+2024-05-25,Operations,535
+2024-05-26,Compute Engine,534
+2024-05-26,Cloud Storage,429
+2024-05-26,BigQuery,348
+2024-05-26,Cloud Functions,619
+2024-05-26,Operations,381
+2024-05-27,Compute Engine,372
+2024-05-27,Cloud Storage,584
+2024-05-27,BigQuery,768
+2024-05-27,Cloud Functions,524
+2024-05-27,Operations,517
+2024-05-28,Compute Engine,596
+2024-05-28,Cloud Storage,520
+2024-05-28,BigQuery,1491
+2024-05-28,Cloud Functions,583
+2024-05-28,Operations,775
+2024-05-29,Compute Engine,361
+2024-05-29,Cloud Storage,646
+2024-05-29,BigQuery,611
+2024-05-29,Cloud Functions,672
+2024-05-29,Operations,572
+2024-05-30,Compute Engine,690
+2024-05-30,Cloud Storage,1935
+2024-05-30,BigQuery,744
+2024-05-30,Cloud Functions,645
+2024-05-30,Operations,586
+2024-05-31,Compute Engine,391
+2024-05-31,Cloud Storage,444
+2024-05-31,BigQuery,766
+2024-05-31,Cloud Functions,494
+2024-05-31,Operations,535
+2024-06-01,Compute Engine,541
+2024-06-01,Cloud Storage,451
+2024-06-01,BigQuery,482
+2024-06-01,Cloud Functions,391
+2024-06-01,Operations,740
+2024-06-02,Compute Engine,579
+2024-06-02,Cloud Storage,716
+2024-06-02,BigQuery,482
+2024-06-02,Cloud Functions,1663
+2024-06-02,Operations,598
+2024-06-03,Compute Engine,1345
+2024-06-03,Cloud Storage,470
+2024-06-03,BigQuery,435
+2024-06-03,Cloud Functions,817
+2024-06-03,Operations,657
+2024-06-04,Compute Engine,410
+2024-06-04,Cloud Storage,427
+2024-06-04,BigQuery,805
+2024-06-04,Cloud Functions,703
+2024-06-04,Operations,413
+2024-06-05,Compute Engine,697
+2024-06-05,Cloud Storage,584
+2024-06-05,BigQuery,542
+2024-06-05,Cloud Functions,479
+2024-06-05,Operations,649
+2024-06-06,Compute Engine,446
+2024-06-06,Cloud Storage,495
+2024-06-06,BigQuery,620
+2024-06-06,Cloud Functions,628
+2024-06-06,Operations,389
+2024-06-07,Compute Engine,391
+2024-06-07,Cloud Storage,461
+2024-06-07,BigQuery,629
+2024-06-07,Cloud Functions,511
+2024-06-07,Operations,2058
+2024-06-08,Compute Engine,467
+2024-06-08,Cloud Storage,689
+2024-06-08,BigQuery,493
+2024-06-08,Cloud Functions,337
+2024-06-08,Operations,594
+2024-06-09,Compute Engine,535
+2024-06-09,Cloud Storage,678
+2024-06-09,BigQuery,594
+2024-06-09,Cloud Functions,523
+2024-06-09,Operations,337
+2024-06-10,Compute Engine,795
+2024-06-10,Cloud Storage,506
+2024-06-10,BigQuery,586
+2024-06-10,Cloud Functions,559
+2024-06-10,Operations,574
+2024-06-11,Compute Engine,499
+2024-06-11,Cloud Storage,492
+2024-06-11,BigQuery,636
+2024-06-11,Cloud Functions,316
+2024-06-11,Operations,635
+2024-06-12,Compute Engine,435
+2024-06-12,Cloud Storage,482
+2024-06-12,BigQuery,568
+2024-06-12,Cloud Functions,625
+2024-06-12,Operations,390
+2024-06-13,Compute Engine,675
+2024-06-13,Cloud Storage,412
+2024-06-13,BigQuery,639
+2024-06-13,Cloud Functions,389
+2024-06-13,Operations,746
+2024-06-14,Compute Engine,315
+2024-06-14,Cloud Storage,322
+2024-06-14,BigQuery,189
+2024-06-14,Cloud Functions,516
+2024-06-14,Operations,336
+2024-06-15,Compute Engine,609
+2024-06-15,Cloud Storage,438
+2024-06-15,BigQuery,370
+2024-06-15,Cloud Functions,458
+2024-06-15,Operations,544
+2024-06-16,Compute Engine,273
+2024-06-16,Cloud Storage,473
+2024-06-16,BigQuery,581
+2024-06-16,Cloud Functions,441
+2024-06-16,Operations,411
+2024-06-17,Compute Engine,655
+2024-06-17,Cloud Storage,518
+2024-06-17,BigQuery,811
+2024-06-17,Cloud Functions,624
+2024-06-17,Operations,606
+2024-06-18,Compute Engine,627
+2024-06-18,Cloud Storage,1236
+2024-06-18,BigQuery,570
+2024-06-18,Cloud Functions,584
+2024-06-18,Operations,675
+2024-06-19,Compute Engine,534
+2024-06-19,Cloud Storage,458
+2024-06-19,BigQuery,317
+2024-06-19,Cloud Functions,340
+2024-06-19,Operations,626
+2024-06-20,Compute Engine,457
+2024-06-20,Cloud Storage,543
+2024-06-20,BigQuery,714
+2024-06-20,Cloud Functions,614
+2024-06-20,Operations,270
+2024-06-21,Compute Engine,475
+2024-06-21,Cloud Storage,417
+2024-06-21,BigQuery,757
+2024-06-21,Cloud Functions,458
+2024-06-21,Operations,1847
+2024-06-22,Compute Engine,544
+2024-06-22,Cloud Storage,684
+2024-06-22,BigQuery,607
+2024-06-22,Cloud Functions,399
+2024-06-22,Operations,267
+2024-06-23,Compute Engine,526
+2024-06-23,Cloud Storage,272
+2024-06-23,BigQuery,342
+2024-06-23,Cloud Functions,630
+2024-06-23,Operations,405
+2024-06-24,Compute Engine,719
+2024-06-24,Cloud Storage,596
+2024-06-24,BigQuery,343
+2024-06-24,Cloud Functions,503
+2024-06-24,Operations,603
+2024-06-25,Compute Engine,488
+2024-06-25,Cloud Storage,543
+2024-06-25,BigQuery,345
+2024-06-25,Cloud Functions,426
+2024-06-25,Operations,1374
+2024-06-26,Compute Engine,327
+2024-06-26,Cloud Storage,492
+2024-06-26,BigQuery,662
+2024-06-26,Cloud Functions,413
+2024-06-26,Operations,363
+2024-06-27,Compute Engine,388
+2024-06-27,Cloud Storage,476
+2024-06-27,BigQuery,585
+2024-06-27,Cloud Functions,701
+2024-06-27,Operations,409
+2024-06-28,Compute Engine,1227
+2024-06-28,Cloud Storage,383
+2024-06-28,BigQuery,650
+2024-06-28,Cloud Functions,650
+2024-06-28,Operations,480
+2024-06-29,Compute Engine,771
+2024-06-29,Cloud Storage,360
+2024-06-29,BigQuery,533
+2024-06-29,Cloud Functions,431
+2024-06-29,Operations,542
+2024-06-30,Compute Engine,618
+2024-06-30,Cloud Storage,1560
+2024-06-30,BigQuery,342
+2024-06-30,Cloud Functions,656
+2024-06-30,Operations,368
+2024-07-01,Compute Engine,416
+2024-07-01,Cloud Storage,480
+2024-07-01,BigQuery,401
+2024-07-01,Cloud Functions,599
+2024-07-01,Operations,370
+2024-07-02,Compute Engine,529
+2024-07-02,Cloud Storage,861
+2024-07-02,BigQuery,479
+2024-07-02,Cloud Functions,798
+2024-07-02,Operations,400
+2024-07-03,Compute Engine,451
+2024-07-03,Cloud Storage,434
+2024-07-03,BigQuery,495
+2024-07-03,Cloud Functions,805
+2024-07-03,Operations,370
+2024-07-04,Compute Engine,399
+2024-07-04,Cloud Storage,339
+2024-07-04,BigQuery,579
+2024-07-04,Cloud Functions,533
+2024-07-04,Operations,570
+2024-07-05,Compute Engine,726
+2024-07-05,Cloud Storage,644
+2024-07-05,BigQuery,649
+2024-07-05,Cloud Functions,531
+2024-07-05,Operations,546
+2024-07-06,Compute Engine,455
+2024-07-06,Cloud Storage,392
+2024-07-06,BigQuery,556
+2024-07-06,Cloud Functions,733
+2024-07-06,Operations,349
+2024-07-07,Compute Engine,395
+2024-07-07,Cloud Storage,357
+2024-07-07,BigQuery,418
+2024-07-07,Cloud Functions,285
+2024-07-07,Operations,519
+2024-07-08,Compute Engine,437
+2024-07-08,Cloud Storage,353
+2024-07-08,BigQuery,504
+2024-07-08,Cloud Functions,550
+2024-07-08,Operations,635
+2024-07-09,Compute Engine,793
+2024-07-09,Cloud Storage,531
+2024-07-09,BigQuery,661
+2024-07-09,Cloud Functions,503
+2024-07-09,Operations,567
+2024-07-10,Compute Engine,725
+2024-07-10,Cloud Storage,362
+2024-07-10,BigQuery,552
+2024-07-10,Cloud Functions,581
+2024-07-10,Operations,661
+2024-07-11,Compute Engine,517
+2024-07-11,Cloud Storage,371
+2024-07-11,BigQuery,398
+2024-07-11,Cloud Functions,557
+2024-07-11,Operations,496
+2024-07-12,Compute Engine,236
+2024-07-12,Cloud Storage,398
+2024-07-12,BigQuery,618
+2024-07-12,Cloud Functions,388
+2024-07-12,Operations,692
+2024-07-13,Compute Engine,437
+2024-07-13,Cloud Storage,437
+2024-07-13,BigQuery,529
+2024-07-13,Cloud Functions,635
+2024-07-13,Operations,594
+2024-07-14,Compute Engine,838
+2024-07-14,Cloud Storage,531
+2024-07-14,BigQuery,388
+2024-07-14,Cloud Functions,795
+2024-07-14,Operations,592
+2024-07-15,Compute Engine,363
+2024-07-15,Cloud Storage,444
+2024-07-15,BigQuery,471
+2024-07-15,Cloud Functions,427
+2024-07-15,Operations,322
+2024-07-16,Compute Engine,688
+2024-07-16,Cloud Storage,278
+2024-07-16,BigQuery,649
+2024-07-16,Cloud Functions,411
+2024-07-16,Operations,496
+2024-07-17,Compute Engine,504
+2024-07-17,Cloud Storage,639
+2024-07-17,BigQuery,576
+2024-07-17,Cloud Functions,590
+2024-07-17,Operations,659
+2024-07-18,Compute Engine,482
+2024-07-18,Cloud Storage,1831
+2024-07-18,BigQuery,615
+2024-07-18,Cloud Functions,558
+2024-07-18,Operations,485
+2024-07-19,Compute Engine,473
+2024-07-19,Cloud Storage,653
+2024-07-19,BigQuery,587
+2024-07-19,Cloud Functions,530
+2024-07-19,Operations,434
+2024-07-20,Compute Engine,225
+2024-07-20,Cloud Storage,487
+2024-07-20,BigQuery,379
+2024-07-20,Cloud Functions,761
+2024-07-20,Operations,371
+2024-07-21,Compute Engine,526
+2024-07-21,Cloud Storage,620
+2024-07-21,BigQuery,509
+2024-07-21,Cloud Functions,476
+2024-07-21,Operations,708
+2024-07-22,Compute Engine,543
+2024-07-22,Cloud Storage,566
+2024-07-22,BigQuery,575
+2024-07-22,Cloud Functions,522
+2024-07-22,Operations,396
+2024-07-23,Compute Engine,386
+2024-07-23,Cloud Storage,776
+2024-07-23,BigQuery,524
+2024-07-23,Cloud Functions,720
+2024-07-23,Operations,712
+2024-07-24,Compute Engine,382
+2024-07-24,Cloud Storage,466
+2024-07-24,BigQuery,1392
+2024-07-24,Cloud Functions,593
+2024-07-24,Operations,579
+2024-07-25,Compute Engine,620
+2024-07-25,Cloud Storage,712
+2024-07-25,BigQuery,365
+2024-07-25,Cloud Functions,601
+2024-07-25,Operations,815
+2024-07-26,Compute Engine,693
+2024-07-26,Cloud Storage,568
+2024-07-26,BigQuery,227
+2024-07-26,Cloud Functions,717
+2024-07-26,Operations,517
+2024-07-27,Compute Engine,516
+2024-07-27,Cloud Storage,468
+2024-07-27,BigQuery,498
+2024-07-27,Cloud Functions,600
+2024-07-27,Operations,387
+2024-07-28,Compute Engine,396
+2024-07-28,Cloud Storage,315
+2024-07-28,BigQuery,631
+2024-07-28,Cloud Functions,512
+2024-07-28,Operations,303
+2024-07-29,Compute Engine,442
+2024-07-29,Cloud Storage,1737
+2024-07-29,BigQuery,1288
+2024-07-29,Cloud Functions,396
+2024-07-29,Operations,574
+2024-07-30,Compute Engine,585
+2024-07-30,Cloud Storage,490
+2024-07-30,BigQuery,569
+2024-07-30,Cloud Functions,512
+2024-07-30,Operations,434
+2024-07-31,Compute Engine,590
+2024-07-31,Cloud Storage,505
+2024-07-31,BigQuery,510
+2024-07-31,Cloud Functions,416
+2024-07-31,Operations,620
+2024-08-01,Compute Engine,724
+2024-08-01,Cloud Storage,627
+2024-08-01,BigQuery,321
+2024-08-01,Cloud Functions,442
+2024-08-01,Operations,668
+2024-08-02,Compute Engine,289
+2024-08-02,Cloud Storage,406
+2024-08-02,BigQuery,830
+2024-08-02,Cloud Functions,463
+2024-08-02,Operations,738
+2024-08-03,Compute Engine,1375
+2024-08-03,Cloud Storage,638
+2024-08-03,BigQuery,651
+2024-08-03,Cloud Functions,1012
+2024-08-03,Operations,413
+2024-08-04,Compute Engine,706
+2024-08-04,Cloud Storage,442
+2024-08-04,BigQuery,412
+2024-08-04,Cloud Functions,1003
+2024-08-04,Operations,614
+2024-08-05,Compute Engine,1370
+2024-08-05,Cloud Storage,496
+2024-08-05,BigQuery,788
+2024-08-05,Cloud Functions,688
+2024-08-05,Operations,719
+2024-08-06,Compute Engine,760
+2024-08-06,Cloud Storage,655
+2024-08-06,BigQuery,599
+2024-08-06,Cloud Functions,552
+2024-08-06,Operations,613
+2024-08-07,Compute Engine,626
+2024-08-07,Cloud Storage,662
+2024-08-07,BigQuery,743
+2024-08-07,Cloud Functions,538
+2024-08-07,Operations,333
+2024-08-08,Compute Engine,628
+2024-08-08,Cloud Storage,380
+2024-08-08,BigQuery,539
+2024-08-08,Cloud Functions,428
+2024-08-08,Operations,534
+2024-08-09,Compute Engine,481
+2024-08-09,Cloud Storage,666
+2024-08-09,BigQuery,566
+2024-08-09,Cloud Functions,502
+2024-08-09,Operations,1733
+2024-08-10,Compute Engine,481
+2024-08-10,Cloud Storage,314
+2024-08-10,BigQuery,638
+2024-08-10,Cloud Functions,549
+2024-08-10,Operations,532
+2024-08-11,Compute Engine,253
+2024-08-11,Cloud Storage,464
+2024-08-11,BigQuery,334
+2024-08-11,Cloud Functions,262
+2024-08-11,Operations,469
+2024-08-12,Compute Engine,573
+2024-08-12,Cloud Storage,587
+2024-08-12,BigQuery,405
+2024-08-12,Cloud Functions,613
+2024-08-12,Operations,357
+2024-08-13,Compute Engine,606
+2024-08-13,Cloud Storage,431
+2024-08-13,BigQuery,1737
+2024-08-13,Cloud Functions,608
+2024-08-13,Operations,621
+2024-08-14,Compute Engine,722
+2024-08-14,Cloud Storage,439
+2024-08-14,BigQuery,553
+2024-08-14,Cloud Functions,387
+2024-08-14,Operations,755
+2024-08-15,Compute Engine,748
+2024-08-15,Cloud Storage,364
+2024-08-15,BigQuery,482
+2024-08-15,Cloud Functions,525
+2024-08-15,Operations,510
+2024-08-16,Compute Engine,691
+2024-08-16,Cloud Storage,320
+2024-08-16,BigQuery,391
+2024-08-16,Cloud Functions,754
+2024-08-16,Operations,562
+2024-08-17,Compute Engine,500
+2024-08-17,Cloud Storage,545
+2024-08-17,BigQuery,432
+2024-08-17,Cloud Functions,430
+2024-08-17,Operations,372
+2024-08-18,Compute Engine,455
+2024-08-18,Cloud Storage,609
+2024-08-18,BigQuery,480
+2024-08-18,Cloud Functions,409
+2024-08-18,Operations,672
+2024-08-19,Compute Engine,357
+2024-08-19,Cloud Storage,236
+2024-08-19,BigQuery,419
+2024-08-19,Cloud Functions,2049
+2024-08-19,Operations,444
+2024-08-20,Compute Engine,700
+2024-08-20,Cloud Storage,537
+2024-08-20,BigQuery,1815
+2024-08-20,Cloud Functions,355
+2024-08-20,Operations,1404
+2024-08-21,Compute Engine,577
+2024-08-21,Cloud Storage,345
+2024-08-21,BigQuery,267
+2024-08-21,Cloud Functions,479
+2024-08-21,Operations,526
+2024-08-22,Compute Engine,403
+2024-08-22,Cloud Storage,566
+2024-08-22,BigQuery,343
+2024-08-22,Cloud Functions,557
+2024-08-22,Operations,467
+2024-08-23,Compute Engine,413
+2024-08-23,Cloud Storage,359
+2024-08-23,BigQuery,550
+2024-08-23,Cloud Functions,755
+2024-08-23,Operations,612
+2024-08-24,Compute Engine,247
+2024-08-24,Cloud Storage,447
+2024-08-24,BigQuery,420
+2024-08-24,Cloud Functions,283
+2024-08-24,Operations,373
+2024-08-25,Compute Engine,418
+2024-08-25,Cloud Storage,1017
+2024-08-25,BigQuery,479
+2024-08-25,Cloud Functions,511
+2024-08-25,Operations,1351
+2024-08-26,Compute Engine,360
+2024-08-26,Cloud Storage,469
+2024-08-26,BigQuery,572
+2024-08-26,Cloud Functions,694
+2024-08-26,Operations,400
+2024-08-27,Compute Engine,719
+2024-08-27,Cloud Storage,700
+2024-08-27,BigQuery,579
+2024-08-27,Cloud Functions,448
+2024-08-27,Operations,305
+2024-08-28,Compute Engine,350
+2024-08-28,Cloud Storage,713
+2024-08-28,BigQuery,555
+2024-08-28,Cloud Functions,648
+2024-08-28,Operations,1654
+2024-08-29,Compute Engine,515
+2024-08-29,Cloud Storage,595
+2024-08-29,BigQuery,575
+2024-08-29,Cloud Functions,611
+2024-08-29,Operations,680
+2024-08-30,Compute Engine,434
+2024-08-30,Cloud Storage,395
+2024-08-30,BigQuery,630
+2024-08-30,Cloud Functions,520
+2024-08-30,Operations,360
+2024-08-31,Compute Engine,238
+2024-08-31,Cloud Storage,395
+2024-08-31,BigQuery,456
+2024-08-31,Cloud Functions,430
+2024-08-31,Operations,505
+2024-09-01,Compute Engine,623
+2024-09-01,Cloud Storage,1569
+2024-09-01,BigQuery,363
+2024-09-01,Cloud Functions,630
+2024-09-01,Operations,484
+2024-09-02,Compute Engine,405
+2024-09-02,Cloud Storage,1895
+2024-09-02,BigQuery,489
+2024-09-02,Cloud Functions,677
+2024-09-02,Operations,456
+2024-09-03,Compute Engine,793
+2024-09-03,Cloud Storage,725
+2024-09-03,BigQuery,761
+2024-09-03,Cloud Functions,650
+2024-09-03,Operations,560
+2024-09-04,Compute Engine,845
+2024-09-04,Cloud Storage,520
+2024-09-04,BigQuery,404
+2024-09-04,Cloud Functions,1639
+2024-09-04,Operations,337
+2024-09-05,Compute Engine,486
+2024-09-05,Cloud Storage,626
+2024-09-05,BigQuery,297
+2024-09-05,Cloud Functions,738
+2024-09-05,Operations,599
+2024-09-06,Compute Engine,471
+2024-09-06,Cloud Storage,403
+2024-09-06,BigQuery,510
+2024-09-06,Cloud Functions,512
+2024-09-06,Operations,200
+2024-09-07,Compute Engine,395
+2024-09-07,Cloud Storage,724
+2024-09-07,BigQuery,794
+2024-09-07,Cloud Functions,1463
+2024-09-07,Operations,379
+2024-09-08,Compute Engine,665
+2024-09-08,Cloud Storage,473
+2024-09-08,BigQuery,365
+2024-09-08,Cloud Functions,633
+2024-09-08,Operations,325
+2024-09-09,Compute Engine,404
+2024-09-09,Cloud Storage,400
+2024-09-09,BigQuery,657
+2024-09-09,Cloud Functions,690
+2024-09-09,Operations,536
+2024-09-10,Compute Engine,758
+2024-09-10,Cloud Storage,436
+2024-09-10,BigQuery,719
+2024-09-10,Cloud Functions,332
+2024-09-10,Operations,457
+2024-09-11,Compute Engine,651
+2024-09-11,Cloud Storage,737
+2024-09-11,BigQuery,529
+2024-09-11,Cloud Functions,541
+2024-09-11,Operations,608
+2024-09-12,Compute Engine,425
+2024-09-12,Cloud Storage,547
+2024-09-12,BigQuery,553
+2024-09-12,Cloud Functions,499
+2024-09-12,Operations,375
+2024-09-13,Compute Engine,600
+2024-09-13,Cloud Storage,700
+2024-09-13,BigQuery,779
+2024-09-13,Cloud Functions,662
+2024-09-13,Operations,574
+2024-09-14,Compute Engine,323
+2024-09-14,Cloud Storage,418
+2024-09-14,BigQuery,466
+2024-09-14,Cloud Functions,454
+2024-09-14,Operations,764
+2024-09-15,Compute Engine,436
+2024-09-15,Cloud Storage,686
+2024-09-15,BigQuery,804
+2024-09-15,Cloud Functions,351
+2024-09-15,Operations,430
+2024-09-16,Compute Engine,718
+2024-09-16,Cloud Storage,520
+2024-09-16,BigQuery,436
+2024-09-16,Cloud Functions,291
+2024-09-16,Operations,609
+2024-09-17,Compute Engine,772
+2024-09-17,Cloud Storage,495
+2024-09-17,BigQuery,401
+2024-09-17,Cloud Functions,476
+2024-09-17,Operations,440
+2024-09-18,Compute Engine,397
+2024-09-18,Cloud Storage,576
+2024-09-18,BigQuery,355
+2024-09-18,Cloud Functions,532
+2024-09-18,Operations,320
+2024-09-19,Compute Engine,636
+2024-09-19,Cloud Storage,397
+2024-09-19,BigQuery,368
+2024-09-19,Cloud Functions,556
+2024-09-19,Operations,519
+2024-09-20,Compute Engine,701
+2024-09-20,Cloud Storage,489
+2024-09-20,BigQuery,694
+2024-09-20,Cloud Functions,541
+2024-09-20,Operations,752
+2024-09-21,Compute Engine,522
+2024-09-21,Cloud Storage,664
+2024-09-21,BigQuery,644
+2024-09-21,Cloud Functions,439
+2024-09-21,Operations,237
+2024-09-22,Compute Engine,358
+2024-09-22,Cloud Storage,406
+2024-09-22,BigQuery,639
+2024-09-22,Cloud Functions,533
+2024-09-22,Operations,401
+2024-09-23,Compute Engine,430
+2024-09-23,Cloud Storage,608
+2024-09-23,BigQuery,443
+2024-09-23,Cloud Functions,513
+2024-09-23,Operations,328
+2024-09-24,Compute Engine,562
+2024-09-24,Cloud Storage,348
+2024-09-24,BigQuery,420
+2024-09-24,Cloud Functions,433
+2024-09-24,Operations,564
+2024-09-25,Compute Engine,752
+2024-09-25,Cloud Storage,397
+2024-09-25,BigQuery,1249
+2024-09-25,Cloud Functions,580
+2024-09-25,Operations,557
+2024-09-26,Compute Engine,667
+2024-09-26,Cloud Storage,428
+2024-09-26,BigQuery,504
+2024-09-26,Cloud Functions,293
+2024-09-26,Operations,504
+2024-09-27,Compute Engine,469
+2024-09-27,Cloud Storage,814
+2024-09-27,BigQuery,634
+2024-09-27,Cloud Functions,529
+2024-09-27,Operations,736
+2024-09-28,Compute Engine,624
+2024-09-28,Cloud Storage,418
+2024-09-28,BigQuery,225
+2024-09-28,Cloud Functions,486
+2024-09-28,Operations,558
+2024-09-29,Compute Engine,502
+2024-09-29,Cloud Storage,573
+2024-09-29,BigQuery,261
+2024-09-29,Cloud Functions,572
+2024-09-29,Operations,529
+2024-09-30,Compute Engine,285
+2024-09-30,Cloud Storage,643
+2024-09-30,BigQuery,453
+2024-09-30,Cloud Functions,371
+2024-09-30,Operations,415
+2024-10-01,Compute Engine,465
+2024-10-01,Cloud Storage,513
+2024-10-01,BigQuery,498
+2024-10-01,Cloud Functions,677
+2024-10-01,Operations,223
+2024-10-02,Compute Engine,314
+2024-10-02,Cloud Storage,1814
+2024-10-02,BigQuery,1947
+2024-10-02,Cloud Functions,636
+2024-10-02,Operations,529
+2024-10-03,Compute Engine,378
+2024-10-03,Cloud Storage,549
+2024-10-03,BigQuery,552
+2024-10-03,Cloud Functions,670
+2024-10-03,Operations,570
+2024-10-04,Compute Engine,730
+2024-10-04,Cloud Storage,543
+2024-10-04,BigQuery,620
+2024-10-04,Cloud Functions,496
+2024-10-04,Operations,574
+2024-10-05,Compute Engine,465
+2024-10-05,Cloud Storage,512
+2024-10-05,BigQuery,648
+2024-10-05,Cloud Functions,467
+2024-10-05,Operations,528
+2024-10-06,Compute Engine,449
+2024-10-06,Cloud Storage,566
+2024-10-06,BigQuery,458
+2024-10-06,Cloud Functions,483
+2024-10-06,Operations,326
+2024-10-07,Compute Engine,392
+2024-10-07,Cloud Storage,1710
+2024-10-07,BigQuery,486
+2024-10-07,Cloud Functions,597
+2024-10-07,Operations,524
+2024-10-08,Compute Engine,391
+2024-10-08,Cloud Storage,213
+2024-10-08,BigQuery,620
+2024-10-08,Cloud Functions,719
+2024-10-08,Operations,374
+2024-10-09,Compute Engine,377
+2024-10-09,Cloud Storage,662
+2024-10-09,BigQuery,605
+2024-10-09,Cloud Functions,672
+2024-10-09,Operations,285
+2024-10-10,Compute Engine,748
+2024-10-10,Cloud Storage,459
+2024-10-10,BigQuery,595
+2024-10-10,Cloud Functions,460
+2024-10-10,Operations,745
+2024-10-11,Compute Engine,420
+2024-10-11,Cloud Storage,572
+2024-10-11,BigQuery,405
+2024-10-11,Cloud Functions,426
+2024-10-11,Operations,646
+2024-10-12,Compute Engine,415
+2024-10-12,Cloud Storage,430
+2024-10-12,BigQuery,272
+2024-10-12,Cloud Functions,749
+2024-10-12,Operations,480
+2024-10-13,Compute Engine,384
+2024-10-13,Cloud Storage,480
+2024-10-13,BigQuery,1980
+2024-10-13,Cloud Functions,834
+2024-10-13,Operations,508
+2024-10-14,Compute Engine,539
+2024-10-14,Cloud Storage,640
+2024-10-14,BigQuery,557
+2024-10-14,Cloud Functions,684
+2024-10-14,Operations,509
+2024-10-15,Compute Engine,375
+2024-10-15,Cloud Storage,545
+2024-10-15,BigQuery,316
+2024-10-15,Cloud Functions,667
+2024-10-15,Operations,776
+2024-10-16,Compute Engine,568
+2024-10-16,Cloud Storage,485
+2024-10-16,BigQuery,678
+2024-10-16,Cloud Functions,610
+2024-10-16,Operations,745
+2024-10-17,Compute Engine,546
+2024-10-17,Cloud Storage,517
+2024-10-17,BigQuery,625
+2024-10-17,Cloud Functions,339
+2024-10-17,Operations,388
+2024-10-18,Compute Engine,441
+2024-10-18,Cloud Storage,407
+2024-10-18,BigQuery,334
+2024-10-18,Cloud Functions,424
+2024-10-18,Operations,798
+2024-10-19,Compute Engine,574
+2024-10-19,Cloud Storage,421
+2024-10-19,BigQuery,457
+2024-10-19,Cloud Functions,639
+2024-10-19,Operations,1070
+2024-10-20,Compute Engine,514
+2024-10-20,Cloud Storage,336
+2024-10-20,BigQuery,334
+2024-10-20,Cloud Functions,559
+2024-10-20,Operations,370
+2024-10-21,Compute Engine,562
+2024-10-21,Cloud Storage,463
+2024-10-21,BigQuery,360
+2024-10-21,Cloud Functions,553
+2024-10-21,Operations,785
+2024-10-22,Compute Engine,455
+2024-10-22,Cloud Storage,679
+2024-10-22,BigQuery,742
+2024-10-22,Cloud Functions,341
+2024-10-22,Operations,657
+2024-10-23,Compute Engine,607
+2024-10-23,Cloud Storage,772
+2024-10-23,BigQuery,272
+2024-10-23,Cloud Functions,651
+2024-10-23,Operations,384
+2024-10-24,Compute Engine,1385
+2024-10-24,Cloud Storage,497
+2024-10-24,BigQuery,544
+2024-10-24,Cloud Functions,287
+2024-10-24,Operations,591
+2024-10-25,Compute Engine,517
+2024-10-25,Cloud Storage,444
+2024-10-25,BigQuery,560
+2024-10-25,Cloud Functions,660
+2024-10-25,Operations,704
+2024-10-26,Compute Engine,587
+2024-10-26,Cloud Storage,1017
+2024-10-26,BigQuery,808
+2024-10-26,Cloud Functions,517
+2024-10-26,Operations,365
+2024-10-27,Compute Engine,454
+2024-10-27,Cloud Storage,607
+2024-10-27,BigQuery,672
+2024-10-27,Cloud Functions,493
+2024-10-27,Operations,1278
+2024-10-28,Compute Engine,517
+2024-10-28,Cloud Storage,2101
+2024-10-28,BigQuery,662
+2024-10-28,Cloud Functions,1795
+2024-10-28,Operations,415
+2024-10-29,Compute Engine,410
+2024-10-29,Cloud Storage,593
+2024-10-29,BigQuery,591
+2024-10-29,Cloud Functions,276
+2024-10-29,Operations,362
+2024-10-30,Compute Engine,329
+2024-10-30,Cloud Storage,419
+2024-10-30,BigQuery,423
+2024-10-30,Cloud Functions,608
+2024-10-30,Operations,633
+2024-10-31,Compute Engine,427
+2024-10-31,Cloud Storage,393
+2024-10-31,BigQuery,508
+2024-10-31,Cloud Functions,594
+2024-10-31,Operations,597
+2024-11-01,Compute Engine,586
+2024-11-01,Cloud Storage,430
+2024-11-01,BigQuery,694
+2024-11-01,Cloud Functions,539
+2024-11-01,Operations,413
+2024-11-02,Compute Engine,409
+2024-11-02,Cloud Storage,1916
+2024-11-02,BigQuery,284
+2024-11-02,Cloud Functions,617
+2024-11-02,Operations,492
+2024-11-03,Compute Engine,584
+2024-11-03,Cloud Storage,416
+2024-11-03,BigQuery,693
+2024-11-03,Cloud Functions,637
+2024-11-03,Operations,700
+2024-11-04,Compute Engine,515
+2024-11-04,Cloud Storage,257
+2024-11-04,BigQuery,583
+2024-11-04,Cloud Functions,705
+2024-11-04,Operations,597
+2024-11-05,Compute Engine,447
+2024-11-05,Cloud Storage,486
+2024-11-05,BigQuery,526
+2024-11-05,Cloud Functions,560
+2024-11-05,Operations,721
+2024-11-06,Compute Engine,434
+2024-11-06,Cloud Storage,499
+2024-11-06,BigQuery,863
+2024-11-06,Cloud Functions,491
+2024-11-06,Operations,715
+2024-11-07,Compute Engine,485
+2024-11-07,Cloud Storage,338
+2024-11-07,BigQuery,441
+2024-11-07,Cloud Functions,280
+2024-11-07,Operations,616
+2024-11-08,Compute Engine,526
+2024-11-08,Cloud Storage,617
+2024-11-08,BigQuery,527
+2024-11-08,Cloud Functions,665
+2024-11-08,Operations,610
+2024-11-09,Compute Engine,562
+2024-11-09,Cloud Storage,1475
+2024-11-09,BigQuery,687
+2024-11-09,Cloud Functions,459
+2024-11-09,Operations,634
+2024-11-10,Compute Engine,395
+2024-11-10,Cloud Storage,544
+2024-11-10,BigQuery,326
+2024-11-10,Cloud Functions,410
+2024-11-10,Operations,438
+2024-11-11,Compute Engine,361
+2024-11-11,Cloud Storage,511
+2024-11-11,BigQuery,356
+2024-11-11,Cloud Functions,404
+2024-11-11,Operations,614
+2024-11-12,Compute Engine,354
+2024-11-12,Cloud Storage,734
+2024-11-12,BigQuery,704
+2024-11-12,Cloud Functions,746
+2024-11-12,Operations,634
+2024-11-13,Compute Engine,604
+2024-11-13,Cloud Storage,611
+2024-11-13,BigQuery,576
+2024-11-13,Cloud Functions,319
+2024-11-13,Operations,317
+2024-11-14,Compute Engine,326
+2024-11-14,Cloud Storage,447
+2024-11-14,BigQuery,710
+2024-11-14,Cloud Functions,572
+2024-11-14,Operations,654
+2024-11-15,Compute Engine,704
+2024-11-15,Cloud Storage,333
+2024-11-15,BigQuery,433
+2024-11-15,Cloud Functions,689
+2024-11-15,Operations,688
+2024-11-16,Compute Engine,602
+2024-11-16,Cloud Storage,439
+2024-11-16,BigQuery,593
+2024-11-16,Cloud Functions,621
+2024-11-16,Operations,750
+2024-11-17,Compute Engine,473
+2024-11-17,Cloud Storage,385
+2024-11-17,BigQuery,547
+2024-11-17,Cloud Functions,713
+2024-11-17,Operations,564
+2024-11-18,Compute Engine,567
+2024-11-18,Cloud Storage,452
+2024-11-18,BigQuery,596
+2024-11-18,Cloud Functions,603
+2024-11-18,Operations,659
+2024-11-19,Compute Engine,538
+2024-11-19,Cloud Storage,1503
+2024-11-19,BigQuery,509
+2024-11-19,Cloud Functions,574
+2024-11-19,Operations,395
+2024-11-20,Compute Engine,729
+2024-11-20,Cloud Storage,583
+2024-11-20,BigQuery,567
+2024-11-20,Cloud Functions,359
+2024-11-20,Operations,178
+2024-11-21,Compute Engine,702
+2024-11-21,Cloud Storage,477
+2024-11-21,BigQuery,728
+2024-11-21,Cloud Functions,447
+2024-11-21,Operations,728
+2024-11-22,Compute Engine,593
+2024-11-22,Cloud Storage,1540
+2024-11-22,BigQuery,662
+2024-11-22,Cloud Functions,568
+2024-11-22,Operations,589
+2024-11-23,Compute Engine,369
+2024-11-23,Cloud Storage,443
+2024-11-23,BigQuery,670
+2024-11-23,Cloud Functions,704
+2024-11-23,Operations,279
+2024-11-24,Compute Engine,449
+2024-11-24,Cloud Storage,402
+2024-11-24,BigQuery,500
+2024-11-24,Cloud Functions,445
+2024-11-24,Operations,620
+2024-11-25,Compute Engine,462
+2024-11-25,Cloud Storage,440
+2024-11-25,BigQuery,362
+2024-11-25,Cloud Functions,431
+2024-11-25,Operations,633
+2024-11-26,Compute Engine,492
+2024-11-26,Cloud Storage,472
+2024-11-26,BigQuery,634
+2024-11-26,Cloud Functions,358
+2024-11-26,Operations,192
+2024-11-27,Compute Engine,571
+2024-11-27,Cloud Storage,612
+2024-11-27,BigQuery,620
+2024-11-27,Cloud Functions,630
+2024-11-27,Operations,718
+2024-11-28,Compute Engine,611
+2024-11-28,Cloud Storage,730
+2024-11-28,BigQuery,383
+2024-11-28,Cloud Functions,534
+2024-11-28,Operations,760
+2024-11-29,Compute Engine,715
+2024-11-29,Cloud Storage,527
+2024-11-29,BigQuery,1073
+2024-11-29,Cloud Functions,442
+2024-11-29,Operations,1966
+2024-11-30,Compute Engine,366
+2024-11-30,Cloud Storage,603
+2024-11-30,BigQuery,473
+2024-11-30,Cloud Functions,291
+2024-11-30,Operations,499
+2024-12-01,Compute Engine,336
+2024-12-01,Cloud Storage,776
+2024-12-01,BigQuery,415
+2024-12-01,Cloud Functions,256
+2024-12-01,Operations,512
+2024-12-02,Compute Engine,349
+2024-12-02,Cloud Storage,565
+2024-12-02,BigQuery,823
+2024-12-02,Cloud Functions,650
+2024-12-02,Operations,590
+2024-12-03,Compute Engine,1231
+2024-12-03,Cloud Storage,636
+2024-12-03,BigQuery,533
+2024-12-03,Cloud Functions,428
+2024-12-03,Operations,615
+2024-12-04,Compute Engine,357
+2024-12-04,Cloud Storage,489
+2024-12-04,BigQuery,212
+2024-12-04,Cloud Functions,760
+2024-12-04,Operations,557
+2024-12-05,Compute Engine,732
+2024-12-05,Cloud Storage,655
+2024-12-05,BigQuery,588
+2024-12-05,Cloud Functions,487
+2024-12-05,Operations,799
+2024-12-06,Compute Engine,426
+2024-12-06,Cloud Storage,771
+2024-12-06,BigQuery,490
+2024-12-06,Cloud Functions,421
+2024-12-06,Operations,441
+2024-12-07,Compute Engine,452
+2024-12-07,Cloud Storage,563
+2024-12-07,BigQuery,558
+2024-12-07,Cloud Functions,791
+2024-12-07,Operations,1554
+2024-12-08,Compute Engine,284
+2024-12-08,Cloud Storage,508
+2024-12-08,BigQuery,647
+2024-12-08,Cloud Functions,499
+2024-12-08,Operations,462
+2024-12-09,Compute Engine,765
+2024-12-09,Cloud Storage,341
+2024-12-09,BigQuery,805
+2024-12-09,Cloud Functions,428
+2024-12-09,Operations,469
+2024-12-10,Compute Engine,845
+2024-12-10,Cloud Storage,337
+2024-12-10,BigQuery,731
+2024-12-10,Cloud Functions,361
+2024-12-10,Operations,773
+2024-12-11,Compute Engine,605
+2024-12-11,Cloud Storage,714
+2024-12-11,BigQuery,525
+2024-12-11,Cloud Functions,567
+2024-12-11,Operations,281
+2024-12-12,Compute Engine,471
+2024-12-12,Cloud Storage,543
+2024-12-12,BigQuery,456
+2024-12-12,Cloud Functions,421
+2024-12-12,Operations,348
+2024-12-13,Compute Engine,466
+2024-12-13,Cloud Storage,528
+2024-12-13,BigQuery,320
+2024-12-13,Cloud Functions,292
+2024-12-13,Operations,587
+2024-12-14,Compute Engine,781
+2024-12-14,Cloud Storage,564
+2024-12-14,BigQuery,426
+2024-12-14,Cloud Functions,592
+2024-12-14,Operations,506
+2024-12-15,Compute Engine,343
+2024-12-15,Cloud Storage,516
+2024-12-15,BigQuery,458
+2024-12-15,Cloud Functions,338
+2024-12-15,Operations,477
+2024-12-16,Compute Engine,531
+2024-12-16,Cloud Storage,328
+2024-12-16,BigQuery,430
+2024-12-16,Cloud Functions,653
+2024-12-16,Operations,401
+2024-12-17,Compute Engine,641
+2024-12-17,Cloud Storage,521
+2024-12-17,BigQuery,682
+2024-12-17,Cloud Functions,514
+2024-12-17,Operations,588
+2024-12-18,Compute Engine,574
+2024-12-18,Cloud Storage,641
+2024-12-18,BigQuery,562
+2024-12-18,Cloud Functions,338
+2024-12-18,Operations,647
+2024-12-19,Compute Engine,299
+2024-12-19,Cloud Storage,268
+2024-12-19,BigQuery,710
+2024-12-19,Cloud Functions,432
+2024-12-19,Operations,544
+2024-12-20,Compute Engine,501
+2024-12-20,Cloud Storage,399
+2024-12-20,BigQuery,615
+2024-12-20,Cloud Functions,613
+2024-12-20,Operations,1410
+2024-12-21,Compute Engine,432
+2024-12-21,Cloud Storage,439
+2024-12-21,BigQuery,654
+2024-12-21,Cloud Functions,448
+2024-12-21,Operations,643
+2024-12-22,Compute Engine,674
+2024-12-22,Cloud Storage,714
+2024-12-22,BigQuery,572
+2024-12-22,Cloud Functions,576
+2024-12-22,Operations,533
+2024-12-23,Compute Engine,617
+2024-12-23,Cloud Storage,537
+2024-12-23,BigQuery,387
+2024-12-23,Cloud Functions,544
+2024-12-23,Operations,710
+2024-12-24,Compute Engine,542
+2024-12-24,Cloud Storage,612
+2024-12-24,BigQuery,561
+2024-12-24,Cloud Functions,532
+2024-12-24,Operations,640
+2024-12-25,Compute Engine,604
+2024-12-25,Cloud Storage,542
+2024-12-25,BigQuery,635
+2024-12-25,Cloud Functions,1621
+2024-12-25,Operations,339
+2024-12-26,Compute Engine,577
+2024-12-26,Cloud Storage,292
+2024-12-26,BigQuery,450
+2024-12-26,Cloud Functions,635
+2024-12-26,Operations,624
+2024-12-27,Compute Engine,394
+2024-12-27,Cloud Storage,650
+2024-12-27,BigQuery,387
+2024-12-27,Cloud Functions,401
+2024-12-27,Operations,427
+2024-12-28,Compute Engine,567
+2024-12-28,Cloud Storage,568
+2024-12-28,BigQuery,724
+2024-12-28,Cloud Functions,325
+2024-12-28,Operations,249
+2024-12-29,Compute Engine,568
+2024-12-29,Cloud Storage,588
+2024-12-29,BigQuery,536
+2024-12-29,Cloud Functions,615
+2024-12-29,Operations,349
+2024-12-30,Compute Engine,460
+2024-12-30,Cloud Storage,345
+2024-12-30,BigQuery,745
+2024-12-30,Cloud Functions,599
+2024-12-30,Operations,785
+2024-12-31,Compute Engine,402
+2024-12-31,Cloud Storage,616
+2024-12-31,BigQuery,782
+2024-12-31,Cloud Functions,682
+2024-12-31,Operations,564
