@@ -155,9 +155,9 @@ export function DashboardClient() {
       {/* Hero Header */}
       <section className="relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-50 to-blue-50 px-8 py-8 shadow-md">
         {/* Decorative Elements */}
-        <div className="absolute -right-20 -top-20 h-40 w-40 rounded-full bg-blue-500/8 blur-3xl" />
-        <div className="absolute -bottom-16 left-1/4 h-32 w-32 rounded-full bg-violet-500/6 blur-3xl" />
-        <div className="absolute right-12 top-8 hidden h-24 w-24 rounded-full border border-blue-200/40 bg-blue-50/30 backdrop-blur-md lg:block" />
+        <div className="pointer-events-none absolute -right-20 -top-20 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(59,130,246,0.14)_0%,transparent_70%)]" />
+        <div className="pointer-events-none absolute -bottom-16 left-1/4 h-32 w-32 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.1)_0%,transparent_70%)]" />
+        <div className="pointer-events-none absolute right-12 top-8 hidden h-24 w-24 rounded-full border border-blue-200/40 bg-blue-50/50 lg:block" />
 
         <div className="relative flex flex-col gap-6 xl:flex-row xl:items-center xl:justify-between">
           <div className="flex-1 min-w-0">
@@ -241,11 +241,11 @@ export function DashboardClient() {
           </div>
 
           <div className="mb-5 grid gap-4 sm:grid-cols-2">
-            <div className="flex min-h-[100px] flex-col justify-center rounded-xl border border-red-100 bg-red-50 p-5 transition-all hover:shadow-md">
+            <div className="flex min-h-[100px] flex-col justify-center rounded-xl border border-red-100 bg-red-50 p-5 transition-[box-shadow,border-color] hover:shadow-md">
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-red-600">High Severity</p>
               <p className="mt-2 text-4xl font-extrabold text-red-700">{analytics.anomalySummary.highSeverityCount}</p>
             </div>
-            <div className="flex min-h-[100px] flex-col justify-center rounded-xl border border-amber-100 bg-amber-50 p-5 transition-all hover:shadow-md">
+            <div className="flex min-h-[100px] flex-col justify-center rounded-xl border border-amber-100 bg-amber-50 p-5 transition-[box-shadow,border-color] hover:shadow-md">
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-600">Potential Impact</p>
               <p className="mt-2 text-2xl font-extrabold text-amber-700">
                 {currency.format(analytics.anomalySummary.totalPotentialImpact)}
@@ -258,7 +258,7 @@ export function DashboardClient() {
               analytics.anomalies.slice(0, 2).map((anomaly) => (
                 <div
                   key={anomaly.id}
-                  className="rounded-xl border border-slate-200 bg-white px-5 py-4 shadow-sm transition-all hover:shadow-md hover:border-red-200"
+                  className="rounded-xl border border-slate-200 bg-white px-5 py-4 shadow-sm transition-[box-shadow,border-color] hover:shadow-md hover:border-red-200"
                 >
                   <div className="flex items-center justify-between gap-3">
                     <p className="text-sm font-bold text-slate-900">
@@ -294,7 +294,7 @@ export function DashboardClient() {
           </div>
 
           <div className="grid flex-1 grid-cols-2 gap-4">
-            <div className="rounded-xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all">
+            <div className="rounded-xl border border-slate-200 bg-white p-5 hover:shadow-md transition-[box-shadow,border-color]">
               <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">Projected Monthly</p>
               <p className="mt-3 text-xl font-extrabold text-slate-900">
                 {(() => {
@@ -304,7 +304,7 @@ export function DashboardClient() {
                 })()}
               </p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all">
+            <div className="rounded-xl border border-slate-200 bg-white p-5 hover:shadow-md transition-[box-shadow,border-color]">
               <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">Daily Average</p>
               <p className="mt-3 text-xl font-extrabold text-emerald-700">{currency.format(analytics.avgDailyCost)}</p>
             </div>

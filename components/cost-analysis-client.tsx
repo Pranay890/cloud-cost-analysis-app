@@ -74,7 +74,7 @@ export function CostAnalysisClient() {
                   Top 5 expensive services
                 </h3>
 
-                <div className="mt-4 space-y-3 overflow-y-auto pr-2">
+                <div data-lenis-prevent className="scroll-container mt-4 space-y-3 overflow-y-auto pr-2">
                   {analytics.topServices.map((item, index) => (
                     <div
                       key={item.service}
@@ -100,7 +100,7 @@ export function CostAnalysisClient() {
                   Cost by date
                 </h3>
 
-                <div className="mt-4 space-y-3 overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-blue-500/30 hover:scrollbar-thumb-blue-500/60">
+                <div data-lenis-prevent className="scroll-container mt-4 space-y-3 overflow-y-auto pr-2">
                   {analytics.dailyTrend.map((item) => (
                     <div
                       key={item.date}

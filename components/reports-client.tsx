@@ -73,7 +73,7 @@ export function ReportsClient() {
         <Button 
           onClick={exportPdf} 
           disabled={isExporting}
-          className="bg-slate-900 hover:bg-slate-800 disabled:opacity-70 disabled:cursor-not-allowed text-white shadow-md transition-all px-5 py-2.5 rounded-lg flex items-center font-semibold"
+          className="bg-slate-900 hover:bg-slate-800 disabled:opacity-70 disabled:cursor-not-allowed text-white shadow-md transition-[background-color,box-shadow,opacity] px-5 py-2.5 rounded-lg flex items-center font-semibold"
         >
           {isExporting ? (
             <Loader2 className="mr-2 h-4 w-4 animate-spin" />

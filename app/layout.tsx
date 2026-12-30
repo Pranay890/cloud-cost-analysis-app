@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { AuthProvider } from '@/lib/auth-context';
 import { AnalyticsProvider } from '@/lib/analytics-context';
+import { SmoothScrollProvider } from '@/components/smooth-scroll-provider';
 
 export const metadata: Metadata = {
   title: 'Cloud Cost Analysis & Optimization Platform',
@@ -12,9 +13,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body>
-        <AuthProvider>
-          <AnalyticsProvider>{children}</AnalyticsProvider>
-        </AuthProvider>
+        <SmoothScrollProvider>
+          <AuthProvider>
+            <AnalyticsProvider>{children}</AnalyticsProvider>
+          </AuthProvider>
+        </SmoothScrollProvider>
       </body>
     </html>
   );

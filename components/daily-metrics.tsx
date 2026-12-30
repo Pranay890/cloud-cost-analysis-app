@@ -38,26 +38,26 @@ export function DailyMetrics({ dailyTrend }: DailyMetricsProps) {
         </div>
       </div>
       <div className="grid grid-cols-2 gap-3">
-        <div className="rounded-xl border border-slate-200 bg-white p-4 hover:shadow-md transition-all">
+        <div className="rounded-xl border border-slate-200 bg-white p-4 hover:shadow-md transition-shadow">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Peak Spending</p>
           <p className="mt-2 text-xl font-extrabold text-slate-900">{currency.format(maxCost)}</p>
           <p className="mt-1 text-xs text-slate-400">{maxDate}</p>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-4 hover:shadow-md transition-all">
+        <div className="rounded-xl border border-slate-200 bg-white p-4 hover:shadow-md transition-shadow">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Lowest Spending</p>
           <p className="mt-2 text-xl font-extrabold text-slate-900">{currency.format(minCost)}</p>
           <p className="mt-1 text-xs text-slate-400">{minDate}</p>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-4 hover:shadow-md transition-all">
+        <div className="rounded-xl border border-slate-200 bg-white p-4 hover:shadow-md transition-shadow">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Daily Average</p>
           <p className="mt-2 text-xl font-extrabold text-slate-900">{currency.format(avgCost)}</p>
           <p className="mt-1 text-xs text-slate-400">Range: {currency.format(maxCost - minCost)}</p>
         </div>
 
         <div
-          className={`rounded-xl border p-4 transition-all hover:shadow-md ${isIncreasing ? 'border-red-200 bg-red-50' : 'border-emerald-200 bg-emerald-50'
+          className={`rounded-xl border p-4 transition-shadow hover:shadow-md ${isIncreasing ? 'border-red-200 bg-red-50' : 'border-emerald-200 bg-emerald-50'
             }`}
         >
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Recent Trend</p>
@@ -75,7 +75,7 @@ export function DailyMetrics({ dailyTrend }: DailyMetricsProps) {
         </div>
       </div>
 
-      <div className="mt-4 rounded-xl border border-slate-200 bg-white px-5 py-4 hover:shadow-md transition-all">
+      <div className="mt-4 rounded-xl border border-slate-200 bg-white px-5 py-4 hover:shadow-md transition-shadow">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Zap className="h-4 w-4 text-amber-500" />
@@ -85,7 +85,7 @@ export function DailyMetrics({ dailyTrend }: DailyMetricsProps) {
         </div>
         <div className="mt-2 h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
           <div
-            className={`h-full rounded-full transition-all ${volatilityValue > 20 ? 'bg-red-500' : volatilityValue > 10 ? 'bg-amber-500' : 'bg-emerald-500'
+            className={`h-full rounded-full transition-[width] ${volatilityValue > 20 ? 'bg-red-500' : volatilityValue > 10 ? 'bg-amber-500' : 'bg-emerald-500'
               }`}
             style={{ width: `${Math.min(volatilityValue * 2, 100)}%` }}
           />

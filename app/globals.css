@@ -8,6 +8,8 @@
 
 html {
   background: #F8FAFC;
+  scrollbar-width: thin;
+  scrollbar-color: #2563EB #E2E8F0;
 }
 
 body {
@@ -23,21 +25,18 @@ body::before {
   inset: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(rgba(226, 232, 240, 0.4) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(226, 232, 240, 0.4) 1px, transparent 1px);
-  background-size: 72px 72px;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.1), transparent 78%);
-  opacity: 0.2;
+    linear-gradient(180deg, rgba(248, 250, 252, 0) 0%, rgba(255, 255, 255, 0.92) 78%),
+    linear-gradient(rgba(226, 232, 240, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(226, 232, 240, 0.35) 1px, transparent 1px);
+  background-size: 100% 100%, 72px 72px, 72px 72px;
+  opacity: 0.45;
+  transform: translateZ(0);
+  contain: strict;
 }
 
 ::selection {
   background: rgba(37, 99, 235, 0.2);
   color: #0F172A;
-}
-
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #2563EB #E2E8F0;
 }
 
 ::-webkit-scrollbar {
@@ -56,6 +55,12 @@ body::before {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #1D4ED8;
+}
+
+.scroll-container {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(37, 99, 235, 0.45) transparent;
+  overscroll-behavior: contain;
 }
 
 /* Premium animations */
@@ -88,16 +93,19 @@ body::before {
   }
 }
 
-/* Smooth transitions for interactive elements */
+/* Targeted GPU-friendly transitions for interactive elements */
 button, [role="button"], a {
-  transition: all 0.2s ease;
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
 }
 
-/* Card hover lift effect */
-[class*="card"] {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-[class*="card"]:hover {
-  transform: translateY(-2px);
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -28,11 +28,11 @@ export function Sidebar() {
   const userInitial = user ? user.name.charAt(0).toUpperCase() : 'N';
 
   return (
-    <aside className="sticky top-0 flex h-screen w-full max-w-72 flex-col border-r border-border bg-white p-6 backdrop-blur-xl relative overflow-hidden">
+    <aside className="sticky top-0 flex h-screen w-full max-w-72 flex-col border-r border-border bg-white p-6 relative overflow-hidden">
       {/* Blue fade background theme matching home page */}
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_12%_14%,rgba(37,99,235,0.08),transparent_18%),radial-gradient(circle_at_82%_8%,rgba(37,99,235,0.1),transparent_24%),radial-gradient(circle_at_72%_58%,rgba(22,163,74,0.06),transparent_22%),radial-gradient(circle_at_20%_60%,rgba(37,99,235,0.06),transparent_24%),radial-gradient(circle_at_80%_80%,rgba(22,163,74,0.04),transparent_20%)] z-0" />
-      <div className="pointer-events-none absolute left-[-10%] top-[35%] h-[40rem] w-[40rem] rounded-full bg-primary/5 blur-[120px] z-0" />
-      <div className="pointer-events-none absolute right-[-5%] top-[65%] h-[35rem] w-[35rem] rounded-full bg-success/5 blur-[120px] z-0" />
+      <div className="pointer-events-none absolute left-[-10%] top-[35%] h-[40rem] w-[40rem] rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.06)_0%,transparent_70%)] z-0" />
+      <div className="pointer-events-none absolute right-[-5%] top-[65%] h-[35rem] w-[35rem] rounded-full bg-[radial-gradient(circle,rgba(22,163,74,0.06)_0%,transparent_70%)] z-0" />
 
       <div className="relative z-10 space-y-8 flex-1 flex flex-col">
         <div>
@@ -43,7 +43,7 @@ export function Sidebar() {
           </p>
         </div>
 
-        <nav className="space-y-2 rounded-lg border border-border bg-white p-3 shadow-card backdrop-blur-sm">
+        <nav className="space-y-2 rounded-lg border border-border bg-white p-3 shadow-card">
           {navigation.map(({ href, label, icon: Icon }) => {
             const active = pathname === href;
             const isDataPage = href !== '/' && href !== '/dashboard';
@@ -54,7 +54,7 @@ export function Sidebar() {
                 {isDisabled ? (
                   <div
                     className={cn(
-                      'group relative flex cursor-not-allowed items-center gap-3 rounded-xl px-4 py-3 text-sm font-medium opacity-40 transition-all duration-300'
+                      'group relative flex cursor-not-allowed items-center gap-3 rounded-xl px-4 py-3 text-sm font-medium opacity-40'
                     )}
                   >
                     <Lock className="h-4 w-4" />
@@ -64,7 +64,7 @@ export function Sidebar() {
                   <Link
                     href={href}
                     className={cn(
-                      'group relative flex items-center gap-3 rounded-lg px-4 py-3 text-sm font-medium transition-all duration-200',
+                      'group relative flex items-center gap-3 rounded-lg px-4 py-3 text-sm font-medium transition-[background-color,color,border-color,box-shadow] duration-200',
                       active
                         ? 'bg-primary-light text-primary shadow-sm border-l-2 border-primary'
                         : 'text-foreground/70 hover:bg-slate-50 hover:text-foreground'
@@ -86,7 +86,7 @@ export function Sidebar() {
 
       <button
         onClick={() => setIsUserModalOpen(true)}
-        className="relative z-10 mt-auto flex w-full items-center gap-3 rounded-lg border border-border bg-white p-3.5 shadow-card transition-all duration-200 hover:bg-slate-50 hover:shadow-card-hover"
+        className="relative z-10 mt-auto flex w-full items-center gap-3 rounded-lg border border-border bg-white p-3.5 shadow-card transition-[background-color,box-shadow] duration-200 hover:bg-slate-50 hover:shadow-card-hover"
       >
         <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary text-white font-semibold">
           {userInitial}

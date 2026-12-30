@@ -24,11 +24,26 @@ export function UserProfileModal({ isOpen, onClose }: UserProfileModalProps) {
     onClose();
   };
 
+  useEffect(() => {
+    if (!isOpen || !user) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isOpen, user, onClose]);
+
   if (!isOpen || !user) return null;
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm"
+      data-lenis-prevent
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm overscroll-contain"
       onClick={onClose}
     >
       <Card

@@ -64,7 +64,7 @@ export function SmartRecommendations({
       <Card
         className={`border ${colors.border} ${colors.bg} p-5 overflow-hidden relative`}
       >
-        <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-cyan-400/5 to-transparent rounded-full blur-2xl" />
+        <div className="pointer-events-none absolute top-0 right-0 w-32 h-32 bg-[radial-gradient(circle_at_top_right,rgba(34,211,238,0.08)_0%,transparent_70%)] rounded-full" />
         <div className="relative flex items-center justify-between">
           <div className="flex-1">
             <p className="text-xs uppercase tracking-[0.24em] text-slate-400">
@@ -92,7 +92,7 @@ export function SmartRecommendations({
         {/* Progress bar */}
         <div className="mt-4 h-2 w-full bg-border rounded-full overflow-hidden">
           <div
-            className={`h-full bg-primary rounded-full transition-all duration-500`}
+            className="h-full bg-primary rounded-full transition-[width] duration-500"
             style={{ width: `${efficiencyScore}%` }}
           />
         </div>

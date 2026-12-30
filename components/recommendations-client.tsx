@@ -84,7 +84,7 @@ export function RecommendationsClient() {
               const config = severityConfig[rec.severity];
 
               return (
-                <Card key={rec.id} className="overflow-hidden transition-all duration-200 hover:shadow-md border border-slate-200 group">
+                <Card key={rec.id} className="overflow-hidden transition-[transform,box-shadow] duration-200 hover:shadow-md border border-slate-200 group">
                   <div className="flex flex-col sm:flex-row h-full">
                     <div className={`w-2 sm:w-1.5 flex-shrink-0 ${config.bg} border-r ${config.border}`} />
                     <div className="p-5 sm:p-6 flex-1 flex flex-col sm:flex-row gap-5 sm:items-start bg-white">

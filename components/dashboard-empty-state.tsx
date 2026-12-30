@@ -65,15 +65,15 @@ export function DashboardEmptyState({ onUploadComplete }: EmptyStateProps) {
 
   return (
     <div className="relative flex min-h-screen items-center justify-center overflow-hidden px-4 py-12">
-      <div className="absolute -right-40 -top-40 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
-      <div className="absolute -bottom-44 -left-32 h-96 w-96 rounded-full bg-secondary/5 blur-3xl" />
+      <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.08)_0%,transparent_70%)]" />
+      <div className="pointer-events-none absolute -bottom-44 -left-32 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.08)_0%,transparent_70%)]" />
 
       <div className="relative w-full max-w-6xl">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="space-y-8">
             <div className="flex">
               <div className="relative">
-                <div className="absolute inset-0 rounded-full bg-primary/10 blur-2xl" />
+                <div className="pointer-events-none absolute -inset-4 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.16)_0%,transparent_70%)]" />
                 <div className="relative flex h-20 w-20 items-center justify-center rounded-lg border border-primary/20 bg-primary-light shadow-card">
                   <Cloud className="h-10 w-10 text-primary" />
                 </div>
@@ -117,7 +117,7 @@ export function DashboardEmptyState({ onUploadComplete }: EmptyStateProps) {
             </div>
           </div>
 
-          <div className="rounded-lg border border-border bg-white p-8 shadow-card backdrop-blur-md">
+          <div className="rounded-lg border border-border bg-white p-8 shadow-card">
             <div className="space-y-6">
               <div>
                 <h2 className="mb-2 text-2xl font-bold text-foreground">Upload your billing CSV</h2>
@@ -126,7 +126,7 @@ export function DashboardEmptyState({ onUploadComplete }: EmptyStateProps) {
 
               <div
                 onClick={() => inputRef.current?.click()}
-                className="cursor-pointer rounded-lg border-2 border-dashed border-primary/30 bg-primary-light/30 p-8 text-center transition-all duration-300 hover:border-primary/50 hover:bg-primary-light/50"
+                className="cursor-pointer rounded-lg border-2 border-dashed border-primary/30 bg-primary-light/30 p-8 text-center transition-[background-color,border-color] duration-300 hover:border-primary/50 hover:bg-primary-light/50"
               >
                 <div className="mb-4 flex justify-center">
                   <div className="rounded-lg bg-primary-light p-3">

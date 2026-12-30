@@ -33,15 +33,15 @@ export function AnomalyCard({ anomaly }: { anomaly: CostAnomaly }) {
       </div>
 
       <div className="mt-5 grid gap-4 sm:grid-cols-3">
-        <div className="rounded-lg border border-slate-200 bg-white p-4 hover:shadow-md transition-all">
+        <div className="rounded-lg border border-slate-200 bg-white p-4 hover:shadow-md transition-shadow">
           <p className="text-xs uppercase tracking-[0.2em] text-slate-600 font-semibold">Observed</p>
           <p className="mt-2 text-xl font-bold text-foreground">{currency.format(anomaly.observedCost)}</p>
         </div>
-        <div className="rounded-lg border border-slate-200 bg-white p-4 hover:shadow-md transition-all">
+        <div className="rounded-lg border border-slate-200 bg-white p-4 hover:shadow-md transition-shadow">
           <p className="text-xs uppercase tracking-[0.2em] text-slate-600 font-semibold">Expected</p>
           <p className="mt-2 text-xl font-bold text-foreground">{currency.format(anomaly.expectedCost)}</p>
         </div>
-        <div className="rounded-lg border border-error/20 bg-error/5 p-4 hover:shadow-md transition-all">
+        <div className="rounded-lg border border-error/20 bg-error/5 p-4 hover:shadow-md transition-shadow">
           <p className="text-xs uppercase tracking-[0.2em] text-error font-semibold">Deviation</p>
           <p className="mt-2 flex items-center gap-2 text-xl font-bold text-error">
             <ArrowUpRight className="h-4 w-4" />
