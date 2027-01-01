@@ -8,6 +8,7 @@
 
 html {
   background: #F8FAFC;
+  overflow-x: clip;
   scrollbar-width: thin;
   scrollbar-color: #2563EB #E2E8F0;
 }
@@ -85,7 +86,7 @@ body {
 
 /* Targeted GPU-friendly transitions for interactive elements */
 button, [role="button"], a {
-  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-property: color, background-color, border-color, transform, opacity;
   transition-duration: 0.2s;
   transition-timing-function: ease;
 }
