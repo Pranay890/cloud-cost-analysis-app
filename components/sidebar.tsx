@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BarChart3, BrainCircuit, Compass, FileText, Home, Lightbulb, Lock, Radar } from 'lucide-react';
+import { BarChart3, BrainCircuit, Cloud, Compass, FileText, Home, Lightbulb, Lock, Radar } from 'lucide-react';
 import { useState } from 'react';
 import { UserProfileModal } from '@/components/user-profile-modal';
 import { useAnalytics } from '@/lib/analytics-context';
@@ -36,14 +36,15 @@ export function Sidebar() {
         <div className="absolute right-[-5%] top-[65%] h-[35rem] w-[35rem] rounded-full bg-[radial-gradient(circle,rgba(22,163,74,0.06)_0%,transparent_70%)]" />
       </div>
 
-      <div className="relative z-10 space-y-8 flex-1 flex flex-col">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.35em] text-primary">Fin-Analysis</p>
-          <h1 className="mt-3 text-2xl font-bold tracking-tight text-foreground">FinOps Platform</h1>
-          <p className="mt-2 max-w-[18rem] text-sm leading-6 text-muted">
-            AI-powered cost analytics and optimization.
-          </p>
-        </div>
+      <div className="relative z-10 flex flex-1 flex-col space-y-6">
+        <Link href="/dashboard" className="flex items-center gap-3 px-1 pt-2">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-blue-200/80 bg-blue-50 text-primary shadow-sm">
+            <Cloud className="h-5 w-5" strokeWidth={2} />
+          </span>
+          <h1 className="whitespace-nowrap text-[1.25rem] font-bold tracking-tight text-foreground">
+            FinOps Platform
+          </h1>
+        </Link>
 
         <nav className="space-y-2 rounded-lg border border-border bg-white p-3 shadow-card">
           {navigation.map(({ href, label, icon: Icon }) => {

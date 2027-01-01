@@ -65,11 +65,7 @@ export function ReportsClient() {
 
   return (
     <LayoutShell>
-      <div className="flex justify-between items-end mb-8 max-w-5xl mx-auto">
-        <div>
-          <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Report Generator</h2>
-          <p className="text-slate-500 text-sm mt-1">Formal document view of your cloud expenditure</p>
-        </div>
+      <div className="mx-auto mb-4 flex w-full max-w-5xl justify-end">
         <Button 
           onClick={exportPdf} 
           disabled={isExporting}
@@ -85,7 +81,7 @@ export function ReportsClient() {
       </div>
 
       {/* Document / Folio Container */}
-      <div id="report-document" className="max-w-5xl mx-auto bg-white shadow-[0_15px_50px_-12px_rgba(0,0,0,0.12)] border border-slate-200 rounded-sm overflow-hidden mb-12">
+      <div id="report-document" className="mx-auto mb-12 w-full max-w-5xl overflow-hidden rounded-sm border border-slate-200 bg-white shadow-[0_15px_50px_-12px_rgba(0,0,0,0.12)]">
         
         {/* Document Header */}
         <div className="bg-slate-950 px-10 py-10 text-white border-b-[6px] border-slate-700">

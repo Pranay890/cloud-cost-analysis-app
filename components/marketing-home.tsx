@@ -30,36 +30,12 @@ const challengeCards = [
   },
 ];
 
-const featureCards = [
-  {
-    eyebrow: 'Unified Visibility',
-    title: 'See spend, trend shifts, and service concentration in one calm workspace.',
-    body: 'Fin-Analysis combines dashboards, reporting, and anomaly monitoring into a single product surface built for finance and engineering together.',
-    icon: LayoutDashboard,
-  },
-  {
-    eyebrow: 'Smart Monitoring',
-    title: 'Catch unusual cloud behavior with explainable anomaly detection.',
-    body: 'We flag deviations against rolling baselines, score severity, and show the expected cost, observed spike, and next action in plain language.',
-    icon: BadgeDollarSign,
-  },
-  {
-    eyebrow: 'Action-Ready Insights',
-    title: 'Move from spend visibility to optimization decisions faster.',
-    body: 'Recommendations, AI summaries, and exportable reports help teams explain what changed and what to do next without a messy workflow.',
-    icon: ShieldCheck,
-  },
-];
-
 const cloudBadges = ['AWS', 'GCP', 'Azure', 'FinOps'];
 
 export function MarketingHome() {
   return (
-    <main className="relative overflow-hidden text-foreground">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_12%_14%,rgba(37,99,235,0.08),transparent_18%),radial-gradient(circle_at_82%_8%,rgba(37,99,235,0.1),transparent_24%),radial-gradient(circle_at_72%_58%,rgba(22,163,74,0.06),transparent_22%),radial-gradient(circle_at_20%_60%,rgba(37,99,235,0.06),transparent_24%),radial-gradient(circle_at_80%_80%,rgba(22,163,74,0.04),transparent_20%)]" />
-      <div className="pointer-events-none absolute left-1/2 top-20 h-[34rem] w-[34rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.45)_0%,transparent_70%)]" />
-      <div className="pointer-events-none absolute left-[-10%] top-[35%] h-[40rem] w-[40rem] rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.08)_0%,transparent_70%)]" />
-      <div className="pointer-events-none absolute right-[-5%] top-[65%] h-[35rem] w-[35rem] rounded-full bg-[radial-gradient(circle,rgba(22,163,74,0.07)_0%,transparent_70%)]" />
+    <main className="relative overflow-x-clip text-foreground">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-[760px] bg-[radial-gradient(circle_at_12%_18%,rgba(37,99,235,0.08),transparent_32%),radial-gradient(circle_at_84%_12%,rgba(37,99,235,0.09),transparent_34%),radial-gradient(circle_at_74%_78%,rgba(22,163,74,0.05),transparent_30%)]" />
 
       <section className="relative mx-auto max-w-[1580px] px-6 pb-16 pt-7 sm:px-8 lg:px-10 2xl:max-w-[1680px]">
         <header className="flex items-center justify-between gap-6">
@@ -214,7 +190,7 @@ export function MarketingHome() {
             {challengeCards.map(({ title, body, icon: Icon }) => (
               <div
                 key={title}
-                className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white/95 p-8 shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-xl"
+                className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-8 shadow-card transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md"
               >
                 <div className="pointer-events-none absolute -right-6 -top-6 h-24 w-24 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.14)_0%,transparent_70%)]" />
                 <div className="relative z-10">
@@ -244,7 +220,7 @@ export function MarketingHome() {
         </div>
 
         <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white/95 p-8 shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-xl md:col-span-2">
+          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-8 shadow-card transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md md:col-span-2">
             <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(37,99,235,0.12)_0%,transparent_70%)] transition-opacity duration-300 group-hover:opacity-100 opacity-75" />
             <div className="relative z-10 flex h-full flex-col justify-between">
               <div>
@@ -320,7 +296,7 @@ export function MarketingHome() {
             </div>
           </div>
 
-          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white/95 p-8 shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-xl">
+          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-8 shadow-card transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md">
             <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(22,163,74,0.14)_0%,transparent_70%)] transition-opacity duration-300 group-hover:opacity-100 opacity-75" />
             <div className="relative z-10 flex h-full flex-col">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-success-light text-success">
@@ -360,7 +336,7 @@ export function MarketingHome() {
             </div>
           </div>
 
-          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white/95 p-8 shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-xl">
+          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-8 shadow-card transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md">
             <div className="pointer-events-none absolute -left-12 -top-12 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(245,158,11,0.14)_0%,transparent_70%)] transition-opacity duration-300 group-hover:opacity-100 opacity-75" />
             <div className="relative z-10 flex h-full flex-col">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-warning-light text-warning">
@@ -397,7 +373,7 @@ export function MarketingHome() {
             </div>
           </div>
           
-          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white/95 p-8 shadow-card transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-xl md:col-span-2 lg:col-span-2">
+          <div className="group relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-8 shadow-card transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md md:col-span-2 lg:col-span-2">
             <div className="pointer-events-none absolute -left-20 bottom-0 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.14)_0%,transparent_70%)] transition-opacity duration-300 group-hover:opacity-100 opacity-75" />
             <div className="relative z-10 flex h-full flex-col md:flex-row md:items-center md:justify-between gap-8">
               <div className="max-w-md">
@@ -432,11 +408,7 @@ export function MarketingHome() {
       </section>
 
       <section className="relative mx-auto my-24 max-w-[1580px] px-6 sm:px-8 lg:px-10 2xl:max-w-[1680px]">
-        <div className="relative overflow-hidden rounded-[2.5rem] bg-primary px-8 py-20 text-center shadow-2xl sm:px-16 sm:py-28 lg:px-24">
-          <div className="pointer-events-none absolute left-1/2 top-1/2 h-[40rem] w-[40rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.16)_0%,transparent_70%)]" />
-          <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.45)_0%,transparent_70%)]" />
-          <div className="pointer-events-none absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(22,163,74,0.35)_0%,transparent_70%)]" />
-          
+        <div className="relative overflow-hidden rounded-[2.5rem] bg-primary bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.14)_0%,transparent_58%),radial-gradient(circle_at_92%_8%,rgba(56,189,248,0.4)_0%,transparent_36%),radial-gradient(circle_at_6%_94%,rgba(22,163,74,0.32)_0%,transparent_34%)] px-8 py-20 text-center shadow-lg sm:px-16 sm:py-28 lg:px-24">
           <div className="relative z-10 mx-auto max-w-3xl">
             <h2 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
               Ready to take control of your cloud spend?
